@@ -4,15 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Elecciones generales 29N · Previa</title>
+<script>if (location.hash === "#pronosticos") location.replace("./");</script>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="previa.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="previa.css?v=6">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <span class="brand"><i></i><span data-i="brand"></span></span>
   <nav class="navl" aria-label="Tabs">
-    <a href="./" data-i="nav_live"></a><a href="#pronosticos" data-tab="pronosticos" data-i="nav_fc"></a><a href="#encuestas" data-tab="encuestas" data-i="nav_polls"></a><a href="#participacion" data-tab="participacion" data-i="nav_turnout"></a>
+    <a href="./" data-i="nav_proj"></a><a href="#encuestas" data-tab="encuestas" data-i="nav_polls"></a><a href="#participacion" data-tab="participacion" data-i="nav_turnout"></a>
   </nav>
   <div class="live" id="live"><span class="dot"></span><span class="lt" id="live-t"></span></div>
   <div class="lang" role="group" aria-label="Language"><button data-lang="es">ES</button><button data-lang="en">EN</button></div>
@@ -20,34 +21,6 @@
 
 <main class="wrap">
   <div class="banner" id="errbox" hidden></div>
-
-  <!-- ============ PRONOSTICOS ============ -->
-  <section class="tab" id="tab-pronosticos">
-    <div class="hero">
-      <h1 data-i="fc_title"></h1>
-      <p class="sub" data-i="fc_sub"></p>
-      <div class="banner" style="background:var(--card);color:var(--ink);border-color:var(--line)"><span data-i="fc_notlive"></span> <a href="./" data-i="fc_golive"></a></div>
-      <div class="firstgrid" id="first"></div>
-    </div>
-    <section class="card" id="f-hemi">
-      <h2 data-i="hemi_h"></h2><p class="mut" data-i="fhemi_p"></p>
-      <div class="hemi-wrap"><svg id="hemi" viewBox="0 0 700 370" role="img" aria-label="Hemicycle"></svg></div>
-      <div class="legend" id="hemi-legend"></div>
-    </section>
-    <section class="card" id="f-seats"><h2 data-i="seats_h"></h2><p class="mut" data-i="fseats_p"></p><div id="seats-table" class="tbl"></div></section>
-    <section><h2 class="sech" data-i="blocs_h"></h2><div class="blocs" id="blocs"></div></section>
-    <section class="card">
-      <h2 data-i="dist_h"></h2><p class="mut" data-i="dist_p"></p>
-      <div class="chips" id="dist-chips"></div>
-      <div class="chart-box"><canvas id="dist-chart"></canvas></div>
-    </section>
-    <section class="card">
-      <div class="rowh"><h2 data-i="map_h"></h2><select id="prov-select" aria-label="Province"></select></div>
-      <p class="mut" data-i="fmap_p"></p>
-      <div class="map-grid"><div><div id="fmap" class="pmap"></div><div class="legend" id="fmap-legend"></div></div><div id="prov-panel" class="prov-panel"></div></div>
-    </section>
-    <section class="card method"><h2 data-i="method_h"></h2><p data-i="fmethod_p"></p><p class="mut" data-i="fmethod_note"></p></section>
-  </section>
 
   <!-- ============ ENCUESTAS ============ -->
   <section class="tab" id="tab-encuestas" hidden>
@@ -78,7 +51,7 @@
 </main>
 <script src="lib/leaflet.js"></script>
 <script src="lib/chart.umd.js"></script>
-<script src="common.js?v=4"></script>
-<script src="previa.js?v=4"></script>
+<script src="common.js?v=6"></script>
+<script src="previa.js?v=6"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@ const FALLBACK_COLORS = { PP:'#0556a1', PSOE:'#e11318', VOX:'#1EC118', FA:'#B8D8
 
 const I18N = {
   es: {
-    brand: 'Generales 29N', nav_live: 'En vivo', nav_fc: 'Pronósticos', nav_polls: 'Encuestas', nav_turnout: 'Participación',
+    brand: 'Generales 29N', nav_proj: 'Proyección', nav_polls: 'Encuestas', nav_turnout: 'Participación',
     fc_title: 'Qué dicen los pronósticos', fc_sub: 'Pronóstico previo al escrutinio: encuestas llevadas a escaños por provincia, con 90 % de intervalo.',
     fc_notlive: 'Esto es un pronóstico previo, no la proyección en vivo.', fc_golive: 'Ir a la proyección en vivo →',
     first_h: 'gana más escaños en', first_sub: 'de las simulaciones',
@@ -32,7 +32,7 @@ const I18N = {
     live_ok: 'Pronóstico', live_err: 'Sin conexión; datos de', foot: 'Pronóstico estadístico, no es un resultado oficial. Se actualiza cada 90 segundos.'
   },
   en: {
-    brand: 'Spain 29N', nav_live: 'Live', nav_fc: 'Forecasts', nav_polls: 'Polls', nav_turnout: 'Turnout',
+    brand: 'Spain 29N', nav_proj: 'Projection', nav_polls: 'Polls', nav_turnout: 'Turnout',
     fc_title: 'What the forecasts say', fc_sub: 'Pre-election forecast: polls converted into seats by province, with 90% intervals.',
     fc_notlive: 'This is a pre-election forecast, not the live projection.', fc_golive: 'Go to the live projection →',
     first_h: 'wins the most seats in', first_sub: 'of simulations',
@@ -59,7 +59,7 @@ const I18N = {
   }
 };
 
-const S = { lang: 'es', d: null, tab: 'pronosticos', selProv: null, selParty: null, failed: false, lastOk: null, sort: { k: 'delta', asc: false } };
+const S = { lang: 'es', d: null, tab: 'encuestas', selProv: null, selParty: null, failed: false, lastOk: null, sort: { k: 'delta', asc: false } };
 try { const l = localStorage.getItem('es26_lang'); if (l === 'es' || l === 'en') S.lang = l; } catch (e) {}
 const t = k => (I18N[S.lang][k] != null ? I18N[S.lang][k] : k);
 const $ = id => document.getElementById(id);
@@ -102,7 +102,7 @@ function setLive() {
 }
 
 /* ---------- tabs ---------- */
-function curTab() { const h = (location.hash || '').slice(1); return ['pronosticos', 'encuestas', 'participacion'].includes(h) ? h : 'pronosticos'; }
+function curTab() { const h = (location.hash || '').slice(1); if (h === 'pronosticos') location.replace('./'); return ['encuestas', 'participacion'].includes(h) ? h : 'encuestas'; }
 function showTab() {
   S.tab = curTab();
   document.querySelectorAll('.tab').forEach(el => { el.hidden = el.id !== 'tab-' + S.tab; });
@@ -112,8 +112,7 @@ function showTab() {
 function render() {
   applyI18n(); setLive();
   if (!S.d) return;
-  if (S.tab === 'pronosticos') renderForecast();
-  else if (S.tab === 'encuestas') renderPolls();
+  if (S.tab === 'encuestas') renderPolls();
   else renderTurnout();
 }
 
@@ -185,62 +184,6 @@ async function ensureMap(key, elId, styleFn, tipFn, onClick) {
   m.layer.eachLayer(l => l.setStyle(styleFn(l.feature.properties.code)));
   m.rect.setStyle({ color: css('--mut') });
   return m;
-}
-
-/* ================= PRONOSTICOS ================= */
-const fprov = code => fc().provinces.find(p => p.code === code);
-function provLeader(p) { return p && p.parties && p.parties.length ? p.parties.slice().sort((a, b) => b.seats - a.seats || b.pct - a.pct)[0] : null; }
-function renderForecast() {
-  const F = fc(), parties = F.parties.slice().sort((a, b) => b.seats - a.seats || b.pct - a.pct);
-  // headline
-  const pf = F.p_first || {}, ids = ['PP', 'PSOE'].filter(id => pf[id] != null);
-  const topId = ids.slice().sort((a, b) => pf[b] - pf[a])[0];
-  const subTxt = (S.lang === 'es' ? 'probabilidad de ganar más escaños' : 'probability of winning the most seats') + (F.n_sims ? ' · ' + fnum(F.n_sims) + (S.lang === 'es' ? ' simulaciones' : ' simulations') : '');
-  $('first').innerHTML = ids.map(id => `<div class="first${id === topId ? ' lead' : ''}"><div class="lbl">${esc(pname(id))}</div><div class="big num" style="color:${pcol(id)}">${fnum(pf[id] * 100, 1)} %</div><div class="mut">${subTxt}</div></div>`).join('');
-  drawHemicycle($('hemi'), parties, 350, 176);
-  const norm = Object.fromEntries(normalizeSeats(parties, 350));
-  $('hemi-legend').innerHTML = parties.filter(p => norm[p.id] > 0).map(p => `<span><i class="sw" style="background:${p.color}"></i>${esc(p.id)} <b class="num">${norm[p.id]}</b></span>`).join('');
-  // table
-  const max = Math.max(...parties.map(p => p.seats_hi), 1);
-  let h = `<table class="t"><thead><tr><th>${t('th_party')}</th><th>${t('th_proj')}</th><th>${t('th_range')}</th><th>${t('th_pct')}</th><th>${t('th_poll')}</th></tr></thead><tbody>`;
-  parties.forEach(p => { h += `<tr><td class="pn"><i class="sw" style="background:${p.color}"></i> ${esc(p.id)}</td><td class="num"><b>${p.seats}</b> <span class="iv">(${p.seats_lo}–${p.seats_hi})</span></td><td class="ibc">${ibar(p.seats_lo, p.seats, p.seats_hi, max, p.color)}</td><td class="num"><b>${fnum(p.pct, 1)}</b></td><td class="num dim">${fnum(p.poll_avg, 1)}</td></tr>`; });
-  $('seats-table').innerHTML = h + '</tbody></table>';
-  // blocs
-  $('blocs').innerHTML = (F.blocs || []).map(b => {
-    const label = S.lang === 'en' ? b.label_en : b.label_es, mx = Math.max(350, b.seats_hi);
-    return `<div class="bloc"><div class="bn">${(b.parties || []).map(id => `<i class="sw" style="background:${pcol(id)}"></i>`).join(' ')} ${esc(label)}</div><div class="pm num">${fnum((b.p_majority || 0) * 100, 0)} %</div><div class="mut">${t('p_maj')}</div><div class="bs num"><b>${b.seats}</b> ${t('seats_word')} <span class="iv mut">(${b.seats_lo}–${b.seats_hi})</span></div>${ibar(b.seats_lo, b.seats, b.seats_hi, mx, css('--ink'), 176)}</div>`;
-  }).join('');
-  // dist
-  if (!S.selParty || !parties.some(p => p.id === S.selParty)) S.selParty = parties[0] && parties[0].id;
-  $('dist-chips').innerHTML = parties.map(p => `<button data-party="${esc(p.id)}" class="${p.id === S.selParty ? 'on' : ''}">${esc(p.id)}</button>`).join('');
-  renderDist();
-  // map
-  $('fmap-legend').innerHTML = (() => { const seen = {}; F.provinces.forEach(p => { const l = provLeader(p); if (l) seen[l.id] = (seen[l.id] || 0) + 1; }); return Object.keys(seen).sort((a, b) => seen[b] - seen[a]).map(id => `<span><i class="sw" style="background:${pcol(id)}"></i>${esc(id)} <b class="num">${seen[id]}</b></span>`).join(''); })();
-  const sel = $('prov-select');
-  sel.innerHTML = `<option value="">${esc(t('prov_select'))}</option>` + F.provinces.slice().sort((a, b) => a.name.localeCompare(b.name, 'es')).map(p => `<option value="${p.code}"${p.code === S.selProv ? ' selected' : ''}>${esc(pretty(p.name))}</option>`).join('');
-  const style = code => { const p = fprov(code), l = provLeader(p), sl = S.selProv === code; return { weight: sl ? 2.5 : .8, color: sl ? css('--ink') : css('--card'), fillColor: l ? pcol(l.id) : css('--grey'), fillOpacity: .85 }; };
-  const tip = (code, nm) => { const p = fprov(code), l = provLeader(p); return `<b>${esc(p ? pretty(p.name) : nm)}</b>` + (l ? `<br>${esc(l.id)} ${t('leads')} · ${fnum(l.pct, 1)} %` : ''); };
-  ensureMap('f', 'fmap', style, tip, code => { S.selProv = code; $('prov-select').value = code; maps.f.layer.eachLayer(l => l.setStyle(style(l.feature.properties.code))); renderProvPanel(); });
-  renderProvPanel();
-}
-function renderDist() {
-  killChart('dist');
-  const p = fc().parties.find(x => x.id === S.selParty); if (!p) return;
-  chartDefaults();
-  const keys = Object.keys(p.seat_dist || {}).map(Number).sort((a, b) => a - b); if (!keys.length) return;
-  const labels = []; for (let k = keys[0]; k <= keys[keys.length - 1]; k++) labels.push(k);
-  charts.dist = new Chart($('dist-chart'), {
-    type: 'bar', data: { labels, datasets: [{ data: labels.map(k => (p.seat_dist[String(k)] || 0) * 100), backgroundColor: labels.map(k => k >= p.seats_lo && k <= p.seats_hi ? p.color : p.color + '55'), borderRadius: 2 }] },
-    options: { responsive: true, maintainAspectRatio: false, animation: false, plugins: { legend: { display: false }, tooltip: { callbacks: { title: it => it[0].label + ' ' + t('seats_word'), label: c => fpct(c.parsed.y, 1) } } },
-      scales: { y: { beginAtZero: true, title: { display: true, text: t('dist_y') + ' (%)' }, ticks: { callback: v => v + '%' } }, x: { grid: { display: false }, ticks: { maxTicksLimit: 20 } } } }
-  });
-}
-function renderProvPanel() {
-  const el = $('prov-panel'), p = fprov(S.selProv);
-  if (!p) { el.innerHTML = `<p class="mut">${esc(t('fmap_p'))}</p>`; return; }
-  let h = `<h3>${esc(pretty(p.name))}</h3><div class="mut">${p.seats} ${t('seats_of')}</div><div class="tbl"><table class="t"><thead><tr><th>${t('th_party')}</th><th>${t('th_pct')}</th><th>${t('th_seats')}</th></tr></thead><tbody>`;
-  p.parties.forEach(x => { h += `<tr><td class="pn"><i class="sw" style="background:${pcol(x.id)}"></i> ${esc(x.id)}</td><td class="num"><b>${fnum(x.pct, 1)}</b></td><td class="num"><b>${x.seats}</b> <span class="iv">(${x.seats_lo}–${x.seats_hi})</span></td></tr>`; });
-  el.innerHTML = h + '</tbody></table></div>';
 }
 
 /* ================= ENCUESTAS ================= */
@@ -321,11 +264,6 @@ document.addEventListener('click', e => {
   if (th) { const k = th.dataset.sort; S.sort = { k, asc: S.sort.k === k ? !S.sort.asc : k === 'name' }; renderTurnout(); return; }
   if (!b) return;
   if (b.dataset.lang) { S.lang = b.dataset.lang; try { localStorage.setItem('es26_lang', S.lang); } catch (x) {} render(); }
-  else if (b.dataset.party) { S.selParty = b.dataset.party; document.querySelectorAll('#dist-chips button').forEach(x => x.classList.toggle('on', x.dataset.party === S.selParty)); renderDist(); }
-});
-$('prov-select').addEventListener('change', e => {
-  S.selProv = e.target.value || null; renderProvPanel();
-  if (maps.f) maps.f.layer.eachLayer(l => l.setStyle(maps.f.styleFn(l.feature.properties.code)));
 });
 window.addEventListener('hashchange', showTab);
 S.tab = curTab(); showTab();
