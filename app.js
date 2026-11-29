@@ -62,7 +62,7 @@ const I18N = {
     pr_ppvox: 'PP + Vox', pr_right: 'PP + Vox + UPN + CC', pr_inv: 'Bloque de investidura 2023', pr_gran: 'Gran coalición', pr_clear: 'Limpiar',
     calc_yes: 'Escaños a favor (Sí)', calc_abs1: 'P(Sí ≥ 176)', calc_abs1_s: 'Mayoría absoluta, 1ª votación', calc_simple: 'P(Sí > No)', calc_simple_s: 'Mayoría simple, 2ª votación',
     calc_no: 'No', calc_abs: 'Abstención', calc_med: 'mediana', calc_nosims: 'Sin simulaciones conjuntas todavía.',
-    nat_h: 'Resultados nacionales', nat_p_live: 'Escaños (mediana con intervalo del 90 %) y voto por partido. Tocá una fila para ver la distribución de escaños.',
+    nat_h: 'Resultados nacionales', nat_p_live: 'Escaños (reparto central, el mismo del hemiciclo, con intervalo del 90 %) y voto por partido. Tocá una fila para ver la distribución de escaños.',
     th_party: 'Partido', th_seats: 'Escaños', th_range: 'Intervalo 90 %', th_vs23: 'vs 2023', th_off: 'Oficial ahora', th_pctproj: 'Voto % proy.', th_pctfc: 'Voto %', th_part: '% parcial', th_2023: '% 2023', dist_for: 'Distribución de escaños de', dist_y: 'Probabilidad',
     prov_h: 'Escaños por provincia', prov_p: 'Cada provincia es un reparto D\'Hondt aparte. Cada punto es un escaño, coloreado por partido. Tocá una provincia para ver el detalle.',
     lg_ring: 'Escaño en juego: el borde es de quien lo tiene y el centro, de quien podría ganarlo', lg_amber: 'Borde ámbar: el reparto puede cambiar (20 % o más)', lg_empty: 'Sin asignar',
@@ -71,7 +71,7 @@ const I18N = {
     strip_proj: 'Proyección', strip_off: 'Oficial ahora', strip_y23: '2023', strip_off_none: 'sin escaños oficiales aún',
     th_projv: 'Proyectado', th_ci: 'Intervalo', th_prob: 'Probabilidad', th_chg: 'vs 2023',
     last_seat: 'Último escaño', vs: 'frente a', by: 'por', votes_word: 'votos',
-    p_change: 'Probabilidad de que cambie el reparto',
+    p_change: 'Probabilidad de que el reparto final sea exactamente este',
     play_h: 'Escaños en juego', play_p: 'Las 15 provincias donde el reparto central es más frágil. Hoy: {n} de 52 con un escaño en juego (20 % o más de probabilidad de que cambie).',
     th_prov: 'Provincia', th_dispute: 'Disputa', th_sit: 'Situación', th_margin: 'Margen',
     sit_lose: '{a} pierde su último escaño en el {p} de las simulaciones', sit_win: '; {b} lo gana en el {q}', sit_win_only: '{b} gana un escaño en el {q} de las simulaciones', sit_none: 'Reparto estable',
@@ -111,7 +111,7 @@ const I18N = {
     pr_ppvox: 'PP + Vox', pr_right: 'PP + Vox + UPN + CC', pr_inv: '2023 investiture bloc', pr_gran: 'Grand coalition', pr_clear: 'Clear',
     calc_yes: 'Seats in favour (Yes)', calc_abs1: 'P(Yes ≥ 176)', calc_abs1_s: 'Absolute majority, 1st vote', calc_simple: 'P(Yes > No)', calc_simple_s: 'Simple majority, 2nd vote',
     calc_no: 'No', calc_abs: 'Abstain', calc_med: 'median', calc_nosims: 'No joint simulations yet.',
-    nat_h: 'National results', nat_p_live: 'Seats (median with 90% interval) and vote by party. Click a row to see its seat distribution.',
+    nat_h: 'National results', nat_p_live: 'Seats (central allocation, same as the hemicycle, with 90% interval) and vote by party. Click a row to see its seat distribution.',
     th_party: 'Party', th_seats: 'Seats', th_range: '90% interval', th_vs23: 'vs 2023', th_off: 'Official now', th_pctproj: 'Vote % proj.', th_pctfc: 'Vote %', th_part: '% partial', th_2023: '% 2023', dist_for: 'Seat distribution for', dist_y: 'Probability',
     prov_h: 'Seats by province', prov_p: 'Each province is a separate D\'Hondt contest. Each dot is a seat, coloured by party. Click a province for the detail.',
     lg_ring: 'Seat in play: the border is who holds it, the centre who could win it', lg_amber: 'Amber border: the allocation may change (20% or more)', lg_empty: 'Unassigned',
@@ -120,7 +120,7 @@ const I18N = {
     strip_proj: 'Projection', strip_off: 'Official now', strip_y23: '2023', strip_off_none: 'no official seats yet',
     th_projv: 'Projected', th_ci: 'Interval', th_prob: 'Probability', th_chg: 'vs 2023',
     last_seat: 'Last seat', vs: 'vs', by: 'by', votes_word: 'votes',
-    p_change: 'Probability the allocation changes',
+    p_change: 'Probability the final allocation is exactly this one',
     play_h: 'Seats in play', play_p: 'The 15 provinces where the central allocation is most fragile. Today: {n} of 52 have a seat in play (20% or more chance it changes).',
     th_prov: 'Province', th_dispute: 'Contest', th_sit: 'Situation', th_margin: 'Margin',
     sit_lose: '{a} loses its last seat in {p} of simulations', sit_win: '; {b} wins it in {q}', sit_win_only: '{b} wins a seat in {q} of simulations', sit_none: 'Stable allocation',
@@ -484,7 +484,7 @@ function renderTiles() {
     const x0 = g[0] * CELL, y0 = g[1] * CELL, sel = S.selProv === p.code, unsure = p.p_modal != null && 1 - p.p_modal >= .2 && mode === 'proj';
     const dim = hl && !hl.includes(p.code);
     h += `<g class="tile${sel ? ' sel' : ''}" data-code="${p.code}" tabindex="0" role="button" aria-label="${esc(provName(p))}"${dim ? ' opacity=".28"' : ''}>`;
-    h += `<title>${esc(provName(p))} · ${p.seats} ${t('seats_of')}${p.p_modal != null ? ' · ' + t('p_change') + ': ' + fpct((1 - p.p_modal) * 100, 0) : ''}</title>`;
+    h += `<title>${esc(provName(p))} · ${p.seats} ${t('seats_of')}${p.p_modal != null ? ' · ' + t('p_change') + ': ' + fpct(p.p_modal * 100, 0) : ''}</title>`;
     h += `<rect x="${x0 + 3}" y="${y0 + 3}" width="${CELL - 6}" height="${CELL - 6}" rx="6" fill="${css('--card')}" stroke="${sel ? css('--ink') : hl && !dim ? css('--ink2') : unsure ? css('--warn') : css('--line')}" stroke-width="${sel ? 4 : unsure || (hl && !dim) ? 3.5 : 1.5}"/>`;
     h += `<text class="lg" x="${x0 + 50}" y="${y0 + 22}" text-anchor="middle" font-size="15" font-weight="600" fill="${css('--ink2')}">${esc(SHORT[p.code] || provName(p))}</text>`;
     h += `<text class="sm" x="${x0 + 50}" y="${y0 + 24}" text-anchor="middle" font-size="21" font-weight="700" fill="${css('--ink2')}">${PLATE[p.code] || ''}</text>`;
@@ -597,11 +597,11 @@ function strip(p, mode, label) {
 function spark(x) {
   const keys = Object.keys(x.seat_dist || {}).map(Number).sort((a, b) => a - b);
   if (!keys.length) return '';
-  const lo = keys[0], hi = keys[keys.length - 1], n = hi - lo + 1, W = 12 * n, mx = Math.max(...keys.map(k => x.seat_dist[String(k)]));
+  const lo = keys[0], hi = keys[keys.length - 1], n = hi - lo + 1, bw = Math.max(3, Math.min(12, Math.floor(84 / n))), W = bw * n, mx = Math.max(...keys.map(k => x.seat_dist[String(k)]));
   let b = '', tip = [];
   for (let k = lo; k <= hi; k++) {
     const v = x.seat_dist[String(k)] || 0, hgt = Math.max(1, v / mx * 20);
-    b += `<rect x="${(k - lo) * 12 + 1}" y="${22 - hgt}" width="10" height="${hgt}" fill="${pcol(x.id)}"${k === x.seats_modal ? '' : ' fill-opacity=".4"'}/>`;
+    b += `<rect x="${(k - lo) * bw + .5}" y="${22 - hgt}" width="${bw - 1}" height="${hgt}" fill="${pcol(x.id)}"${k === x.seats_modal ? '' : ' fill-opacity=".4"'}/>`;
     tip.push(`${k}: ${fnum(v * 100, 0)}%`);
   }
   return `<svg class="spark" width="${W}" height="24" viewBox="0 0 ${W} 24"><title>${esc(tip.join(' · '))}</title>${b}<line x1="0" x2="${W}" y1="22.5" y2="22.5" stroke="${css('--line')}"/></svg>`;
@@ -628,7 +628,7 @@ function renderProvPanel() {
   h += '</tbody></table></div>';
   const c = p.closest_seat;
   if (c) h += `<div class="cs">${t('last_seat')}: <b style="color:${pcol(c.last_party)}">${esc(c.last_party)}</b> ${t('vs')} <b style="color:${pcol(c.next_party)}">${esc(c.next_party)}</b>${c.margin_votes != null ? ` ${t('by')} <b class="num">${fnum(c.margin_votes)}</b> ${t('votes_word')}` : ''}</div>`;
-  if (p.p_modal != null) h += `<div class="cs">${t('p_change')}: <b class="num">${fpct((1 - p.p_modal) * 100, 0)}</b></div>`;
+  if (p.p_modal != null) h += `<div class="cs">${t('p_change')}: <b class="num">${fpct(p.p_modal * 100, 0)}</b></div>`;
   el.innerHTML = h;
   $('prov-select').addEventListener('change', e => { if (e.target.value) selectProv(e.target.value); });
 }
