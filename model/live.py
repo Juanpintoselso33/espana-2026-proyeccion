@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from claude_tqdm import tqdm  # noqa: E402
 import collect  # noqa: E402
 import project  # noqa: E402
+import previa  # noqa: E402
 
 ROOT = project.ROOT
 OUT = ROOT / "data" / "out"
@@ -18,10 +19,11 @@ SITE = ROOT / "site-data"
 
 
 def push(msg):
-    for f in ("data.json", "history.json"):
+    files = [f for f in ("data.json", "history.json", "previa.json") if (OUT / f).exists()]
+    for f in files:
         shutil.copy(OUT / f, SITE / f)
     g = ["git", "-C", str(SITE)]
-    subprocess.run(g + ["add", "data.json", "history.json"], check=True)
+    subprocess.run(g + ["add"] + files, check=True)
     r = subprocess.run(g + ["commit", "-q", "-m", msg], capture_output=True, text=True)
     if r.returncode == 0:
         subprocess.run(g + ["push", "-q", "origin", "data"], check=True, timeout=60)
@@ -54,6 +56,10 @@ def main():
                 if not hist or hist[-1]["counted_pct"] != hp["counted_pct"]:
                     hist.append(hp)
             hf.write_text(json.dumps(hist, ensure_ascii=False))
+            try:
+                (OUT / "previa.json").write_text(json.dumps(previa.build(), ensure_ascii=False))
+            except Exception as e:
+                collect.log(f"previa falló: {e!r}")
             top = ", ".join(f"{r['id']} {r['seats_proj']} [{r['seats_lo']}-{r['seats_hi']}]" for r in out.get("parties", [])[:5])
             pushed = False
             if not a.no_push:

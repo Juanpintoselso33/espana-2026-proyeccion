@@ -1,0 +1,20905 @@
+[
+{
+"firm": "PSOE",
+"end": "2026-11-28",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 33.2,
+"seats": [
+136
+]
+},
+"VOX": {
+"pct": 14.5,
+"seats": [
+42
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+10
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "PSOE",
+"end": "2026-11-27",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 33.5,
+"seats": [
+137
+]
+},
+"VOX": {
+"pct": 14.1,
+"seats": [
+43
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/The Adelaide Review",
+"end": "2026-11-27",
+"sample": 900,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+130,
+136
+]
+},
+"PSOE": {
+"pct": 27.8,
+"seats": [
+107,
+112
+]
+},
+"VOX": {
+"pct": 16.6,
+"seats": [
+52,
+57
+]
+},
+"FA": {
+"pct": 8.7,
+"seats": [
+14,
+18
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "PSOE",
+"end": "2026-11-26",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 33.2,
+"seats": [
+137
+]
+},
+"VOX": {
+"pct": 14.3,
+"seats": [
+43
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/The Adelaide Review",
+"end": "2026-11-26",
+"sample": 900,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+132,
+138
+]
+},
+"PSOE": {
+"pct": 28.0,
+"seats": [
+108,
+113
+]
+},
+"VOX": {
+"pct": 16.4,
+"seats": [
+53,
+57
+]
+},
+"FA": {
+"pct": 8.0,
+"seats": [
+12,
+15
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/The Adelaide Review",
+"end": "2026-11-25",
+"sample": 902,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": [
+131,
+137
+]
+},
+"PSOE": {
+"pct": 28.1,
+"seats": [
+108,
+113
+]
+},
+"VOX": {
+"pct": 16.5,
+"seats": [
+53,
+57
+]
+},
+"FA": {
+"pct": 8.2,
+"seats": [
+13,
+16
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/The Adelaide Review",
+"end": "2026-11-24",
+"sample": 902,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+128,
+135
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+108,
+118
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+55,
+60
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+9,
+15
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-23",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 28.3,
+"seats": [
+117
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.3,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/The Adelaide Review",
+"end": "2026-11-23",
+"sample": 902,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+128,
+132
+]
+},
+"PSOE": {
+"pct": 28.2,
+"seats": [
+108,
+114
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+59,
+63
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+9,
+13
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.5,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "AtlasIntel/PollsterGraph",
+"end": "2026-11-23",
+"sample": 1045,
+"v": {
+"PP": {
+"pct": 29.1,
+"seats": [
+121
+]
+},
+"PSOE": {
+"pct": 29.8,
+"seats": [
+120
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+13
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-23",
+"sample": 5252,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+124,
+130
+]
+},
+"PSOE": {
+"pct": 28.6,
+"seats": [
+114,
+120
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+58,
+63
+]
+},
+"FA": {
+"pct": 5.5,
+"seats": [
+8,
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+4,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-23",
+"sample": 9456,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.9,
+"seats": [
+122
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+55
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-23",
+"sample": 13000,
+"v": {
+"PP": {
+"pct": 30.3,
+"seats": [
+123,
+129
+]
+},
+"PSOE": {
+"pct": 32.9,
+"seats": [
+132,
+138
+]
+},
+"VOX": {
+"pct": 15.3,
+"seats": [
+45,
+52
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+9,
+11
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.5,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-23",
+"sample": 7781,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 29.0,
+"seats": [
+115
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 5.0,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-22",
+"sample": 3000,
+"v": {
+"PP": {
+"pct": 31.7,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 27.3,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-22",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 27.8,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 16.4,
+"seats": [
+55
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+6
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-22",
+"sample": 7266,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 28.7,
+"seats": [
+114
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 4.9,
+"seats": [
+5
+]
+},
+"COMPROMIS": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-11-21",
+"sample": 1206,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+127,
+131
+]
+},
+"PSOE": {
+"pct": 28.8,
+"seats": [
+114,
+118
+]
+},
+"VOX": {
+"pct": 17.4,
+"seats": [
+59,
+63
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+11,
+12
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Cluster17/Agenda Pública",
+"end": "2026-11-21",
+"sample": 1358,
+"v": {
+"PP": {
+"pct": 30.2,
+"seats": [
+123
+]
+},
+"PSOE": {
+"pct": 32.6,
+"seats": [
+133
+]
+},
+"VOX": {
+"pct": 16.9,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+7
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GESOP/Prensa Ibérica",
+"end": "2026-11-21",
+"sample": 905,
+"v": {
+"PP": {
+"pct": 32.9,
+"seats": [
+131,
+136
+]
+},
+"PSOE": {
+"pct": 29.0,
+"seats": [
+110,
+116
+]
+},
+"VOX": {
+"pct": 17.5,
+"seats": [
+56,
+63
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+7,
+10
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+10,
+11
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.3,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-21",
+"sample": 3000,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+10
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-21",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.2,
+"seats": [
+115
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+58
+]
+},
+"FA": {
+"pct": 5.4,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+5
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.5,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-21",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+127,
+138
+]
+},
+"PSOE": {
+"pct": 31.6,
+"seats": [
+119,
+130
+]
+},
+"VOX": {
+"pct": 16.9,
+"seats": [
+49,
+59
+]
+},
+"FA": {
+"pct": 4.1,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-21",
+"sample": 4616,
+"v": {
+"PP": {
+"pct": 31.7,
+"seats": [
+124,
+130
+]
+},
+"PSOE": {
+"pct": 28.3,
+"seats": [
+113,
+119
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+58,
+63
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+4,
+5
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+5
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-21",
+"sample": 7500,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+127,
+136
+]
+},
+"PSOE": {
+"pct": 30.9,
+"seats": [
+116,
+127
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+51,
+61
+]
+},
+"FA": {
+"pct": 4.4,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-21",
+"sample": 7982,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+122
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-21",
+"sample": 12000,
+"v": {
+"PP": {
+"pct": 29.9,
+"seats": [
+121,
+127
+]
+},
+"PSOE": {
+"pct": 32.5,
+"seats": [
+131,
+137
+]
+},
+"VOX": {
+"pct": 15.8,
+"seats": [
+47,
+54
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+9,
+11
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-21",
+"sample": 6842,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 28.5,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 4.9,
+"seats": [
+5
+]
+},
+"COMPROMIS": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-20",
+"sample": 750,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+137
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+12
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Ateneo del Dato/elDiario.es",
+"end": "2026-11-20",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+126,
+139
+]
+},
+"PSOE": {
+"pct": 30.8,
+"seats": [
+112,
+129
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+50,
+63
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+8,
+12
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-20",
+"sample": 3000,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 26.6,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+11
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Celeste-Tel/Onda Cero",
+"end": "2026-11-20",
+"sample": 1100,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 28.1,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 0.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-11-20",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": null
+},
+"PSOE": {
+"pct": 28.7,
+"seats": null
+},
+"VOX": {
+"pct": 18.6,
+"seats": null
+},
+"FA": {
+"pct": 6.5,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-11-20",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+132,
+135
+]
+},
+"PSOE": {
+"pct": 27.2,
+"seats": [
+108,
+111
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+64,
+66
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+9,
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9,
+10
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7,
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 0.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-20",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": [
+124
+]
+},
+"PSOE": {
+"pct": 27.7,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.6,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-20",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+127,
+137
+]
+},
+"PSOE": {
+"pct": 31.2,
+"seats": [
+121,
+129
+]
+},
+"VOX": {
+"pct": 17.1,
+"seats": [
+50,
+60
+]
+},
+"FA": {
+"pct": 4.3,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-20",
+"sample": 4511,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+126,
+132
+]
+},
+"PSOE": {
+"pct": 28.0,
+"seats": [
+112,
+118
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+57,
+62
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+6,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10,
+11
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Ipsos/La Vanguardia",
+"end": "2026-11-20",
+"sample": 1999,
+"v": {
+"PP": {
+"pct": 30.3,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 29.8,
+"seats": [
+119
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 4.8,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 2.1,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Hamalgama Métrica/Vozpópuli",
+"end": "2026-11-20",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+98
+]
+},
+"VOX": {
+"pct": 20.6,
+"seats": [
+80
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-20",
+"sample": 7109,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+126
+]
+},
+"PSOE": {
+"pct": 27.9,
+"seats": [
+121
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+59
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-20",
+"sample": 11500,
+"v": {
+"PP": {
+"pct": 29.9,
+"seats": [
+121,
+127
+]
+},
+"PSOE": {
+"pct": 32.5,
+"seats": [
+131,
+136
+]
+},
+"VOX": {
+"pct": 15.9,
+"seats": [
+47,
+55
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+9,
+11
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Metroscopia",
+"end": "2026-11-19",
+"sample": null,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": null
+},
+"PSOE": {
+"pct": 30.0,
+"seats": null
+},
+"VOX": {
+"pct": 19.0,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "IMOP/El Confidencial",
+"end": "2026-11-19",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 31.7,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 27.4,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+11
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+12
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 2.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Winston/Artículo14",
+"end": "2026-11-19",
+"sample": 1482,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.2,
+"seats": [
+116
+]
+},
+"VOX": {
+"pct": 17.7,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 2.4,
+"seats": [
+6
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.6,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-11-19",
+"sample": 1010,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+132,
+139
+]
+},
+"PSOE": {
+"pct": 28.0,
+"seats": [
+107,
+114
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+58,
+64
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+8,
+13
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GAD3/Vocento",
+"end": "2026-11-19",
+"sample": 1501,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+5
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.9,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "More in Common",
+"end": "2026-11-19",
+"sample": 2315,
+"v": {
+"PP": {
+"pct": 28.9,
+"seats": null
+},
+"PSOE": {
+"pct": 28.0,
+"seats": null
+},
+"VOX": {
+"pct": 19.8,
+"seats": null
+},
+"FA": {
+"pct": 7.1,
+"seats": null
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": null
+},
+"SALF": {
+"pct": 2.3,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-19",
+"sample": 2600,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-19",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 29.5,
+"seats": [
+125
+]
+},
+"PSOE": {
+"pct": 27.9,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+6
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.4,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-19",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+127,
+139
+]
+},
+"PSOE": {
+"pct": 30.2,
+"seats": [
+115,
+123
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+56,
+62
+]
+},
+"FA": {
+"pct": 4.1,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-19",
+"sample": 4561,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+125,
+131
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+111,
+117
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+57,
+62
+]
+},
+"FA": {
+"pct": 5.5,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+4,
+5
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9,
+10
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 0.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-19",
+"sample": 6559,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+121
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+56
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-19",
+"sample": 11000,
+"v": {
+"PP": {
+"pct": 29.6,
+"seats": [
+119,
+126
+]
+},
+"PSOE": {
+"pct": 32.1,
+"seats": [
+129,
+135
+]
+},
+"VOX": {
+"pct": 16.3,
+"seats": [
+50,
+58
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9,
+12
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11,
+12
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-18",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 29.3,
+"seats": [
+123
+]
+},
+"PSOE": {
+"pct": 27.8,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+5
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.8,
+"seats": [
+9
+]
+},
+"PNV": {
+"pct": 0.4,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-18",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+128,
+140
+]
+},
+"PSOE": {
+"pct": 30.4,
+"seats": [
+116,
+125
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+53,
+61
+]
+},
+"FA": {
+"pct": 4.2,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-18",
+"sample": 2300,
+"v": {
+"PP": {
+"pct": 31.6,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+10
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-18",
+"sample": 4491,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+125,
+131
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+110,
+116
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+59,
+64
+]
+},
+"FA": {
+"pct": 5.5,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+4,
+5
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 0.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-18",
+"sample": 5704,
+"v": {
+"PP": {
+"pct": 30.4,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+120
+]
+},
+"VOX": {
+"pct": 18.7,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-18",
+"sample": 10500,
+"v": {
+"PP": {
+"pct": 29.4,
+"seats": [
+119,
+125
+]
+},
+"PSOE": {
+"pct": 31.8,
+"seats": [
+128,
+133
+]
+},
+"VOX": {
+"pct": 16.4,
+"seats": [
+50,
+58
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-17",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+121
+]
+},
+"PSOE": {
+"pct": 27.8,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 19.6,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+6
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+12
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.9,
+"seats": [
+10
+]
+},
+"PNV": {
+"pct": 0.5,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.0,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.7,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-17",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+128,
+139
+]
+},
+"PSOE": {
+"pct": 30.7,
+"seats": [
+118,
+127
+]
+},
+"VOX": {
+"pct": 17.0,
+"seats": [
+51,
+60
+]
+},
+"FA": {
+"pct": 4.0,
+"seats": [
+4,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-17",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.4,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-17",
+"sample": 4511,
+"v": {
+"PP": {
+"pct": 30.7,
+"seats": [
+123,
+129
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+108,
+114
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+62,
+67
+]
+},
+"FA": {
+"pct": 5.4,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3,
+5
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Ateneo del Dato)}}",
+"end": "2026-11-17",
+"sample": 28034,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": [
+120,
+134
+]
+},
+"PSOE": {
+"pct": 29.4,
+"seats": [
+109,
+124
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+62,
+68
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+13,
+18
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+8,
+10
+]
+},
+"JUNTS": {
+"pct": 0.9,
+"seats": [
+2,
+3
+]
+},
+"BILDU": {
+"pct": 1.7,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.6,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 0.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0,
+2
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-17",
+"sample": 4927,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+114
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-17",
+"sample": 10000,
+"v": {
+"PP": {
+"pct": 29.3,
+"seats": [
+117,
+124
+]
+},
+"PSOE": {
+"pct": 31.9,
+"seats": [
+129,
+134
+]
+},
+"VOX": {
+"pct": 16.4,
+"seats": [
+51,
+58
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-16",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 29.0,
+"seats": [
+121
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 2.1,
+"seats": [
+10
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 3.1,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-16",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+126,
+137
+]
+},
+"PSOE": {
+"pct": 30.6,
+"seats": [
+118,
+126
+]
+},
+"VOX": {
+"pct": 17.5,
+"seats": [
+55,
+62
+]
+},
+"FA": {
+"pct": 4.2,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-16",
+"sample": 3759,
+"v": {
+"PP": {
+"pct": 30.7,
+"seats": [
+123,
+129
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+108,
+114
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+62,
+67
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.4,
+"seats": [
+3,
+5
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-16",
+"sample": 4446,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+116
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-16",
+"sample": 9500,
+"v": {
+"PP": {
+"pct": 29.1,
+"seats": [
+116,
+123
+]
+},
+"PSOE": {
+"pct": 31.9,
+"seats": [
+129,
+134
+]
+},
+"VOX": {
+"pct": 16.5,
+"seats": [
+51,
+59
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-15",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 29.7,
+"seats": [
+125
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"BILDU": {
+"pct": 2.1,
+"seats": [
+10
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 2.1,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 3.0,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-15",
+"sample": 2500,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+125,
+136
+]
+},
+"PSOE": {
+"pct": 30.3,
+"seats": [
+118,
+124
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+57,
+64
+]
+},
+"FA": {
+"pct": 4.2,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-15",
+"sample": 3294,
+"v": {
+"PP": {
+"pct": 30.5,
+"seats": [
+124
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-15",
+"sample": 9000,
+"v": {
+"PP": {
+"pct": 28.8,
+"seats": [
+114,
+121
+]
+},
+"PSOE": {
+"pct": 31.8,
+"seats": [
+128,
+134
+]
+},
+"VOX": {
+"pct": 16.8,
+"seats": [
+53,
+61
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-15",
+"sample": 5923,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 27.8,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+67
+]
+},
+"FA": {
+"pct": 5.1,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-14",
+"sample": 3002,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+123,
+129
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+107,
+113
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+63,
+68
+]
+},
+"FA": {
+"pct": 5.5,
+"seats": [
+9,
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-14",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 30.2,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 7.1,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.8,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-14",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.4,
+"seats": [
+125,
+136
+]
+},
+"PSOE": {
+"pct": 29.9,
+"seats": [
+117,
+123
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+59,
+65
+]
+},
+"FA": {
+"pct": 4.2,
+"seats": [
+5,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-14",
+"sample": 2617,
+"v": {
+"PP": {
+"pct": 30.7,
+"seats": [
+126
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-14",
+"sample": 8500,
+"v": {
+"PP": {
+"pct": 28.6,
+"seats": [
+114,
+120
+]
+},
+"PSOE": {
+"pct": 31.7,
+"seats": [
+129,
+134
+]
+},
+"VOX": {
+"pct": 16.9,
+"seats": [
+54,
+61
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Cluster17/El Grand Continent",
+"end": "2026-11-13",
+"sample": 1525,
+"v": {
+"PP": {
+"pct": 30.4,
+"seats": [
+125
+]
+},
+"PSOE": {
+"pct": 29.9,
+"seats": [
+120
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+9
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "IMOP/El Confidencial",
+"end": "2026-11-13",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+128
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+11
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+12
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.7,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 2.2,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 0.9,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-13",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+123,
+134
+]
+},
+"PSOE": {
+"pct": 29.8,
+"seats": [
+116,
+123
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+61,
+67
+]
+},
+"FA": {
+"pct": 4.0,
+"seats": [
+4,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-11-13",
+"sample": null,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": null
+},
+"PSOE": {
+"pct": 28.2,
+"seats": null
+},
+"VOX": {
+"pct": 19.1,
+"seats": null
+},
+"FA": {
+"pct": 6.4,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-13",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.9,
+"seats": [
+9
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-13",
+"sample": 2348,
+"v": {
+"PP": {
+"pct": 30.6,
+"seats": [
+128
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-13",
+"sample": 5370,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+126,
+132
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+105,
+111
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+62,
+67
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+10,
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3,
+5
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+9,
+10
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2,
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.9,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-13",
+"sample": 8000,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+113,
+120
+]
+},
+"PSOE": {
+"pct": 31.7,
+"seats": [
+129,
+134
+]
+},
+"VOX": {
+"pct": 17.1,
+"seats": [
+55,
+62
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.8,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-11-12",
+"sample": 1013,
+"v": {
+"PP": {
+"pct": 30.6,
+"seats": [
+125,
+129
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+110,
+114
+]
+},
+"VOX": {
+"pct": 18.7,
+"seats": [
+64,
+68
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+11
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-12",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 25.5,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 20.4,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-12",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+124,
+137
+]
+},
+"PSOE": {
+"pct": 29.4,
+"seats": [
+113,
+121
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+61,
+70
+]
+},
+"FA": {
+"pct": 4.0,
+"seats": [
+4,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.3,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-12",
+"sample": 1901,
+"v": {
+"PP": {
+"pct": 30.4,
+"seats": [
+125
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.5,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-11-12",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+137,
+139
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+102,
+104
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+66,
+68
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11,
+12
+]
+},
+"ERC": {
+"pct": 1.9,
+"seats": [
+7,
+9
+]
+},
+"JUNTS": {
+"pct": 1.6,
+"seats": [
+7,
+9
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7,
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.5,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-12",
+"sample": 4620,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+126,
+132
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+104,
+109
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+62,
+69
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+10,
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 2.0,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-12",
+"sample": 7500,
+"v": {
+"PP": {
+"pct": 28.7,
+"seats": [
+114,
+120
+]
+},
+"PSOE": {
+"pct": 31.6,
+"seats": [
+128,
+134
+]
+},
+"VOX": {
+"pct": 17.1,
+"seats": [
+55,
+62
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-11",
+"sample": 1475,
+"v": {
+"PP": {
+"pct": 30.2,
+"seats": [
+125
+]
+},
+"PSOE": {
+"pct": 26.2,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+10
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-11",
+"sample": 3870,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+126,
+132
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+103,
+108
+]
+},
+"VOX": {
+"pct": 19.6,
+"seats": [
+63,
+70
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+10,
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 2.0,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-11",
+"sample": 7000,
+"v": {
+"PP": {
+"pct": 28.6,
+"seats": [
+113,
+120
+]
+},
+"PSOE": {
+"pct": 31.5,
+"seats": [
+129,
+134
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+55,
+62
+]
+},
+"FA": {
+"pct": 7.3,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11,
+13
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-10",
+"sample": 6500,
+"v": {
+"PP": {
+"pct": 28.3,
+"seats": [
+112,
+118
+]
+},
+"PSOE": {
+"pct": 31.4,
+"seats": [
+128,
+134
+]
+},
+"VOX": {
+"pct": 17.5,
+"seats": [
+57,
+64
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+10,
+13
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+11,
+14
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-09",
+"sample": 6000,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+113,
+119
+]
+},
+"PSOE": {
+"pct": 31.2,
+"seats": [
+127,
+132
+]
+},
+"VOX": {
+"pct": 17.5,
+"seats": [
+58,
+65
+]
+},
+"FA": {
+"pct": 7.5,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2,
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Winston/Artículo14",
+"end": "2026-11-08",
+"sample": 1501,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 18.7,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 8.4,
+"seats": [
+17
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.0,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.9,
+"seats": [
+5
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-08",
+"sample": 2531,
+"v": {
+"PP": {
+"pct": 30.5,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-08",
+"sample": 5500,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+113,
+120
+]
+},
+"PSOE": {
+"pct": 31.1,
+"seats": [
+127,
+132
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+57,
+64
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2,
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-08",
+"sample": 5460,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 27.7,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 5.0,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.4,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.7,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-07",
+"sample": 5000,
+"v": {
+"PP": {
+"pct": 28.7,
+"seats": [
+114,
+121
+]
+},
+"PSOE": {
+"pct": 31.0,
+"seats": [
+126,
+132
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+58,
+64
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2,
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-11-06",
+"sample": 1025,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": [
+135,
+139
+]
+},
+"PSOE": {
+"pct": 27.3,
+"seats": [
+104,
+108
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+63,
+66
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+8,
+10
+]
+},
+"PODEMOS": {
+"pct": 1.9,
+"seats": [
+1,
+2
+]
+},
+"SALF": {
+"pct": 0.4,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "IMOP/El Confidencial",
+"end": "2026-11-06",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 29.8,
+"seats": [
+126
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 19.9,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 8.1,
+"seats": [
+13
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-06",
+"sample": 1860,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-11-06",
+"sample": 4172,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+131,
+137
+]
+},
+"PSOE": {
+"pct": 25.2,
+"seats": [
+101,
+106
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+62,
+70
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+10,
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5,
+6
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+6
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-06",
+"sample": 4500,
+"v": {
+"PP": {
+"pct": 28.8,
+"seats": [
+115,
+122
+]
+},
+"PSOE": {
+"pct": 30.8,
+"seats": [
+126,
+132
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+57,
+64
+]
+},
+"FA": {
+"pct": 7.7,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9,
+12
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "GAD3/Vocento",
+"end": "2026-11-05",
+"sample": 1502,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+5
+]
+},
+"ERC": {
+"pct": 2.7,
+"seats": [
+12
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.6,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.4,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Ateneo del Dato/elDiario.es",
+"end": "2026-11-05",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+123,
+133
+]
+},
+"PSOE": {
+"pct": 28.6,
+"seats": [
+108,
+116
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+61,
+69
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+9,
+11
+]
+},
+"PODEMOS": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-11-05",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+138,
+140
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+99,
+101
+]
+},
+"VOX": {
+"pct": 19.3,
+"seats": [
+67,
+69
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9,
+10
+]
+},
+"ERC": {
+"pct": 2.0,
+"seats": [
+7,
+8
+]
+},
+"JUNTS": {
+"pct": 1.8,
+"seats": [
+8,
+9
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 2.4,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-05",
+"sample": 4000,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+114,
+120
+]
+},
+"PSOE": {
+"pct": 31.0,
+"seats": [
+126,
+132
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+56,
+63
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-11-04",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+126,
+139
+]
+},
+"PSOE": {
+"pct": 29.9,
+"seats": [
+115,
+123
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+58,
+64
+]
+},
+"FA": {
+"pct": 3.9,
+"seats": [
+4,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0,
+1
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-11-04",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 29.7,
+"seats": null
+},
+"PSOE": {
+"pct": 27.3,
+"seats": null
+},
+"VOX": {
+"pct": 18.6,
+"seats": null
+},
+"FA": {
+"pct": 7.1,
+"seats": null
+},
+"ERC": {
+"pct": 2.9,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": null
+},
+"BILDU": {
+"pct": 1.5,
+"seats": null
+},
+"PNV": {
+"pct": 0.7,
+"seats": null
+},
+"BNG": {
+"pct": 0.9,
+"seats": null
+},
+"CC": {
+"pct": 0.5,
+"seats": null
+},
+"ADELANTE": {
+"pct": 2.3,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": null
+},
+"SALF": {
+"pct": 1.6,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-11-04",
+"sample": 1422,
+"v": {
+"PP": {
+"pct": 31.3,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 25.5,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.1,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+5
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SW Demoscopia/La Séptima",
+"end": "2026-11-04",
+"sample": 3500,
+"v": {
+"PP": {
+"pct": 28.8,
+"seats": [
+116,
+122
+]
+},
+"PSOE": {
+"pct": 30.9,
+"seats": [
+125,
+131
+]
+},
+"VOX": {
+"pct": 17.0,
+"seats": [
+56,
+63
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11,
+14
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+10,
+12
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+3,
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+3,
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 1.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-11-03",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 32.7,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 24.7,
+"seats": [
+97
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+14
+]
+},
+"ERC": {
+"pct": 2.3,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Celeste-Tel/Onda Cero",
+"end": "2026-11-03",
+"sample": 1100,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+138
+]
+},
+"PSOE": {
+"pct": 25.7,
+"seats": [
+101
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 1.9,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "YouGov/Ara",
+"end": "2026-11-02",
+"sample": 1221,
+"v": {
+"PP": {
+"pct": 29.6,
+"seats": [
+112,
+130
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+96,
+113
+]
+},
+"VOX": {
+"pct": 20.3,
+"seats": [
+64,
+80
+]
+},
+"FA": {
+"pct": 9.2,
+"seats": [
+12,
+25
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+10,
+15
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+3,
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+5,
+9
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+2,
+5
+]
+},
+"ADELANTE": {
+"pct": 1.8,
+"seats": [
+2,
+4
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-11-01",
+"sample": 4893,
+"v": {
+"PP": {
+"pct": 32.7,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 26.6,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-10-30",
+"sample": 2505,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+133,
+139
+]
+},
+"PSOE": {
+"pct": 24.6,
+"seats": [
+97,
+103
+]
+},
+"VOX": {
+"pct": 19.3,
+"seats": [
+63,
+69
+]
+},
+"FA": {
+"pct": 7.5,
+"seats": [
+9,
+12
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+2,
+3
+]
+},
+"ERC": {
+"pct": 3.0,
+"seats": [
+9,
+11
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+5,
+6
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.4,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 1.9,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-10-30",
+"sample": 1024,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+131,
+135
+]
+},
+"PSOE": {
+"pct": 25.5,
+"seats": [
+99,
+103
+]
+},
+"VOX": {
+"pct": 19.9,
+"seats": [
+68,
+72
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+9,
+11
+]
+},
+"PODEMOS": {
+"pct": 2.4,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 2.6,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-10-30",
+"sample": 1527,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 25.8,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.4,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+6
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Descifrando la Guerra)}}",
+"end": "2026-10-30",
+"sample": 545074,
+"v": {
+"PP": {
+"pct": 27.2,
+"seats": [
+106,
+112
+]
+},
+"PSOE": {
+"pct": 29.6,
+"seats": [
+117,
+127
+]
+},
+"VOX": {
+"pct": 20.6,
+"seats": [
+72,
+81
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+11
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"BILDU": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.7,
+"seats": [
+2
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 1.1,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-10-29",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+140,
+142
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+100,
+102
+]
+},
+"VOX": {
+"pct": 19.3,
+"seats": [
+66,
+68
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9,
+10
+]
+},
+"ERC": {
+"pct": 2.0,
+"seats": [
+7,
+8
+]
+},
+"JUNTS": {
+"pct": 1.8,
+"seats": [
+8,
+9
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 2.4,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sondaxe/La Voz de Galicia",
+"end": "2026-10-28",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 29.2,
+"seats": null
+},
+"PSOE": {
+"pct": 26.9,
+"seats": null
+},
+"VOX": {
+"pct": 19.2,
+"seats": null
+},
+"FA": {
+"pct": 7.2,
+"seats": null
+},
+"ERC": {
+"pct": 2.6,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": null
+},
+"BILDU": {
+"pct": 1.4,
+"seats": null
+},
+"PNV": {
+"pct": 0.9,
+"seats": null
+},
+"BNG": {
+"pct": 0.9,
+"seats": null
+},
+"CC": {
+"pct": 0.3,
+"seats": null
+},
+"ADELANTE": {
+"pct": 2.0,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.0,
+"seats": null
+},
+"SALF": {
+"pct": 2.4,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Hamalgama Métrica/Vozpópuli",
+"end": "2026-10-28",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+137
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 19.9,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 5.4,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Vox/The Objective",
+"end": "2026-10-27",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 28.1,
+"seats": [
+114,
+118
+]
+},
+"PSOE": {
+"pct": 29.6,
+"seats": [
+117,
+121
+]
+},
+"VOX": {
+"pct": 20.2,
+"seats": [
+67,
+71
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+12,
+14
+]
+},
+"PODEMOS": {
+"pct": 1.9,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.1,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "PSOE",
+"end": "2026-10-25",
+"sample": null,
+"v": {
+"PP": {
+"pct": 29.0,
+"seats": null
+},
+"PSOE": {
+"pct": 30.0,
+"seats": null
+},
+"VOX": {
+"pct": 20.0,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "More in Common",
+"end": "2026-10-25",
+"sample": 2210,
+"v": {
+"PP": {
+"pct": 28.3,
+"seats": null
+},
+"PSOE": {
+"pct": 27.6,
+"seats": null
+},
+"VOX": {
+"pct": 20.8,
+"seats": null
+},
+"FA": {
+"pct": 7.8,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.6,
+"seats": null
+},
+"SALF": {
+"pct": 2.4,
+"seats": null
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-10-25",
+"sample": 3223,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+137
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.6,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-10-24",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": [
+142,
+144
+]
+},
+"PSOE": {
+"pct": 25.8,
+"seats": [
+100,
+102
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+64,
+66
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+8,
+9
+]
+},
+"ERC": {
+"pct": 2.0,
+"seats": [
+7,
+8
+]
+},
+"JUNTS": {
+"pct": 1.8,
+"seats": [
+8,
+9
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+1,
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 2.6,
+"seats": [
+1
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Winston/Artículo14",
+"end": "2026-10-23",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 29.4,
+"seats": [
+122
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+115
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+12
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-10-23",
+"sample": 4309,
+"v": {
+"PP": {
+"pct": 30.9,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.2,
+"seats": [
+2
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 1.7,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Ateneo del Dato/elDiario.es",
+"end": "2026-10-22",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+119,
+134
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+102,
+117
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+64,
+77
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+11,
+17
+]
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": [
+0,
+3
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-10-22",
+"sample": 3122,
+"v": {
+"PP": {
+"pct": 30.6,
+"seats": [
+125,
+131
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+103,
+109
+]
+},
+"VOX": {
+"pct": 19.9,
+"seats": [
+66,
+69
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+10,
+12
+]
+},
+"COMPROMIS": {
+"pct": 0.8,
+"seats": [
+2,
+3
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+8,
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+7,
+8
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.4,
+"seats": [
+0,
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+2,
+3
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-10-17",
+"sample": 3141,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 4.9,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.3,
+"seats": [
+3
+]
+},
+"ERC": {
+"pct": 2.1,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"BILDU": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"BNG": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"CC": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 2.0,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "IMOP/El Confidencial",
+"end": "2026-10-16",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 28.5,
+"seats": [
+123
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 20.0,
+"seats": [
+72
+]
+},
+"FA": {
+"pct": 8.9,
+"seats": [
+14
+]
+},
+"ERC": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"BNG": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 1.9,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.2,
+"seats": [
+0
+]
+}
+},
+"joint": [
+[
+"FA",
+"COMPROMIS"
+]
+]
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-10-14",
+"sample": 3007,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+132,
+137
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+101,
+106
+]
+},
+"VOX": {
+"pct": 19.5,
+"seats": [
+65,
+68
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+9,
+10
+]
+},
+"COMPROMIS": {
+"pct": 0.9,
+"seats": [
+3,
+4
+]
+},
+"ERC": {
+"pct": 2.5,
+"seats": [
+9
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6,
+7
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+5,
+6
+]
+},
+"BNG": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.8,
+"seats": [
+1,
+2
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-10-11",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.6,
+"seats": [
+141
+]
+},
+"PSOE": {
+"pct": 26.2,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.9,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-10-09",
+"sample": 1002,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+135,
+137
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+103,
+105
+]
+},
+"VOX": {
+"pct": 18.7,
+"seats": [
+64,
+66
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+10
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-10-09",
+"sample": 4125,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+67
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-10-08",
+"sample": 800,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+123,
+140
+]
+},
+"PSOE": {
+"pct": 28.1,
+"seats": [
+105,
+117
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+63,
+74
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+5,
+7
+]
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GESOP/Prensa Ibérica",
+"end": "2026-10-08",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 28.7,
+"seats": [
+121,
+125
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+108,
+112
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+68,
+72
+]
+},
+"FA": {
+"pct": 8.0,
+"seats": [
+14,
+17
+]
+},
+"COMPROMIS": {
+"pct": 2.5,
+"seats": [
+9,
+11
+]
+},
+"ERC": {
+"pct": 1.9,
+"seats": [
+4,
+6
+]
+},
+"PODEMOS": {
+"pct": 2.6,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0,
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GAD3/Vocento",
+"end": "2026-10-08",
+"sample": 1077,
+"v": {
+"PP": {
+"pct": 31.4,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.6,
+"seats": [
+10
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Hamalgama Métrica/Vozpópuli",
+"end": "2026-10-08",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.4,
+"seats": [
+144
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.6,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 5.4,
+"seats": [
+5
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-10-08",
+"sample": null,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": null
+},
+"PSOE": {
+"pct": 28.0,
+"seats": null
+},
+"VOX": {
+"pct": 18.8,
+"seats": null
+},
+"FA": {
+"pct": 6.3,
+"seats": null
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": null
+},
+"ERC": {
+"pct": 1.2,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": null
+},
+"BILDU": {
+"pct": 1.1,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.2,
+"seats": null
+},
+"SALF": {
+"pct": 1.8,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-10-08",
+"sample": 2017,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.6,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "IMOP/El Confidencial",
+"end": "2026-10-07",
+"sample": 900,
+"v": {
+"PP": {
+"pct": 30.4,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-10-07",
+"sample": 1011,
+"v": {
+"PP": {
+"pct": 34.0,
+"seats": [
+139,
+143
+]
+},
+"PSOE": {
+"pct": 28.2,
+"seats": [
+107,
+111
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+61,
+65
+]
+},
+"FA": {
+"pct": 3.6,
+"seats": [
+3,
+5
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+1,
+2
+]
+},
+"SALF": {
+"pct": 0.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Target Point)}}",
+"end": "2026-10-06",
+"sample": 45025,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+117
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.3,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 2.6,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-10-06",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.1,
+"seats": [
+146,
+148
+]
+},
+"PSOE": {
+"pct": 25.0,
+"seats": [
+98,
+102
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+61,
+64
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+6,
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+6,
+7
+]
+},
+"ERC": {
+"pct": 2.9,
+"seats": [
+10,
+11
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4,
+5
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+1,
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.9,
+"seats": [
+2,
+4
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-10-03",
+"sample": 8171,
+"v": {
+"PP": {
+"pct": 31.3,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.3,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-10-03",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.4,
+"seats": [
+143
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-10-02",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.0,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+5
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.3,
+"seats": [
+0
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.5,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.3,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Winston/Artículo14",
+"end": "2026-10-01",
+"sample": 1201,
+"v": {
+"PP": {
+"pct": 31.3,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 24.9,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+10
+]
+},
+"PODEMOS": {
+"pct": 3.9,
+"seats": [
+4
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Ateneo del Dato/elDiario.es",
+"end": "2026-10-01",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 33.2,
+"seats": [
+129,
+141
+]
+},
+"PSOE": {
+"pct": 27.5,
+"seats": [
+102,
+109
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+62,
+71
+]
+},
+"FA": {
+"pct": 7.0,
+"seats": [
+10,
+14
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-10-01",
+"sample": 2116,
+"v": {
+"PP": {
+"pct": 32.6,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.5,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-09-28",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.6,
+"seats": null
+},
+"PSOE": {
+"pct": 27.4,
+"seats": null
+},
+"VOX": {
+"pct": 18.4,
+"seats": null
+},
+"FA": {
+"pct": 5.6,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": null
+},
+"SALF": {
+"pct": 2.0,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-09-26",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 33.9,
+"seats": [
+145
+]
+},
+"PSOE": {
+"pct": 25.7,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+5
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-09-25",
+"sample": 1104,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 25.3,
+"seats": [
+101
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+67
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Celeste-Tel/Onda Cero",
+"end": "2026-09-21",
+"sample": 1100,
+"v": {
+"PP": {
+"pct": 33.9,
+"seats": [
+147
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+101
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-09-21",
+"sample": 1017,
+"v": {
+"PP": {
+"pct": 34.7,
+"seats": [
+144,
+148
+]
+},
+"PSOE": {
+"pct": 26.3,
+"seats": [
+102,
+105
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+58,
+61
+]
+},
+"FA": {
+"pct": 4.5,
+"seats": [
+6,
+7
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 1.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-09-18",
+"sample": 1399,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.8,
+"seats": [
+14
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-09-11",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 33.7,
+"seats": null
+},
+"PSOE": {
+"pct": 26.8,
+"seats": null
+},
+"VOX": {
+"pct": 18.6,
+"seats": null
+},
+"FA": {
+"pct": 6.1,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": null
+},
+"SALF": {
+"pct": 1.8,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-09-10",
+"sample": 1012,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+135,
+136
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+106,
+107
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+66,
+67
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+10
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-09-10",
+"sample": 1190,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+13
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Hamalgama Métrica/Vozpópuli",
+"end": "2026-09-08",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.6,
+"seats": [
+145
+]
+},
+"PSOE": {
+"pct": 25.1,
+"seats": [
+101
+]
+},
+"VOX": {
+"pct": 19.3,
+"seats": [
+67
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Target Point)}}",
+"end": "2026-09-04",
+"sample": 34042,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 26.8,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-09-03",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.5,
+"seats": [
+147,
+149
+]
+},
+"PSOE": {
+"pct": 24.9,
+"seats": [
+98,
+100
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+62,
+64
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+7,
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+2,
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GAD3/ABC",
+"end": "2026-09-03",
+"sample": 1010,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+105
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 7.0,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.3,
+"seats": [
+10
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-09-03",
+"sample": 1284,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-09-02",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": null
+},
+"PSOE": {
+"pct": 27.6,
+"seats": null
+},
+"VOX": {
+"pct": 17.8,
+"seats": null
+},
+"FA": {
+"pct": 5.7,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": null
+},
+"SALF": {
+"pct": 2.2,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "More in Common",
+"end": "2026-08-28",
+"sample": 2144,
+"v": {
+"PP": {
+"pct": 28.7,
+"seats": null
+},
+"PSOE": {
+"pct": 27.0,
+"seats": null
+},
+"VOX": {
+"pct": 20.3,
+"seats": null
+},
+"FA": {
+"pct": 6.6,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": null
+},
+"SALF": {
+"pct": 2.3,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-08-28",
+"sample": 1197,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 25.7,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-08-27",
+"sample": 1500,
+"v": {
+"PP": {
+"pct": 34.3,
+"seats": [
+145
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+100
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.3,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.7,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-08-26",
+"sample": 2173,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": [
+143
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+101
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.4,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Cluster17/Agenda Pública",
+"end": "2026-08-25",
+"sample": 1637,
+"v": {
+"PP": {
+"pct": 30.1,
+"seats": null
+},
+"PSOE": {
+"pct": 28.1,
+"seats": null
+},
+"VOX": {
+"pct": 16.1,
+"seats": null
+},
+"FA": {
+"pct": 6.1,
+"seats": null
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": null
+},
+"ERC": {
+"pct": 1.6,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": null
+},
+"BILDU": {
+"pct": 1.1,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": null
+},
+"SALF": {
+"pct": 1.7,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-08-21",
+"sample": 1211,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-08-12",
+"sample": 1428,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.2,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-08-07",
+"sample": 1227,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.2,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.1,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+4
+]
+},
+"PODEMOS": {
+"pct": 3.9,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-08-06",
+"sample": 1690,
+"v": {
+"PP": {
+"pct": 33.8,
+"seats": [
+149
+]
+},
+"PSOE": {
+"pct": 26.0,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 17.0,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 2.1,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.3,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-08-04",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.2,
+"seats": [
+145,
+147
+]
+},
+"PSOE": {
+"pct": 25.2,
+"seats": [
+101,
+103
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+61,
+63
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+8,
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2,
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-08-01",
+"sample": 910,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 27.2,
+"seats": [
+105
+]
+},
+"VOX": {
+"pct": 18.6,
+"seats": [
+65
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-07-24",
+"sample": 1099,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-07-20",
+"sample": 1014,
+"v": {
+"PP": {
+"pct": 34.9,
+"seats": [
+145,
+149
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+104,
+108
+]
+},
+"VOX": {
+"pct": 16.5,
+"seats": [
+55,
+57
+]
+},
+"FA": {
+"pct": 3.8,
+"seats": [
+5,
+6
+]
+},
+"PODEMOS": {
+"pct": 4.1,
+"seats": [
+3,
+4
+]
+},
+"SALF": {
+"pct": 1.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-07-20",
+"sample": 3690,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": [
+138,
+143
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+104,
+109
+]
+},
+"VOX": {
+"pct": 17.3,
+"seats": [
+58,
+61
+]
+},
+"FA": {
+"pct": 7.4,
+"seats": [
+11,
+12
+]
+},
+"COMPROMIS": {
+"pct": 2.3,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4,
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6,
+7
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5,
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+1,
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1,
+2
+]
+},
+"PODEMOS": {
+"pct": 3.0,
+"seats": [
+1
+]
+}
+},
+"joint": []
+},
+{
+"firm": "KeyData/Público",
+"end": "2026-07-17",
+"sample": null,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 26.3,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-07-17",
+"sample": 1004,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+141,
+143
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+106,
+108
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+60,
+62
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+8
+]
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-07-17",
+"sample": 1401,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 27.5,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-07-10",
+"sample": 1304,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "ODEC/Mediaflows–UV",
+"end": "2026-07-09",
+"sample": 2005,
+"v": {
+"PP": {
+"pct": 29.5,
+"seats": [
+121
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+73
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.6,
+"seats": [
+12
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GESOP/Prensa Ibérica",
+"end": "2026-07-09",
+"sample": 1001,
+"v": {
+"PP": {
+"pct": 29.4,
+"seats": [
+123,
+127
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+108,
+112
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+64,
+68
+]
+},
+"FA": {
+"pct": 7.7,
+"seats": [
+14,
+16
+]
+},
+"COMPROMIS": {
+"pct": 2.3,
+"seats": [
+11,
+12
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 4.0,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Sondaxe)}}",
+"end": "2026-07-06",
+"sample": 44020,
+"v": {
+"PP": {
+"pct": 28.7,
+"seats": null
+},
+"PSOE": {
+"pct": 27.2,
+"seats": null
+},
+"VOX": {
+"pct": 17.2,
+"seats": null
+},
+"FA": {
+"pct": 5.9,
+"seats": null
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": null
+},
+"ERC": {
+"pct": 0.9,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": null
+},
+"BILDU": {
+"pct": 0.7,
+"seats": null
+},
+"PNV": {
+"pct": 0.5,
+"seats": null
+},
+"BNG": {
+"pct": 0.2,
+"seats": null
+},
+"CC": {
+"pct": 0.1,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": null
+},
+"SALF": {
+"pct": 2.8,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Hamalgama Métrica/Vozpópuli",
+"end": "2026-07-06",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.8,
+"seats": [
+146
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 18.8,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-07-04",
+"sample": 1416,
+"v": {
+"PP": {
+"pct": 33.6,
+"seats": [
+147
+]
+},
+"PSOE": {
+"pct": 25.7,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 16.9,
+"seats": [
+58
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 2.3,
+"seats": [
+9
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-07-03",
+"sample": 2237,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-07-01",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.5,
+"seats": [
+146,
+148
+]
+},
+"PSOE": {
+"pct": 25.0,
+"seats": [
+99,
+100
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+60,
+62
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+8,
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+2,
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "rowspan=\"2\"| CIS {{smaller|(Demócrata)}}",
+"end": "2026-06-30",
+"sample": 26019,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 30.4,
+"seats": [
+121
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 7.1,
+"seats": [
+9
+]
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-06-29",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": null
+},
+"PSOE": {
+"pct": 28.0,
+"seats": null
+},
+"VOX": {
+"pct": 17.2,
+"seats": null
+},
+"FA": {
+"pct": 5.8,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": null
+},
+"SALF": {
+"pct": 2.1,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Ipsos/La Vanguardia",
+"end": "2026-06-29",
+"sample": 1306,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 7.6,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.8,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.6,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.0,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "More in Common",
+"end": "2026-06-28",
+"sample": 2277,
+"v": {
+"PP": {
+"pct": 31.3,
+"seats": null
+},
+"PSOE": {
+"pct": 25.7,
+"seats": null
+},
+"VOX": {
+"pct": 17.1,
+"seats": null
+},
+"FA": {
+"pct": 8.2,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": null
+},
+"SALF": {
+"pct": 2.2,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-06-26",
+"sample": null,
+"v": {
+"PP": {
+"pct": 33.5,
+"seats": null
+},
+"PSOE": {
+"pct": 27.3,
+"seats": null
+},
+"VOX": {
+"pct": 17.5,
+"seats": null
+},
+"FA": {
+"pct": 5.7,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": null
+},
+"SALF": {
+"pct": 1.7,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-06-26",
+"sample": 1844,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 26.8,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-06-19",
+"sample": 1472,
+"v": {
+"PP": {
+"pct": 33.0,
+"seats": [
+136
+]
+},
+"PSOE": {
+"pct": 27.1,
+"seats": [
+105
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-06-18",
+"sample": 1022,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+139,
+141
+]
+},
+"PSOE": {
+"pct": 25.6,
+"seats": [
+105,
+107
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+61,
+63
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+10,
+11
+]
+},
+"PODEMOS": {
+"pct": 3.2,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-06-12",
+"sample": 1297,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 27.7,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-06-11",
+"sample": 1994,
+"v": {
+"PP": {
+"pct": 32.6,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 7.0,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 0.8,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.0,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.7,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-06-05",
+"sample": 1691,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 28.2,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Ateneo del Dato)}}",
+"end": "2026-06-04",
+"sample": 24024,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 28.1,
+"seats": [
+114
+]
+},
+"VOX": {
+"pct": 16.3,
+"seats": [
+54
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+12
+]
+},
+"PODEMOS": {
+"pct": 2.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-06-01",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": null
+},
+"PSOE": {
+"pct": 27.7,
+"seats": null
+},
+"VOX": {
+"pct": 17.4,
+"seats": null
+},
+"FA": {
+"pct": 6.2,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": null
+},
+"SALF": {
+"pct": 2.1,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-05-30",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 33.9,
+"seats": [
+147
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+105
+]
+},
+"VOX": {
+"pct": 17.4,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+6
+]
+},
+"COMPROMIS": {
+"pct": 2.1,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.1,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "InvyMark/laSexta",
+"end": "2026-05-29",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": null
+},
+"PSOE": {
+"pct": 27.8,
+"seats": null
+},
+"VOX": {
+"pct": 17.6,
+"seats": null
+},
+"FA": {
+"pct": 5.5,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": null
+},
+"SALF": {
+"pct": 1.7,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-05-29",
+"sample": 1160,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 28.8,
+"seats": [
+114
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+58
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-05-28",
+"sample": 1007,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+134,
+136
+]
+},
+"PSOE": {
+"pct": 25.4,
+"seats": [
+103,
+105
+]
+},
+"VOX": {
+"pct": 18.9,
+"seats": [
+67,
+69
+]
+},
+"FA": {
+"pct": 5.3,
+"seats": [
+5,
+6
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GAD3/ABC",
+"end": "2026-05-28",
+"sample": 1011,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": [
+141
+]
+},
+"PSOE": {
+"pct": 26.8,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 17.1,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+2
+]
+},
+"CC": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"ADELANTE": {
+"pct": 1.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.1,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-05-27",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 34.7,
+"seats": [
+148,
+151
+]
+},
+"PSOE": {
+"pct": 25.1,
+"seats": [
+100,
+103
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+58,
+60
+]
+},
+"FA": {
+"pct": 6.3,
+"seats": [
+9,
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-05-22",
+"sample": 1009,
+"v": {
+"PP": {
+"pct": 34.8,
+"seats": [
+144,
+148
+]
+},
+"PSOE": {
+"pct": 27.7,
+"seats": [
+107,
+111
+]
+},
+"VOX": {
+"pct": 16.0,
+"seats": [
+54,
+56
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+7,
+9
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 1.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-05-22",
+"sample": 1291,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 29.1,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 18.5,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.3,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Target Point)}}",
+"end": "2026-05-18",
+"sample": 34016,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 27.4,
+"seats": [
+118
+]
+},
+"VOX": {
+"pct": 19.0,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 0.8,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 0.4,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 2.3,
+"seats": [
+1
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-05-15",
+"sample": 1026,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 28.7,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 6.2,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.6,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-05-08",
+"sample": 1377,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+132
+]
+},
+"PSOE": {
+"pct": 29.0,
+"seats": [
+116
+]
+},
+"VOX": {
+"pct": 18.2,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-05-01",
+"sample": 1542,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 28.3,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-04-29",
+"sample": 1205,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+138
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+116
+]
+},
+"VOX": {
+"pct": 17.2,
+"seats": [
+57
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+1
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-04-27",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.3,
+"seats": null
+},
+"PSOE": {
+"pct": 28.4,
+"seats": null
+},
+"VOX": {
+"pct": 17.9,
+"seats": null
+},
+"FA": {
+"pct": 5.7,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.5,
+"seats": null
+},
+"SALF": {
+"pct": 2.3,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Ateneo del Dato",
+"end": "2026-04-26",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.7,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 27.5,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+9
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "More in Common",
+"end": "2026-04-25",
+"sample": 2547,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": null
+},
+"PSOE": {
+"pct": 28.0,
+"seats": null
+},
+"VOX": {
+"pct": 17.1,
+"seats": null
+},
+"FA": {
+"pct": 7.7,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.9,
+"seats": null
+},
+"SALF": {
+"pct": 1.8,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-04-24",
+"sample": 1844,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 28.5,
+"seats": [
+114
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+56
+]
+},
+"FA": {
+"pct": 5.9,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "KeyData/Público",
+"end": "2026-04-23",
+"sample": null,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 27.5,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 17.7,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-04-18",
+"sample": 1712,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 16.9,
+"seats": [
+59
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.4,
+"seats": [
+2
+]
+},
+"SALF": {
+"pct": 2.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-04-17",
+"sample": 1301,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 28.7,
+"seats": [
+116
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+58
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Ateneo del Dato)}}",
+"end": "2026-04-10",
+"sample": 34020,
+"v": {
+"PP": {
+"pct": 30.9,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.9,
+"seats": [
+115
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+10
+]
+},
+"PODEMOS": {
+"pct": 2.1,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-04-10",
+"sample": 1597,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 29.1,
+"seats": [
+117
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+60
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-04-09",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 32.8,
+"seats": [
+140,
+142
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+107,
+109
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+62,
+64
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+8,
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Ipsos/La Vanguardia",
+"end": "2026-04-08",
+"sample": 1058,
+"v": {
+"PP": {
+"pct": 30.9,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+117
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 2.2,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 1.8,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-04-03",
+"sample": 1107,
+"v": {
+"PP": {
+"pct": 30.8,
+"seats": [
+127
+]
+},
+"PSOE": {
+"pct": 29.3,
+"seats": [
+119
+]
+},
+"VOX": {
+"pct": 18.7,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-03-31",
+"sample": 1958,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 27.7,
+"seats": [
+113
+]
+},
+"VOX": {
+"pct": 17.1,
+"seats": [
+58
+]
+},
+"FA": {
+"pct": 7.7,
+"seats": [
+12
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.6,
+"seats": [
+1
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-03-27",
+"sample": 1228,
+"v": {
+"PP": {
+"pct": 31.6,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 28.8,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 19.3,
+"seats": [
+67
+]
+},
+"FA": {
+"pct": 5.4,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.9,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-03-26",
+"sample": 1114,
+"v": {
+"PP": {
+"pct": 31.7,
+"seats": [
+131,
+133
+]
+},
+"PSOE": {
+"pct": 27.6,
+"seats": [
+112,
+114
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+63,
+64
+]
+},
+"FA": {
+"pct": 6.9,
+"seats": [
+9,
+10
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sumar",
+"end": "2026-03-25",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": [
+120,
+122
+]
+},
+"PSOE": {
+"pct": 30.0,
+"seats": [
+116,
+118
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 6.3,
+"seats": [
+9,
+10
+]
+},
+"PODEMOS": {
+"pct": 3.0,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-03-25",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": null
+},
+"PSOE": {
+"pct": 28.6,
+"seats": null
+},
+"VOX": {
+"pct": 18.7,
+"seats": null
+},
+"FA": {
+"pct": 5.8,
+"seats": null
+},
+"PODEMOS": {
+"pct": 2.7,
+"seats": null
+},
+"SALF": {
+"pct": 1.6,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-03-23",
+"sample": 1002,
+"v": {
+"PP": {
+"pct": 34.6,
+"seats": [
+143,
+147
+]
+},
+"PSOE": {
+"pct": 27.9,
+"seats": [
+107,
+111
+]
+},
+"VOX": {
+"pct": 15.8,
+"seats": [
+54,
+56
+]
+},
+"FA": {
+"pct": 4.9,
+"seats": [
+6,
+8
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 0.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-03-21",
+"sample": 1100,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 18.0,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-03-20",
+"sample": 1086,
+"v": {
+"PP": {
+"pct": 31.1,
+"seats": [
+128
+]
+},
+"PSOE": {
+"pct": 29.0,
+"seats": [
+110
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 5.1,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-03-13",
+"sample": 2541,
+"v": {
+"PP": {
+"pct": 30.7,
+"seats": [
+124
+]
+},
+"PSOE": {
+"pct": 28.9,
+"seats": [
+112
+]
+},
+"VOX": {
+"pct": 20.3,
+"seats": [
+74
+]
+},
+"FA": {
+"pct": 5.1,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.7,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Target Point)}}",
+"end": "2026-03-06",
+"sample": 44016,
+"v": {
+"PP": {
+"pct": 30.4,
+"seats": null
+},
+"PSOE": {
+"pct": 28.4,
+"seats": null
+},
+"VOX": {
+"pct": 18.7,
+"seats": null
+},
+"FA": {
+"pct": 6.6,
+"seats": null
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": null
+},
+"ERC": {
+"pct": 0.8,
+"seats": null
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": null
+},
+"BILDU": {
+"pct": 0.8,
+"seats": null
+},
+"PNV": {
+"pct": 0.6,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.2,
+"seats": null
+},
+"SALF": {
+"pct": 2.4,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-03-06",
+"sample": 1741,
+"v": {
+"PP": {
+"pct": 31.0,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 28.4,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+68
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.6,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-03-04",
+"sample": 1428,
+"v": {
+"PP": {
+"pct": 30.5,
+"seats": [
+129
+]
+},
+"PSOE": {
+"pct": 28.3,
+"seats": [
+109
+]
+},
+"VOX": {
+"pct": 19.5,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 5.0,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-02-27",
+"sample": 1969,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 26.4,
+"seats": [
+108
+]
+},
+"VOX": {
+"pct": 18.3,
+"seats": [
+64
+]
+},
+"FA": {
+"pct": 8.4,
+"seats": [
+14
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.7,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 4.1,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-02-27",
+"sample": 2307,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 20.1,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.2,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-02-23",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 30.2,
+"seats": null
+},
+"PSOE": {
+"pct": 27.7,
+"seats": null
+},
+"VOX": {
+"pct": 18.8,
+"seats": null
+},
+"FA": {
+"pct": 5.9,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.3,
+"seats": null
+},
+"SALF": {
+"pct": 2.3,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Ateneo del Dato/elDiario.es",
+"end": "2026-02-22",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 29.4,
+"seats": [
+118,
+121
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+106,
+109
+]
+},
+"VOX": {
+"pct": 20.3,
+"seats": [
+73,
+77
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+11
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+2
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-02-20",
+"sample": 1841,
+"v": {
+"PP": {
+"pct": 31.9,
+"seats": [
+130
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 20.3,
+"seats": [
+73
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-02-19",
+"sample": 1005,
+"v": {
+"PP": {
+"pct": 30.5,
+"seats": [
+128,
+130
+]
+},
+"PSOE": {
+"pct": 25.8,
+"seats": [
+105,
+107
+]
+},
+"VOX": {
+"pct": 20.3,
+"seats": [
+72,
+73
+]
+},
+"FA": {
+"pct": 6.7,
+"seats": [
+9,
+10
+]
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": [
+3,
+4
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-02-13",
+"sample": 1200,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+140
+]
+},
+"PSOE": {
+"pct": 25.0,
+"seats": [
+98
+]
+},
+"VOX": {
+"pct": 18.4,
+"seats": [
+66
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+11
+]
+},
+"PODEMOS": {
+"pct": 4.2,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 2.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-02-13",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.1,
+"seats": [
+142,
+144
+]
+},
+"PSOE": {
+"pct": 25.9,
+"seats": [
+100,
+102
+]
+},
+"VOX": {
+"pct": 18.1,
+"seats": [
+64,
+66
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+9,
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 4.3,
+"seats": [
+2,
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-02-12",
+"sample": 1635,
+"v": {
+"PP": {
+"pct": 32.0,
+"seats": [
+131
+]
+},
+"PSOE": {
+"pct": 26.7,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 20.1,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 5.7,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.9,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.0,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Data10/Okdiario",
+"end": "2026-02-10",
+"sample": null,
+"v": {
+"PP": {
+"pct": 31.6,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 26.0,
+"seats": [
+107
+]
+},
+"VOX": {
+"pct": 19.5,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 6.6,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.1,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.3,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 2.2,
+"seats": [
+0
+]
+},
+"SALF": {
+"pct": 2.9,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Logoslab)}}",
+"end": "2026-02-06",
+"sample": 34027,
+"v": {
+"PP": {
+"pct": 27.8,
+"seats": [
+117
+]
+},
+"PSOE": {
+"pct": 27.4,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 20.0,
+"seats": [
+78
+]
+},
+"FA": {
+"pct": 6.4,
+"seats": [
+9
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 2.4,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-02-06",
+"sample": 2012,
+"v": {
+"PP": {
+"pct": 31.8,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+104
+]
+},
+"VOX": {
+"pct": 19.6,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 6.0,
+"seats": [
+10
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+4
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 3.9,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-02-02",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.2,
+"seats": null
+},
+"PSOE": {
+"pct": 27.7,
+"seats": null
+},
+"VOX": {
+"pct": 18.0,
+"seats": null
+},
+"FA": {
+"pct": 6.4,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.7,
+"seats": null
+},
+"SALF": {
+"pct": 1.6,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "Sigma Dos/El Mundo",
+"end": "2026-01-30",
+"sample": 1819,
+"v": {
+"PP": {
+"pct": 32.4,
+"seats": [
+139
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+61
+]
+},
+"FA": {
+"pct": 8.2,
+"seats": [
+13
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 0.9,
+"seats": [
+3
+]
+},
+"JUNTS": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 4.6,
+"seats": [
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-01-30",
+"sample": 1289,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 20.0,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 5.8,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+5
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.2,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.1,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-01-25",
+"sample": 1003,
+"v": {
+"PP": {
+"pct": 34.4,
+"seats": [
+141,
+145
+]
+},
+"PSOE": {
+"pct": 27.0,
+"seats": [
+105,
+109
+]
+},
+"VOX": {
+"pct": 16.6,
+"seats": [
+56,
+59
+]
+},
+"FA": {
+"pct": 5.0,
+"seats": [
+6,
+8
+]
+},
+"PODEMOS": {
+"pct": 5.1,
+"seats": [
+3,
+5
+]
+},
+"SALF": {
+"pct": 0.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-01-23",
+"sample": 1594,
+"v": {
+"PP": {
+"pct": 32.1,
+"seats": [
+134
+]
+},
+"PSOE": {
+"pct": 26.0,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.9,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 5.6,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.2,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "KeyData/Público",
+"end": "2026-01-22",
+"sample": null,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+137
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+106
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+63
+]
+},
+"FA": {
+"pct": 7.2,
+"seats": [
+11
+]
+},
+"COMPROMIS": {
+"pct": 2.0,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.2,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"PODEMOS": {
+"pct": 4.2,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "DYM/Henneo",
+"end": "2026-01-18",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.7,
+"seats": null
+},
+"PSOE": {
+"pct": 27.1,
+"seats": null
+},
+"VOX": {
+"pct": 16.9,
+"seats": null
+},
+"FA": {
+"pct": 5.2,
+"seats": null
+},
+"PODEMOS": {
+"pct": 4.9,
+"seats": null
+},
+"SALF": {
+"pct": 0.7,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-01-16",
+"sample": 1001,
+"v": {
+"PP": {
+"pct": 32.6,
+"seats": [
+135
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 19.4,
+"seats": [
+69
+]
+},
+"FA": {
+"pct": 5.2,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.1,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.6,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "Target Point/El Debate",
+"end": "2026-01-15",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": [
+126,
+128
+]
+},
+"PSOE": {
+"pct": 26.1,
+"seats": [
+106,
+108
+]
+},
+"VOX": {
+"pct": 19.2,
+"seats": [
+68,
+70
+]
+},
+"FA": {
+"pct": 8.0,
+"seats": [
+12,
+13
+]
+},
+"PODEMOS": {
+"pct": 3.2,
+"seats": [
+2,
+3
+]
+},
+"SALF": {
+"pct": 1.8,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "GESOP/Prensa Ibérica",
+"end": "2026-01-15",
+"sample": 1002,
+"v": {
+"PP": {
+"pct": 30.0,
+"seats": [
+125,
+130
+]
+},
+"PSOE": {
+"pct": 26.5,
+"seats": [
+105,
+110
+]
+},
+"VOX": {
+"pct": 17.8,
+"seats": [
+63,
+68
+]
+},
+"FA": {
+"pct": 8.3,
+"seats": [
+16,
+18
+]
+},
+"COMPROMIS": {
+"pct": 2.2,
+"seats": [
+10,
+11
+]
+},
+"ERC": {
+"pct": 1.0,
+"seats": [
+3,
+4
+]
+},
+"PODEMOS": {
+"pct": 4.3,
+"seats": [
+3,
+5
+]
+},
+"SALF": {
+"pct": 1.7,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "SocioMétrica/El Español",
+"end": "2026-01-10",
+"sample": 1300,
+"v": {
+"PP": {
+"pct": 32.5,
+"seats": [
+142
+]
+},
+"PSOE": {
+"pct": 25.7,
+"seats": [
+102
+]
+},
+"VOX": {
+"pct": 17.9,
+"seats": [
+62
+]
+},
+"FA": {
+"pct": 6.5,
+"seats": [
+9
+]
+},
+"COMPROMIS": {
+"pct": 2.1,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.3,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.5,
+"seats": [
+8
+]
+},
+"BILDU": {
+"pct": 0.9,
+"seats": [
+4
+]
+},
+"PNV": {
+"pct": 1.1,
+"seats": [
+3
+]
+},
+"BNG": {
+"pct": 0.5,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 3.8,
+"seats": [
+4
+]
+},
+"SALF": {
+"pct": 2.1,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "CIS {{smaller|(Logoslab)}}",
+"end": "2026-01-10",
+"sample": 24006,
+"v": {
+"PP": {
+"pct": 28.0,
+"seats": [
+117
+]
+},
+"PSOE": {
+"pct": 27.5,
+"seats": [
+111
+]
+},
+"VOX": {
+"pct": 20.0,
+"seats": [
+77
+]
+},
+"FA": {
+"pct": 7.0,
+"seats": [
+11
+]
+},
+"PODEMOS": {
+"pct": 3.2,
+"seats": [
+3
+]
+},
+"SALF": {
+"pct": 2.0,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-01-10",
+"sample": 1083,
+"v": {
+"PP": {
+"pct": 32.3,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.9,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.7,
+"seats": [
+70
+]
+},
+"FA": {
+"pct": 5.0,
+"seats": [
+8
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.0,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+},
+{
+"firm": "NC Report/La Razón",
+"end": "2026-01-09",
+"sample": 1000,
+"v": {
+"PP": {
+"pct": 33.5,
+"seats": [
+145,
+147
+]
+},
+"PSOE": {
+"pct": 26.3,
+"seats": [
+103,
+105
+]
+},
+"VOX": {
+"pct": 17.6,
+"seats": [
+60,
+62
+]
+},
+"FA": {
+"pct": 6.1,
+"seats": [
+9,
+10
+]
+},
+"COMPROMIS": {
+"pct": 1.8,
+"seats": [
+7
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6,
+7
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+6
+]
+},
+"BILDU": {
+"pct": 1.0,
+"seats": [
+5
+]
+},
+"PNV": {
+"pct": 0.8,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"PODEMOS": {
+"pct": 4.4,
+"seats": [
+2,
+3
+]
+}
+},
+"joint": []
+},
+{
+"firm": "40dB/Prisa",
+"end": "2026-01-05",
+"sample": 2000,
+"v": {
+"PP": {
+"pct": 31.5,
+"seats": null
+},
+"PSOE": {
+"pct": 27.1,
+"seats": null
+},
+"VOX": {
+"pct": 17.9,
+"seats": null
+},
+"FA": {
+"pct": 5.9,
+"seats": null
+},
+"PODEMOS": {
+"pct": 3.5,
+"seats": null
+},
+"SALF": {
+"pct": 2.1,
+"seats": null
+}
+},
+"joint": []
+},
+{
+"firm": "EM-Analytics/Electomanía",
+"end": "2026-01-03",
+"sample": 1316,
+"v": {
+"PP": {
+"pct": 32.2,
+"seats": [
+133
+]
+},
+"PSOE": {
+"pct": 26.8,
+"seats": [
+103
+]
+},
+"VOX": {
+"pct": 19.8,
+"seats": [
+71
+]
+},
+"FA": {
+"pct": 4.7,
+"seats": [
+7
+]
+},
+"COMPROMIS": {
+"pct": 1.9,
+"seats": [
+8
+]
+},
+"ERC": {
+"pct": 1.5,
+"seats": [
+6
+]
+},
+"JUNTS": {
+"pct": 1.4,
+"seats": [
+7
+]
+},
+"BILDU": {
+"pct": 1.1,
+"seats": [
+6
+]
+},
+"PNV": {
+"pct": 1.0,
+"seats": [
+2
+]
+},
+"BNG": {
+"pct": 0.4,
+"seats": [
+1
+]
+},
+"CC": {
+"pct": 0.2,
+"seats": [
+1
+]
+},
+"ADELANTE": {
+"pct": 0.1,
+"seats": [
+0
+]
+},
+"PODEMOS": {
+"pct": 4.5,
+"seats": [
+5
+]
+},
+"SALF": {
+"pct": 1.5,
+"seats": [
+0
+]
+}
+},
+"joint": []
+}
+]
