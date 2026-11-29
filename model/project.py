@@ -131,7 +131,7 @@ def load(src, P):
     return home, provs, munis
 
 
-def design(munis, provs):
+def design(munis, provs, use_size=True):
     """Build X (2023 composition per elector) and the party list."""
     tot23 = defaultdict(float)
     for m in munis:
@@ -156,9 +156,10 @@ def design(munis, provs):
             Xn[idx & (s[:, 0] == 0)] = mean
     cen = np.array([max(m["censo"], 10) for m in munis], float)
     z = (np.log10(cen) - 3.5) / 1.5
-    Xn = np.hstack([Xn, 0.05 * np.clip(z, 0, None)[:, None], 0.05 * np.clip(-z, 0, None)[:, None],
-                    0.05 * np.ones((len(munis), 1))])
-    cols = cols + ["SIZE_UP", "SIZE_DOWN", "CONST"]
+    if use_size:  # extrapolates wildly while only tiny towns are counted; enabled from 3% of census
+        Xn = np.hstack([Xn, 0.05 * np.clip(z, 0, None)[:, None], 0.05 * np.clip(-z, 0, None)[:, None],
+                        0.05 * np.ones((len(munis), 1))])
+        cols = cols + ["SIZE_UP", "SIZE_DOWN", "CONST"]
     parties = sorted({p for pr in provs for p in pr["running"]})
     parties.append("BLANK")
     return Xn, cols, parties
@@ -238,7 +239,8 @@ def last_seat(votes, seats, names):
 def run(src, n_sims=400, seed=1, now=None):
     P = load_party_maps()
     home, provs, munis = load(src, P)
-    X, cols, parties = design(munis, provs)
+    _cc = sum(m["censo_counted"] for m in munis) / max(sum(m["censo"] for m in munis), 1)
+    X, cols, parties = design(munis, provs, use_size=_cc >= 0.03)
     pi = {p: i for i, p in enumerate(parties)}
     n, npar, nprov = len(munis), len(parties), len(provs)
     prov = np.array([m["prov"] for m in munis])
