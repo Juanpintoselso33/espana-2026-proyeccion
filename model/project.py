@@ -296,7 +296,22 @@ def run(src, n_sims=400, seed=1, now=None):
     valid23 = v23(ant["votosValidos"])
 
     if result_status == "pre":
-        out.update({"turnout_partial": None, "turnout_proj": None, "parties": [], "blocs": [], "provinces": []})
+        # pending: structure only (no projected or partial numbers), so the page can draw every
+        # section as "pendiente" until the first results arrive
+        out.update({"turnout_partial": None, "turnout_proj": None, "parties": [], "blocs": [], "sims": None,
+                    "p_first": None})
+        out["provinces"] = [{"code": pr["code"], "name": pr["name"], "ccaa": pr["ccaa"], "seats": pr["seats"],
+                             "counted_pct": 0, "parties": [], "closest_seat": None, "p_modal": None,
+                             "parl_2023": pr["parl23"]} for pr in provs]
+        groups = defaultdict(list)
+        for pr in provs:
+            groups[pr["ccaa"]].append(pr)
+        out["ccaa"] = sorted([{"name": k, "seats": sum(x["seats"] for x in g), "provinces": [x["code"] for x in g],
+                               "parties": []} for k, g in groups.items()], key=lambda r: -r["seats"])
+        out["turnout_avances"] = turnout_block(home)
+        out["senate"] = senate_block(src, P)
+        out["summary"] = summary_block(home)
+        out["parl_2023"] = parl_2023(home, P)
         return out, {"munis": export_munis(munis, provs, P)}
 
     counted_votes, rate, pending, B = project_point(X, Y, w, f, censo, V, prov, nprov, run_mask)

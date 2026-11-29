@@ -31,6 +31,28 @@ def push(msg):
     return False
 
 
+def step(src, out_dir, sims, write_munis):
+    """One projection step from raw files in `src` to data.json/history.json/munis.json in `out_dir`.
+    Before the count, data.json is the 'pre' document (structure only, no numbers): the page shows
+    every section as pending. history.json starts with the first real count."""
+    out, aux = project.run(src, sims)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    if write_munis and aux and aux.get("munis") is not None:
+        (out_dir / "munis.json").write_text(json.dumps(aux["munis"], ensure_ascii=False, separators=(",", ":")))
+    (out_dir / "data.json").write_text(json.dumps(out, ensure_ascii=False))
+    hf = out_dir / "history.json"
+    hist = json.loads(hf.read_text()) if hf.exists() else []
+    hist = [h for h in hist if not h.get("forecast")]
+    if out["status"] == "pre":
+        hist = []
+    else:
+        hp = project.history_point(out)
+        if not hist or hist[-1]["counted_pct"] != hp["counted_pct"]:
+            hist.append(hp)
+    hf.write_text(json.dumps(hist, ensure_ascii=False))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--interval", type=int, default=120)
@@ -41,40 +63,18 @@ def main():
     bar = tqdm(desc="29N en vivo", unit="ciclo", goal="proyección del Congreso cada ~2 min")
     bar.info(fuente="Interior vía Chrome", sims=a.sims, intervalo=f"{a.interval}s")
     last_munis = 0
+    last_status = None
     while True:
         t0 = time.time()
         try:
             bar.status("bajando datos")
-            home = collect.cycle()
+            collect.cycle()
             bar.status("proyectando")
-            out, aux = project.run(collect.LATEST, a.sims)
-            if aux and aux.get("munis") is not None and (time.time() - last_munis > 300 or out["status"] == "final"):
-                (OUT / "munis.json").write_text(json.dumps(aux["munis"], ensure_ascii=False, separators=(",", ":")))
+            due = time.time() - last_munis > 300 or last_status in (None, "pre")
+            out = step(collect.LATEST, OUT, a.sims, due)
+            if due:
                 last_munis = time.time()
-            if out["status"] == "pre":
-                # before the count: the same page shows the poll forecast in the same schema
-                polls = previa.load_polls()
-                from datetime import date
-                avg, n_firms = previa.average(polls, max(date.fromisoformat(r["end"]) for r in polls))
-                fc = previa.forecast_data(avg)
-                fc["polls_n_firms"] = n_firms
-                (OUT / "forecast.json").write_text(json.dumps(fc, ensure_ascii=False))
-                out = fc
-            OUT.mkdir(parents=True, exist_ok=True)
-            (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False))
-            hf = OUT / "history.json"
-            hist = json.loads(hf.read_text()) if hf.exists() else []
-            if out["status"] == "forecast":
-                hist = [{**project.history_point(out), "t": "Previa", "forecast": True}]
-            else:
-                if not hist or not hist[0].get("forecast"):
-                    fcf = OUT / "forecast.json"
-                    if fcf.exists():
-                        hist = [{**project.history_point(json.loads(fcf.read_text())), "t": "Previa", "forecast": True}] + hist
-                hp = project.history_point(out)
-                if not hist or hist[-1]["counted_pct"] != hp["counted_pct"]:
-                    hist.append(hp)
-            hf.write_text(json.dumps(hist, ensure_ascii=False))
+            last_status = out["status"]
             try:
                 (OUT / "previa.json").write_text(json.dumps(previa.build(), ensure_ascii=False))
             except Exception as e:
