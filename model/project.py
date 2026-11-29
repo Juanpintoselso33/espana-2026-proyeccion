@@ -439,8 +439,15 @@ def run(src, n_sims=400, seed=1, now=None):
                           "p_modal": round(p_modal, 3)})
     out["provinces"] = provs_out
     # seats of the most likely allocation in each province, summed (adds up to 350)
+    # it is THE central figure everywhere (table, hemicycle, blocs), so the page shows one number per party
     for r in out["parties"]:
         r["seats_modal_sum"] = int(modal_nat[pi[r["id"]]])
+        r["seats_proj"] = r["seats_modal_sum"]
+        r["seats_lo"], r["seats_hi"] = min(r["seats_lo"], r["seats_proj"]), max(r["seats_hi"], r["seats_proj"])
+    for b in out["blocs"]:
+        b["seats_proj"] = int(sum(modal_nat[pi[p]] for p in b["parties"] if p in pi))
+        b["seats_lo"], b["seats_hi"] = min(b["seats_lo"], b["seats_proj"]), max(b["seats_hi"], b["seats_proj"])
+    out["parties"].sort(key=lambda r: (-r["seats_proj"], -r["pct_proj"]))
     # joint simulations for the coalition calculator
     keep = [p for p in parties if p != "BLANK" and (seats_sims[:, pi[p]].max() > 0 or nat_official.get(p, 0) > 0)]
     out["sims"] = {"parties": keep, "rows": seats_sims[:, [pi[p] for p in keep]].tolist()}

@@ -54,10 +54,45 @@ def js(code):
     return out
 
 
+_PW = None  # Playwright page, used instead of AppleScript when COLLECT_BACKEND=playwright (Windows)
+
+
+def _pw_page():
+    global _PW
+    if _PW is None:
+        from playwright.sync_api import sync_playwright
+        pw = sync_playwright().start()
+        ctx = pw.chromium.launch_persistent_context(str(ROOT / "data" / "pw-profile"), channel="chrome",
+                                                    headless=False, viewport={"width": 1200, "height": 800})
+        _PW = ctx.pages[0] if ctx.pages else ctx.new_page()
+        _PW.goto(f"https://{HOST}/", wait_until="domcontentloaded", timeout=60000)
+        time.sleep(8)
+    return _PW
+
+
+def _pw_fetch(path):
+    page = _pw_page()
+    return page.evaluate(
+        "p => fetch(p,{cache:'no-store'}).then(r=>(r.status==200&&(r.headers.get('content-type')||'').includes('json'))"
+        "?r.text():('ERR'+r.status)).catch(e=>'ERRX'+e.message)", path)
+
+
+def _check(path, text):
+    if text.startswith("ERR"):
+        raise RuntimeError(f"{path}: {text[:40]}")
+    try:
+        json.loads(text)
+    except ValueError as e:  # empty or truncated body: treat like a bot challenge so the tab gets reloaded
+        raise RuntimeError(f"ERRjson {path}: {e}; {len(text)} bytes")
+    return text
+
+
 def fetch(path, key):
     """Start an async fetch in the page, then poll until it lands; return the text."""
+    if os.environ.get("COLLECT_BACKEND") == "playwright":
+        return _check(path, _pw_fetch(path))
     js(f"window.__es=window.__es||{{}};window.__es['{key}']=null;"
-       f"fetch('{path}',{{cache:'no-store'}}).then(r=>r.ok?r.text():('ERR'+r.status)).then(t=>window.__es['{key}']=t)"
+       f"fetch('{path}',{{cache:'no-store'}}).then(r=>(r.status==200&&(r.headers.get('content-type')||'').includes('json'))?r.text():('ERR'+r.status)).then(t=>window.__es['{key}']=t)"
        f".catch(e=>window.__es['{key}']='ERRX'+e.message);'started'")
     for _ in range(120):
         time.sleep(0.5)
@@ -71,11 +106,23 @@ def fetch(path, key):
     for off in range(0, size, step):
         parts.append(js(f"window.__es['{key}'].substr({off},{step})"))
     js(f"delete window.__es['{key}'];'ok'")
-    text = "".join(parts)
-    if text.startswith("ERR"):
-        raise RuntimeError(f"{path}: {text[:40]}")
-    json.loads(text)
-    return text
+    return _check(path, "".join(parts))
+
+
+def fetch_retry(path, key):
+    """The site's bot check expires after a while and answers 202/html; reloading the tab renews it."""
+    try:
+        return fetch(path, key)
+    except RuntimeError as e:
+        if "ERR" not in str(e) and "timeout" not in str(e):
+            raise
+        log(f"  desafío anti-bot ({e}); recargo la pestaña")
+        if os.environ.get("COLLECT_BACKEND") == "playwright":
+            _pw_page().reload(wait_until="domcontentloaded", timeout=60000)
+        else:
+            js("location.reload();'ok'")
+        time.sleep(15)
+        return fetch(path, key)
 
 
 def save(name, text, stamp_dir=None):
@@ -88,7 +135,7 @@ def save(name, text, stamp_dir=None):
 def cycle(force_all=False):
     stamp_dir = RAW / time.strftime("%Y%m%d-%H%M%S")
     stamp_dir.mkdir(exist_ok=True)
-    home_txt = fetch(API + "getHome/2", "home")
+    home_txt = fetch_retry(API + "getHome/2", "home")
     home = json.loads(home_txt)
     save("home", home_txt, stamp_dir)
     state_f = LATEST / "_envios.json"
@@ -101,13 +148,13 @@ def cycle(force_all=False):
     nat = home["escrutinio"]
     log(f"home ok · escrutado {nat['porcMesasEscrutadas']['pro']}% · {len(changed)} provincias a bajar")
     try:
-        save("senate", fetch(API + "getHome/3", "sen"), stamp_dir)
+        save("senate", fetch_retry(API + "getHome/3", "sen"), stamp_dir)
     except Exception as e:
         log(f"  senado: falló ({e})")
     for p, env in changed:
         sid = p["id"]["scopeId"]
         try:
-            txt = fetch(f"{API}getScopeData/{sid}/1/2/1/1/90", "p" + p["codigo"])
+            txt = fetch_retry(f"{API}getScopeData/{sid}/1/2/1/1/90", "p" + p["codigo"])
         except Exception as e:
             log(f"  {p['nombre']}: falló ({e})")
             continue
