@@ -101,3 +101,8 @@ select{background:var(--card);border:1px solid var(--line);border-radius:6px;pad
 .cs{background:var(--line2);border-radius:8px;padding:8px 10px;margin:10px 0;font-size:13.5px}
 .method p{max-width:900px}
 .foot{padding:20px 0 40px;text-align:center}
+/* tabs (shared) */
+.navl a.on{background:rgba(255,255,255,.16);color:#fff;font-weight:600}
+@media(max-width:820px){.navl{display:flex!important}.brand{display:none}}
+.banner a{color:inherit;font-weight:700;text-decoration:underline;white-space:nowrap}
+.banner{font-size:16px}

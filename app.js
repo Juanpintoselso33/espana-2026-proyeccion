@@ -1,20 +1,4 @@
 /* Spain 2026 general election - live projection dashboard. No build step, no CDNs. */
-const DATA_BASE = location.hostname.endsWith('github.io')
-  ? 'https://raw.githubusercontent.com/Juanpintoselso33/espana-2026-proyeccion/data/'
-  : './';
-const POLL_MS = 90000;
-const GH_REPO = 'Juanpintoselso33/espana-2026-proyeccion';
-// raw.githubusercontent caches branch URLs ~5 min; commit-pinned URLs are fresh. Resolve the
-// latest commit of the `data` branch (GitHub API, 60 req/h per visitor) and fall back to the branch.
-async function dataBase() {
-  if (DATA_BASE === './') return DATA_BASE;
-  try {
-    const r = await fetch(`https://api.github.com/repos/${GH_REPO}/commits/data`, { headers: { Accept: 'application/vnd.github.sha' }, cache: 'no-store' });
-    if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) return `https://raw.githubusercontent.com/${GH_REPO}/${sha}/`; }
-  } catch (e) { /* fall through */ }
-  return DATA_BASE;
-}
-
 /* Left-to-right ideological order; unknown ids go where "*" is. */
 const ORDER = ['PODEMOS','FA','COMPROMIS','BILDU','ERC','BNG','PSOE','PNV','JUNTS','CC','*','UPN','PP','SALF','VOX'];
 const SMALL_WORDS = ['de','del','la','las','los','el','y','i'];
@@ -39,7 +23,8 @@ const I18N = {
     map_leader: 'lidera', map_none: 'sin datos', prov_select: 'Elegir provincia…',
     seats_of: 'escaños', counted_in: 'escrutado', proj_seats: 'Proyección', off_seats: 'Oficial hoy',
     last_seat: 'Último escaño', vs: 'frente a', by: 'por', votes_word: 'votos',
-    pre_banner: 'Esperando los primeros resultados a las 21:00 (hora de Madrid).',
+    pre_banner: 'Esperando los primeros resultados a las 21:00 (hora de Madrid).', pre_link: 'Mientras tanto, mirá los pronósticos',
+    nav_live: 'En vivo', nav_fc: 'Pronósticos', nav_polls: 'Encuestas', nav_turnout: 'Participación',
     pre_empty: 'Aún no hay recuento.',
     live_ok: 'En vivo', live_err: 'Sin conexión; datos de', live_final: 'Resultado final', live_pre: 'Pendiente',
     method_h: 'Metodología',
@@ -66,7 +51,8 @@ const I18N = {
     map_leader: 'leads', map_none: 'no data', prov_select: 'Choose province…',
     seats_of: 'seats', counted_in: 'counted', proj_seats: 'Projected', off_seats: 'Official now',
     last_seat: 'Last seat', vs: 'vs', by: 'by', votes_word: 'votes',
-    pre_banner: 'Waiting for first results at 21:00 (Madrid time).',
+    pre_banner: 'Waiting for first results at 21:00 (Madrid time).', pre_link: 'Meanwhile, see the forecasts',
+    nav_live: 'Live', nav_fc: 'Forecasts', nav_polls: 'Polls', nav_turnout: 'Turnout',
     pre_empty: 'No count yet.',
     live_ok: 'Live', live_err: 'Offline; data from', live_final: 'Final result', live_pre: 'Waiting',
     method_h: 'Methodology',
@@ -88,7 +74,7 @@ const fpct = (v, d = 1) => v == null || isNaN(v) ? '–' : fnum(v, d) + (S.lang 
 const fsigned = (v, d = 0) => v == null || isNaN(v) ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '±') + fnum(Math.abs(v), d);
 function pretty(n) {
   return String(n || '').toLowerCase().split(' ').map((w, i) => (i && SMALL_WORDS.includes(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
-    .replace(/(\/)(\w)/g, (m, a, b) => a + b.toUpperCase());
+    .replace(/(\/)(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const isPre = () => !S.data || S.data.status === 'pre';
@@ -140,7 +126,8 @@ function setLive() {
 function renderHeader() {
   const d = S.data, pre = isPre();
   $('h-updated').textContent = d.updated || '–';
-  const b = $('banner'); b.hidden = !pre; b.textContent = pre ? t('pre_banner') : '';
+  const b = $('banner'); b.hidden = !pre;
+  b.innerHTML = pre ? esc(t('pre_banner')) + ' <a href="previa.html#pronosticos">' + esc(t('pre_link')) + ' →</a>' : '';
   $('h-counted').textContent = pre ? '0 %' : fpct(d.counted_pct);
   $('h-bar').style.width = (pre ? 0 : Math.max(0, Math.min(100, d.counted_pct))) + '%';
   $('h-census').textContent = pre ? '–' : fpct(d.census_counted_pct);
