@@ -99,6 +99,7 @@ def load(src, P):
             official[pid26(p["codigo"], P26)] = official.get(pid26(p["codigo"], P26), 0) + v(p["cargos"])
         ant = sc["escrutinioAnt"][0]
         pct23 = defaultdict(float)
+        seats23 = defaultdict(int)
         valid23 = v23(ant["votosValidos"])
         for p in sc["escrutinio"]["partidos"]:
             if p["codigo"] == "00":
@@ -106,8 +107,9 @@ def load(src, P):
             for x in p.get("partidosEnfrentamiento") or []:
                 if x.get("convocatoria") == "07-23":
                     pct23[pid26(p["codigo"], P26)] += 100 * v23(x["votos"]) / max(valid23, 1)
+                    seats23[pid26(p["codigo"], P26)] += v23(x["cargos"])
         provs.append({"code": pm["codigo"], "name": pm["nombre"], "seats": pm["escrutinio"]["cargos"],
-                      "running": running, "official": official, "pct23": dict(pct23),
+                      "running": running, "official": official, "pct23": dict(pct23), "seats23": dict(seats23),
                       "counted_pct": v(pm["escrutinio"]["porcMesasEscrutadas"])})
         si = len(provs) - 1
         for m in j["mapa"]:
@@ -380,17 +382,29 @@ def run(src, n_sims=400, seed=1, now=None):
     out["blocs"] = blocs
 
     provs_out = []
+    modal_nat = np.zeros(npar, int)
     for s, pr in enumerate(provs):
         vp, vpart = point_prov[s], partial_prov[s]
         tp, tpart = vp.sum(), vpart.sum()
         st = prov_seat_sims[s]
+        # central allocation: d'Hondt on the point projection (sums to the province's seats)
+        vpt = vp.copy()
+        vpt[blank_i] = 0
+        modal = dhondt(vpt[None, :], pr["seats"], np.array([vp.sum()]))[0] if tp > 0 else np.zeros(npar, int)
+        p_modal = float((st == modal[None, :]).all(1).mean())
+        modal_nat[:] += modal
         rows = []
         for p in pr["running"]:
             j = pi[p]
+            m = int(modal[j])
             row = {"id": p, "pct_partial": pct(vpart[j], tpart), "pct_proj": pct(vp[j], tp),
                    "pct_2023": round(pr["pct23"].get(p, 0), 2) if p in pr["pct23"] else None,
+                   "seats_2023": pr["seats23"].get(p, 0),
                    "seats_official": pr["official"].get(p, 0), "seats_proj": int(np.median(st[:, j])),
-                   "seats_lo": int(np.percentile(st[:, j], 5)), "seats_hi": int(np.percentile(st[:, j], 95))}
+                   "seats_modal": m,
+                   "seats_lo": int(np.percentile(st[:, j], 5)), "seats_hi": int(np.percentile(st[:, j], 95)),
+                   "p_up": round(float((st[:, j] > m).mean()), 3), "p_down": round(float((st[:, j] < m).mean()), 3),
+                   "seat_dist": {str(k): round(c / len(st), 3) for k, c in enumerate(np.bincount(st[:, j])) if c}}
             if row["pct_proj"] >= 1 or row["seats_hi"] > 0 or row["seats_official"] > 0:
                 rows.append(row)
         rows.sort(key=lambda r: -r["pct_proj"])
@@ -398,8 +412,15 @@ def run(src, n_sims=400, seed=1, now=None):
         vpp[blank_i] = 0
         ls = last_seat(vpp, pr["seats"], parties) if tp > 0 else None
         provs_out.append({"code": pr["code"], "name": pr["name"], "seats": pr["seats"],
-                          "counted_pct": pr["counted_pct"], "parties": rows, "closest_seat": ls})
+                          "counted_pct": pr["counted_pct"], "parties": rows, "closest_seat": ls,
+                          "p_modal": round(p_modal, 3)})
     out["provinces"] = provs_out
+    # seats of the most likely allocation in each province, summed (adds up to 350)
+    for r in out["parties"]:
+        r["seats_modal_sum"] = int(modal_nat[pi[r["id"]]])
+    # joint simulations for the coalition calculator
+    keep = [r["id"] for r in out["parties"] if r["seats_hi"] > 0 or r["seats_official"] > 0]
+    out["sims"] = {"parties": keep, "rows": seats_sims[:, [pi[p] for p in keep]].tolist()}
     return out, {"B": B, "cols": cols, "parties": parties}
 
 
