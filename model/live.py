@@ -1,0 +1,74 @@
+"""Live loop: collect changed provinces through Chrome -> project -> push data.json/history.json
+to the `data` branch (worktree at ./site-data). The dashboard reads them from raw.githubusercontent.
+
+Usage: uv run --with numpy --with scipy --with tqdm python model/live.py [--interval 120] [--no-push]
+"""
+import argparse, os, shutil, subprocess, sys, time
+from pathlib import Path
+
+sys.path.insert(0, os.path.expanduser("~/.claude/tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from claude_tqdm import tqdm  # noqa: E402
+import collect  # noqa: E402
+import project  # noqa: E402
+
+ROOT = project.ROOT
+OUT = ROOT / "data" / "out"
+SITE = ROOT / "site-data"
+
+
+def push(msg):
+    for f in ("data.json", "history.json"):
+        shutil.copy(OUT / f, SITE / f)
+    g = ["git", "-C", str(SITE)]
+    subprocess.run(g + ["add", "data.json", "history.json"], check=True)
+    r = subprocess.run(g + ["commit", "-q", "-m", msg], capture_output=True, text=True)
+    if r.returncode == 0:
+        subprocess.run(g + ["push", "-q", "origin", "data"], check=True, timeout=60)
+        return True
+    return False
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--interval", type=int, default=120)
+    ap.add_argument("--sims", type=int, default=400)
+    ap.add_argument("--no-push", action="store_true")
+    a = ap.parse_args()
+    bar = tqdm(desc="29N en vivo", unit="ciclo", goal="proyección del Congreso cada ~2 min")
+    bar.info(fuente="Interior vía Chrome", sims=a.sims, intervalo=f"{a.interval}s")
+    while True:
+        t0 = time.time()
+        try:
+            bar.status("bajando datos")
+            home = collect.cycle()
+            bar.status("proyectando")
+            out, _ = project.run(collect.LATEST, a.sims)
+            OUT.mkdir(parents=True, exist_ok=True)
+            import json
+            (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False))
+            hf = OUT / "history.json"
+            hist = json.loads(hf.read_text()) if hf.exists() else []
+            if out["status"] != "pre":
+                hp = project.history_point(out)
+                if not hist or hist[-1]["counted_pct"] != hp["counted_pct"]:
+                    hist.append(hp)
+            hf.write_text(json.dumps(hist, ensure_ascii=False))
+            top = ", ".join(f"{r['id']} {r['seats_proj']} [{r['seats_lo']}-{r['seats_hi']}]" for r in out.get("parties", [])[:5])
+            pushed = False
+            if not a.no_push:
+                bar.status("publicando")
+                pushed = push(f"Datos {time.strftime('%H:%M')} · {out['counted_pct']}%")
+            bar.info(escrutado=f"{out['counted_pct']}%", publicado="sí" if pushed else "no")
+            bar.log(f"{time.strftime('%H:%M')} {out['counted_pct']}% · {top or out['status']}")
+            collect.log(f"proyección {out['status']} {out['counted_pct']}% · {top}")
+        except Exception as e:
+            bar.log(f"{time.strftime('%H:%M')} falló: {e}")
+            collect.log(f"live falló: {e!r}")
+        bar.update(1)
+        bar.status("esperando")
+        time.sleep(max(10, a.interval - (time.time() - t0)))
+
+
+if __name__ == "__main__":
+    main()

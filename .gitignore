@@ -1,0 +1,7 @@
+data/raw/
+data/rehearsal/
+data/out/
+logs/
+site-data/
+__pycache__/
+.DS_Store
