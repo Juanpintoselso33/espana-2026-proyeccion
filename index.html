@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elecciones generales 29N · Proyección en vivo</title>
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="brand"><i></i><span data-i="brand"></span></span>
+  <nav class="navl">
+    <a href="#sec-hemi" data-i="nav_hemi"></a><a href="#sec-seats" data-i="nav_seats"></a><a href="#sec-blocs" data-i="nav_blocs"></a>
+    <a href="#sec-hist" data-i="nav_hist"></a><a href="#sec-map" data-i="nav_map"></a><a href="#sec-method" data-i="nav_method"></a>
+  </nav>
+  <div class="live" id="live"><span class="dot"></span><span class="lt" id="live-t"></span></div>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="es">ES</button><button data-lang="en">EN</button></div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 data-i="title"></h1>
+    <p class="sub"><span data-i="updated"></span> <b id="h-updated" class="num">–</b> · <span data-i="tz"></span></p>
+    <div class="banner" id="banner" hidden></div>
+    <div class="hero-grid">
+      <div class="card prog">
+        <div class="lbl" data-i="counted"></div>
+        <div class="big num" id="h-counted">–</div>
+        <div class="bar"><div class="bar-in" id="h-bar"></div></div>
+        <div class="mut"><span data-i="census_counted"></span> <b class="num" id="h-census">–</b></div>
+      </div>
+      <div class="card turn">
+        <div class="lbl" data-i="turnout"></div>
+        <div class="trio">
+          <div><div class="num big2" id="h-tp">–</div><div class="mut" data-i="partial"></div></div>
+          <div class="proj-only"><div class="num big2" id="h-tj">–</div><div class="mut" data-i="projected"></div></div>
+          <div><div class="num big2 dim" id="h-t23">–</div><div class="mut">2023</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card proj-only" id="sec-hemi">
+    <h2 data-i="hemi_h"></h2>
+    <p class="mut" data-i="hemi_p"></p>
+    <div class="hemi-wrap"><svg id="hemi" viewBox="0 0 700 370" role="img" aria-label="Hemicycle"></svg></div>
+    <div class="legend" id="hemi-legend"></div>
+  </section>
+
+  <section class="grid2 proj-only" id="sec-seats">
+    <div class="card">
+      <h2 data-i="seats_h"></h2>
+      <p class="mut" data-i="seats_p"></p>
+      <div id="seats-table" class="tbl"></div>
+    </div>
+    <div class="card">
+      <h2 data-i="votes_h"></h2>
+      <p class="mut" data-i="votes_p"></p>
+      <div id="votes-table" class="tbl"></div>
+    </div>
+  </section>
+
+  <section class="proj-only" id="sec-blocs">
+    <h2 class="sech" data-i="blocs_h"></h2>
+    <div class="blocs" id="blocs"></div>
+  </section>
+
+  <section class="card proj-only" id="sec-dist">
+    <h2 data-i="dist_h"></h2>
+    <p class="mut" data-i="dist_p"></p>
+    <div class="chips" id="dist-chips"></div>
+    <div class="chart-box"><canvas id="dist-chart"></canvas></div>
+  </section>
+
+  <section class="card proj-only" id="sec-hist">
+    <div class="rowh">
+      <h2 data-i="hist_h"></h2>
+      <div class="seg" id="hist-seg"><button data-hm="seats" data-i="hist_seats"></button><button data-hm="pct" data-i="hist_pct"></button></div>
+    </div>
+    <p class="mut" data-i="hist_p"></p>
+    <div class="chart-box tall"><canvas id="hist-chart"></canvas></div>
+  </section>
+
+  <section class="card" id="sec-map">
+    <div class="rowh">
+      <h2 data-i="map_h"></h2>
+      <select id="prov-select" aria-label="Province"></select>
+    </div>
+    <p class="mut" data-i="map_p"></p>
+    <div class="map-grid">
+      <div><div id="map"></div><div class="legend" id="map-legend"></div></div>
+      <div id="prov-panel" class="prov-panel"></div>
+    </div>
+  </section>
+
+  <section class="card method" id="sec-method">
+    <h2 data-i="method_h"></h2>
+    <p data-i="method_p"></p>
+    <p class="mut" data-i="method_note"></p>
+  </section>
+  <footer class="foot mut" data-i="foot"></footer>
+</main>
+
+<script src="lib/leaflet.js"></script>
+<script src="lib/chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
