@@ -31,12 +31,13 @@ PARTY_MAP_FILE = ROOT / "data" / "parties.json"   # built from getPartidosColorA
 IDS = {"7": "PP", "1": "PSOE", "6": "VOX", "13": "FA", "12": "PODEMOS", "3": "SALF",
        "43": "ERC", "42": "JUNTS", "133": "BILDU", "70": "PNV", "109": "BNG", "28": "CC",
        "77": "COMPROMIS", "67": "UPN", "48": "ALHORA", "30": "NC", "4": "ADELANTE",
-       "21": "TERUEL", "5": "PACMA"}
+       "21": "TERUEL", "5": "PACMA", "39": "SORIAYA"}
 NAMES = {"PP": "Partido Popular", "PSOE": "PSOE", "VOX": "Vox", "FA": "Frente Amplio",
          "PODEMOS": "Podemos", "SALF": "Se Acabó La Fiesta", "ERC": "ERC", "JUNTS": "Junts",
          "BILDU": "EH Bildu", "PNV": "EAJ-PNV", "BNG": "BNG", "CC": "Coalición Canaria",
          "COMPROMIS": "Compromís", "UPN": "UPN-PP", "ALHORA": "Alhora", "NC": "NC-BC",
-         "ADELANTE": "Adelante Andalucía", "TERUEL": "Teruel Existe", "PACMA": "PACMA"}
+         "ADELANTE": "Adelante Andalucía", "TERUEL": "Teruel Existe", "PACMA": "PACMA",
+         "SORIAYA": "Soria ¡Ya!"}
 BLOCS = [
     {"id": "right", "label_es": "PP + Vox + UPN", "label_en": "PP + Vox + UPN",
      "parties": ["PP", "VOX", "UPN"]},
@@ -406,7 +407,7 @@ def party_color(p, P26):
     fixed = {"PP": "#0556a1", "PSOE": "#e11318", "VOX": "#1EC118", "FA": "#B8D856", "PODEMOS": "#8A64E9",
              "SALF": "#9D4F2A", "ERC": "#FF4D5A", "JUNTS": "#00C5B3", "BILDU": "#8CB500", "PNV": "#288a59",
              "BNG": "#76b2e1", "CC": "#E8C900", "COMPROMIS": "#F15722", "UPN": "#033a6b", "ALHORA": "#FF6D82",
-             "NC": "#9fbf3a", "ADELANTE": "#24C87F", "TERUEL": "#01653F", "PACMA": "#8DA000"}
+             "NC": "#9fbf3a", "ADELANTE": "#24C87F", "TERUEL": "#01653F", "PACMA": "#8DA000", "SORIAYA": "#b09481"}
     if p in fixed:
         return fixed[p]
     return P26.get(p[1:], {}).get("color", "#999999")

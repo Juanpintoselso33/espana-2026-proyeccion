@@ -17,6 +17,8 @@ def clean(s):
     s = re.sub(r"<ref[^>]*>.*?</ref>", "", s, flags=re.S)
     s = re.sub(r"\{\{efn[^{}]*(\{\{[^{}]*\}\}[^{}]*)*\}\}", "", s)
     s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\{\{(?:smaller|small|nowrap)\|([^{}]*)\}\}", r"\1", s)
+    s = re.sub(r"\{\{[^{}]*\}\}", "", s)
     s = re.sub(r"'''?", "", s)
     return s.strip()
 
@@ -24,7 +26,7 @@ def clean(s):
 def split_attr(c):
     """'colspan="2"| 6.9...' -> (2, '6.9...'); strips style/Party shading prefixes."""
     span = 1
-    m = re.match(r'^\s*((?:colspan="(\d+)"|style="[^"]*"|\{\{Party shading/[^}]*\}\}|\s)+)\|(?!\|)(.*)$', c, re.S)
+    m = re.match(r'^\s*((?:colspan="(\d+)"|rowspan="\d+"|style="[^"]*"|\{\{Party shading/[^}]*\}\}|\s)+)\|(?!\|)(.*)$', c, re.S)
     if m:
         if m.group(2):
             span = int(m.group(2))
@@ -74,11 +76,11 @@ def main():
                 cells += [x for x in line[1:].split("||")]
             if len(cells) < 4 + len(COLS) or "election" in cells[0].lower():
                 continue
-            firm = clean(re.sub(r"\{\{efn.*", "", cells[0]))
+            firm = clean(re.sub(r"\{\{efn.*", "", split_attr(cells[0])[1]))
             when = parse_date(cells[1], year)
             if not when:
                 continue
-            sample = re.sub(r"\D", "", clean(cells[2])) or None
+            sample = re.sub(r"\D", "", clean(split_attr(cells[2])[1])) or None
             vals = {}
             ci = 0
             joint = []

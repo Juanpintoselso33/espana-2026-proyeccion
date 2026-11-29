@@ -89,7 +89,7 @@ def forecast(avg, n_sims=4000, seed=3):
             base["SALF"] = 0.3 * vox
         base = {k: x for k, x in base.items() if k in running}
         provs.append({"code": pm["codigo"], "name": pm["nombre"], "seats": pm["escrutinio"]["cargos"],
-                      "valid23": valid23, "base": base})
+                      "valid23": valid23, "base": base, "running": running})
     parties = sorted({p for pr in provs for p in pr["base"]})
     pi = {p: i for i, p in enumerate(parties)}
     tot23 = sum(pr["valid23"] for pr in provs)
@@ -101,6 +101,18 @@ def forecast(avg, n_sims=4000, seed=3):
     for p in parties:
         if p in avg and nat_base[pi[p]] > 0:
             ratio[pi[p]] = avg[p] / 100 / nat_base[pi[p]]
+    # A party whose 2023 base covers little of where it runs now (e.g. Adelante Andalucía, only
+    # Cádiz in 2023) would get its whole poll share piled onto that base. Above a 2.5x swing, spread
+    # the poll share evenly over the provinces where it runs instead.
+    for p in parties:
+        j = pi[p]
+        if ratio[j] > 2.5:
+            where = [pr for pr in provs if p in pr["running"]]
+            vw = sum(pr["valid23"] for pr in where)
+            even = avg[p] / 100 * tot23 / vw
+            for pr in where:
+                pr["base"][p] = even
+            ratio[j] = 1.0
     rng = np.random.default_rng(seed)
     rel_nat = np.array([0.07 if p in ("PP", "PSOE") else 0.10 if p in ("VOX", "FA") else 0.15 for p in parties])
     eps_nat = rng.normal(0, 1, (n_sims, len(parties))) * rel_nat

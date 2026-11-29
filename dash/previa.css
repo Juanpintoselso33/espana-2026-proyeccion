@@ -1,0 +1,20 @@
+/* Previa tabs: forecast, polls, turnout. Uses tokens from style.css. */
+.tab[hidden]{display:none}
+.navl a.on{background:rgba(255,255,255,.16);color:#fff;font-weight:600}
+.firstgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.firstgrid{grid-template-columns:1fr}}
+.first{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;box-shadow:var(--shadow)}
+.first .big{margin:4px 0 2px}
+.first.lead{border-width:2px}
+.pmap{height:520px;background:var(--map-bg);border:1px solid var(--line);border-radius:8px}
+@media(max-width:700px){.pmap{height:380px}}
+.avgstrip{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.avgstrip div{border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:84px}
+.avgstrip b{display:block;font:700 22px/1.1 var(--serif)}
+.polls table.t th,.polls table.t td{text-align:right}
+.polls table.t th:first-child,.polls table.t td:first-child{text-align:left}
+.polls td .sm{display:block;font-size:11px;color:var(--mut)}
+.polls td.firm{white-space:normal;min-width:170px}
+.t th.sortable{cursor:pointer;user-select:none}
+.t th.sortable.on::after{content:" ▾"}.t th.sortable.on.asc::after{content:" ▴"}
+.grad{display:inline-block;width:160px;height:10px;border-radius:5px;vertical-align:middle}

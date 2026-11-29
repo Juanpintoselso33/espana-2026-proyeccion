@@ -5,14 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Elecciones generales 29N · Proyección en vivo</title>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <span class="brand"><i></i><span data-i="brand"></span></span>
-  <nav class="navl">
-    <a href="#sec-hemi" data-i="nav_hemi"></a><a href="#sec-seats" data-i="nav_seats"></a><a href="#sec-blocs" data-i="nav_blocs"></a>
-    <a href="#sec-hist" data-i="nav_hist"></a><a href="#sec-map" data-i="nav_map"></a><a href="#sec-method" data-i="nav_method"></a>
+  <nav class="navl" aria-label="Tabs">
+    <a href="./" class="on" aria-current="page" data-i="nav_live"></a><a href="previa.html#pronosticos" data-i="nav_fc"></a><a href="previa.html#encuestas" data-i="nav_polls"></a><a href="previa.html#participacion" data-i="nav_turnout"></a>
   </nav>
   <div class="live" id="live"><span class="dot"></span><span class="lt" id="live-t"></span></div>
   <div class="lang" role="group" aria-label="Language"><button data-lang="es">ES</button><button data-lang="en">EN</button></div>
@@ -104,6 +103,7 @@
 
 <script src="lib/leaflet.js"></script>
 <script src="lib/chart.umd.js"></script>
-<script src="app.js?v=3"></script>
+<script src="common.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
