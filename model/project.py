@@ -532,6 +532,11 @@ def senate_block(src, P):
             agi = M.get(ag, info)
             r = d.setdefault(ag, {"id": agi.get("siglas", key), "color": agi.get("color", "#999"), "seats": 0})
             r["seats"] += v(p["cargos"]) or 0
+        short = {"IZQUIERDAS POR LA INDEPENDENCIA": "ERC-Bildu", "JxCAT - JUNTS": "Junts", "U.P.N.": "UPN",
+                 "EAJ-PNV": "PNV", "A.H.I.": "AHI", "PSOE-SUMAR-EUIB-ARA EIVISSA": "PSOE-Sumar (Eivissa)",
+                 "B.N.G.": "BNG", "EH Bildu": "Bildu", "EH BILDU": "Bildu"}
+        for r in d.values():
+            r["id"] = short.get(r["id"], r["id"])
         return sorted([r for r in d.values() if r["seats"]], key=lambda r: -r["seats"])
     e = j["escrutinio"]
     ant = (j.get("escrutinioAnt") or [{}])[0]

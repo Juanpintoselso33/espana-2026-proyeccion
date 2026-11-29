@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Elecciones generales 29N · Proyección en vivo</title>
+<title>Elecciones generales 29N · Proyección</title>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <span class="brand"><i></i><span data-i="brand"></span></span>
   <nav class="navl" aria-label="Tabs">
-    <a href="./" class="on" aria-current="page" data-i="nav_live"></a><a href="previa.html#pronosticos" data-i="nav_fc"></a><a href="previa.html#encuestas" data-i="nav_polls"></a><a href="previa.html#participacion" data-i="nav_turnout"></a>
+    <a href="./" class="on" aria-current="page" data-i="nav_proj"></a><a href="previa.html#encuestas" data-i="nav_polls"></a><a href="previa.html#participacion" data-i="nav_turnout"></a>
   </nav>
   <div class="live" id="live"><span class="dot"></span><span class="lt" id="live-t"></span></div>
   <div class="lang" role="group" aria-label="Language"><button data-lang="es">ES</button><button data-lang="en">EN</button></div>
@@ -19,57 +19,106 @@
 
 <main class="wrap">
   <section class="hero">
+    <div class="banner" id="banner"></div>
     <h1 data-i="title"></h1>
     <p class="sub"><span data-i="updated"></span> <b id="h-updated" class="num">–</b> · <span data-i="tz"></span></p>
-    <div class="banner" id="banner" hidden></div>
     <div class="hero-grid">
       <div class="card prog">
         <div class="lbl" data-i="counted"></div>
         <div class="big num" id="h-counted">–</div>
         <div class="bar"><div class="bar-in" id="h-bar"></div></div>
-        <div class="mut"><span data-i="census_counted"></span> <b class="num" id="h-census">–</b></div>
+        <div class="mut" id="h-sub">–</div>
       </div>
       <div class="card turn">
-        <div class="lbl" data-i="turnout"></div>
+        <div class="lbl" id="l-turn"></div>
         <div class="trio">
-          <div><div class="num big2" id="h-tp">–</div><div class="mut" data-i="partial"></div></div>
-          <div class="proj-only"><div class="num big2" id="h-tj">–</div><div class="mut" data-i="projected"></div></div>
-          <div><div class="num big2 dim" id="h-t23">–</div><div class="mut">2023</div></div>
+          <div><div class="num big2" id="h-tp">–</div><div class="mut" id="l-tp"></div></div>
+          <div class="live-only"><div class="num big2" id="h-tj">–</div><div class="mut" data-i="projected"></div></div>
+          <div><div class="num big2 dim" id="h-t23">–</div><div class="mut" id="l-t23">2023</div></div>
         </div>
       </div>
     </div>
+    <div class="firstgrid proj-only" id="heads"></div>
   </section>
 
-  <section class="card proj-only" id="sec-hemi">
-    <h2 data-i="hemi_h"></h2>
-    <p class="mut" data-i="hemi_p"></p>
-    <div class="hemi-wrap"><svg id="hemi" viewBox="0 0 700 370" role="img" aria-label="Hemicycle"></svg></div>
-    <div class="legend" id="hemi-legend"></div>
-  </section>
-
-  <section class="grid2 proj-only" id="sec-seats">
-    <div class="card">
-      <h2 data-i="seats_h"></h2>
-      <p class="mut" data-i="seats_p"></p>
-      <div id="seats-table" class="tbl"></div>
+  <section class="grid2 hc proj-only" id="sec-top">
+    <div class="card" id="sec-hemi">
+      <div class="rowh"><h2 data-i="hemi_h"></h2>
+        <div class="seg" id="hemi-seg"><button data-hmode="proj" data-i="m_proj"></button><button data-hmode="off" class="live-only" data-i="m_off"></button><button data-hmode="y23">2023</button></div>
+      </div>
+      <p class="mut" id="hemi-p"></p>
+      <div class="hemi-wrap"><svg id="hemi" viewBox="0 0 700 370" role="img" aria-label="Hemicycle"></svg></div>
+      <div class="legend" id="hemi-legend"></div>
     </div>
-    <div class="card">
-      <h2 data-i="votes_h"></h2>
-      <p class="mut" data-i="votes_p"></p>
-      <div id="votes-table" class="tbl"></div>
+    <div class="card" id="sec-calc">
+      <h2 data-i="calc_h"></h2>
+      <p class="mut" data-i="calc_p"></p>
+      <div class="chips calc" id="calc-chips"></div>
+      <div class="presets" id="calc-presets">
+        <button data-preset="ppvox" data-i="pr_ppvox"></button><button data-preset="right" data-i="pr_right"></button><button data-preset="inv23" data-i="pr_inv"></button><button data-preset="gran" data-i="pr_gran"></button><button data-preset="clear" data-i="pr_clear"></button>
+      </div>
+      <div class="calc-out" id="calc-out"></div>
     </div>
   </section>
 
-  <section class="proj-only" id="sec-blocs">
-    <h2 class="sech" data-i="blocs_h"></h2>
-    <div class="blocs" id="blocs"></div>
+  <section class="card proj-only" id="sec-nat">
+    <h2 data-i="nat_h"></h2>
+    <p class="mut" id="nat-p"></p>
+    <div class="tbl" id="nat-table"></div>
   </section>
 
-  <section class="card proj-only" id="sec-dist">
-    <h2 data-i="dist_h"></h2>
-    <p class="mut" data-i="dist_p"></p>
-    <div class="chips" id="dist-chips"></div>
-    <div class="chart-box"><canvas id="dist-chart"></canvas></div>
+  <section class="card proj-only" id="sec-prov">
+    <div class="rowh">
+      <h2 data-i="prov_h"></h2>
+      <div class="ctl">
+        <div class="seg" id="pv-mode"><button data-pvmode="proj" data-i="m_proj"></button><button data-pvmode="off" class="live-only" data-i="m_off"></button></div>
+        <div class="seg" id="pv-view"><button data-pvview="tiles" data-i="v_tiles"></button><button data-pvview="map" data-i="v_map"></button></div>
+      </div>
+    </div>
+    <p class="mut" data-i="prov_p"></p>
+    <div class="pv-grid">
+      <div class="pv-left">
+        <div id="tiles-wrap"><svg id="tiles" viewBox="0 0 1000 900" role="img" aria-label="Seat cartogram"></svg></div>
+        <div id="map" hidden></div>
+        <div class="legend" id="pv-legend"></div>
+        <p class="mut" id="pv-note"></p>
+      </div>
+      <div id="prov-panel" class="prov-panel"></div>
+    </div>
+  </section>
+
+  <section class="card proj-only" id="sec-play">
+    <h2 data-i="play_h"></h2>
+    <p class="mut" id="play-p"></p>
+    <div class="tbl" id="play-list"></div>
+  </section>
+
+  <section class="card proj-only" id="sec-ccaa">
+    <h2 data-i="ccaa_h"></h2>
+    <p class="mut" data-i="ccaa_p"></p>
+    <div class="tbl" id="ccaa-table"></div>
+  </section>
+
+  <section class="card proj-only" id="sec-sum">
+    <h2 id="sum-h"></h2>
+    <div class="tbl" id="sum-table"></div>
+    <div class="tbl" id="avance-table"></div>
+  </section>
+
+  <section class="card proj-only" id="sec-munis">
+    <h2 data-i="muni_h"></h2>
+    <p class="mut" data-i="muni_p"></p>
+    <div class="msearch">
+      <input id="muni-q" type="search" autocomplete="off" spellcheck="false" aria-label="Municipality" data-ph="muni_ph">
+      <ul id="muni-list" class="mlist" hidden></ul>
+    </div>
+    <div id="muni-out"></div>
+  </section>
+
+  <section class="card proj-only" id="sec-senado">
+    <h2 data-i="sen_h"></h2>
+    <p class="mut" data-i="sen_p"></p>
+    <div id="sen-out"></div>
   </section>
 
   <section class="card proj-only" id="sec-hist">
@@ -81,21 +130,10 @@
     <div class="chart-box tall"><canvas id="hist-chart"></canvas></div>
   </section>
 
-  <section class="card" id="sec-map">
-    <div class="rowh">
-      <h2 data-i="map_h"></h2>
-      <select id="prov-select" aria-label="Province"></select>
-    </div>
-    <p class="mut" data-i="map_p"></p>
-    <div class="map-grid">
-      <div><div id="map"></div><div class="legend" id="map-legend"></div></div>
-      <div id="prov-panel" class="prov-panel"></div>
-    </div>
-  </section>
-
   <section class="card method" id="sec-method">
     <h2 data-i="method_h"></h2>
-    <p data-i="method_p"></p>
+    <p id="method-p"></p>
+    <p data-i="method_common"></p>
     <p class="mut" data-i="method_note"></p>
   </section>
   <footer class="foot mut" data-i="foot"></footer>
@@ -103,7 +141,7 @@
 
 <script src="lib/leaflet.js"></script>
 <script src="lib/chart.umd.js"></script>
-<script src="common.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="common.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
