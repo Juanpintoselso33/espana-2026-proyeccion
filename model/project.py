@@ -18,6 +18,7 @@ Usage: python3 model/project.py [--src data/raw/latest] [--sims 400]
 import argparse, json, math, sys, time
 from collections import defaultdict
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
@@ -153,6 +154,11 @@ def design(munis, provs):
         if good.any():
             mean = (X[good].sum(0) / X[good].sum())
             Xn[idx & (s[:, 0] == 0)] = mean
+    cen = np.array([max(m["censo"], 10) for m in munis], float)
+    z = (np.log10(cen) - 3.5) / 1.5
+    Xn = np.hstack([Xn, 0.05 * np.clip(z, 0, None)[:, None], 0.05 * np.clip(-z, 0, None)[:, None],
+                    0.05 * np.ones((len(munis), 1))])
+    cols = cols + ["SIZE_UP", "SIZE_DOWN", "CONST"]
     parties = sorted({p for pr in provs for p in pr["running"]})
     parties.append("BLANK")
     return Xn, cols, parties
@@ -253,9 +259,10 @@ def run(src, n_sims=400, seed=1, now=None):
     run_mask[:, pi["BLANK"]] = True
     w = cc.copy()
     counted_share = cc.sum() / censo.sum()
+    infl = 1 + 3 * (1 - counted_share) ** 8
 
     result_status = "pre" if cc.sum() == 0 else ("final" if counted_share > 0.999 else "live")
-    out = {"updated": now or datetime.now().strftime("%Y-%m-%d %H:%M"),
+    out = {"updated": now or datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"),
            "counted_pct": round(v(home["escrutinio"]["porcMesasEscrutadas"]), 2),
            "census_counted_pct": round(100 * counted_share, 2),
            "majority": 176, "total_seats": 350, "n_sims": n_sims, "status": result_status}
@@ -301,8 +308,8 @@ def run(src, n_sims=400, seed=1, now=None):
         boot_rates.append(rb)
     for k in range(n_sims):
         rb = boot_rates[k % n_boot]
-        eps_nat = rng.normal(0, SD_NAT, npar)
-        eps_prov = rng.normal(0, SD_PROV, (nprov, npar))
+        eps_nat = rng.normal(0, SD_NAT * infl, npar)
+        eps_prov = rng.normal(0, SD_PROV * infl, (nprov, npar))
         mult = np.clip(1 + eps_nat[None, :] + eps_prov[prov], 0.2, None)
         sim = counted_votes + pending[:, None] * rb * mult
         np.add.at(sims_prov[k], prov, sim)

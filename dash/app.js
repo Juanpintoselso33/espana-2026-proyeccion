@@ -1,5 +1,7 @@
 /* Spain 2026 general election - live projection dashboard. No build step, no CDNs. */
-const DATA_BASE = './';
+const DATA_BASE = location.hostname.endsWith('github.io')
+  ? 'https://raw.githubusercontent.com/Juanpintoselso33/espana-2026-proyeccion/data/'
+  : './';
 const POLL_MS = 60000;
 
 /* Left-to-right ideological order; unknown ids go where "*" is. */
@@ -30,7 +32,7 @@ const I18N = {
     pre_empty: 'Aún no hay recuento.',
     live_ok: 'En vivo', live_err: 'Sin conexión; datos de', live_final: 'Resultado final', live_pre: 'Pendiente',
     method_h: 'Metodología',
-    method_p: 'Los datos son los resultados provisionales del Ministerio del Interior por municipio. Para estimar el voto pendiente se ajusta una regresión ecológica del voto 2026 sobre la composición del voto de 2023 en cada municipio, usando los municipios ya escrutados e incluyendo efectos por provincia. El voto que falta se proyecta con ese modelo y se agrega por provincia. Se realizan 1000 simulaciones que reparten los escaños con la regla D\'Hondt y un umbral del 3 % en cada provincia; los intervalos son del 90 %.',
+    method_p: 'Los datos son los resultados provisionales del Ministerio del Interior por municipio. Para estimar el voto pendiente se ajusta una regresión ecológica del voto 2026 sobre la composición del voto de 2023 en cada municipio, usando los municipios ya escrutados e incluyendo el tamaño del municipio y efectos por provincia. El voto que falta se proyecta con ese modelo y se agrega por provincia. Se realizan cientos de simulaciones que reparten los escaños con la regla D\'Hondt y un umbral del 3 % en cada provincia; los intervalos son del 90 %.',
     method_note: 'Los resultados provisionales no incluyen el voto CERA (residentes en el extranjero), cuyo escrutinio es posterior y puede mover algún escaño.',
     foot: 'Proyección estadística, no es un resultado oficial. Se actualiza cada 60 segundos.'
   },
@@ -57,7 +59,7 @@ const I18N = {
     pre_empty: 'No count yet.',
     live_ok: 'Live', live_err: 'Offline; data from', live_final: 'Final result', live_pre: 'Waiting',
     method_h: 'Methodology',
-    method_p: 'Data are the Interior Ministry\'s provisional results by municipality. To estimate the pending vote, an ecological regression of the 2026 vote on each municipality\'s 2023 vote composition is fitted on the municipalities already counted, with province effects. The remaining vote is projected with that model and aggregated by province. We run 1,000 simulations that allocate seats with the D\'Hondt rule and a 3% threshold in each province; intervals are 90%.',
+    method_p: 'Data are the Interior Ministry\'s provisional results by municipality. To estimate the pending vote, an ecological regression of the 2026 vote on each municipality\'s 2023 vote composition is fitted on the municipalities already counted, with municipality size and province effects. The remaining vote is projected with that model and aggregated by province. We run hundreds of simulations that allocate seats with the D\'Hondt rule and a 3% threshold in each province; intervals are 90%.',
     method_note: 'Provisional results exclude the CERA vote (residents abroad), which is counted later and can move a seat or two.',
     foot: 'Statistical projection, not an official result. Refreshes every 60 seconds.'
   }
@@ -287,6 +289,7 @@ function renderHist() {
 let map = null, geoLayer = null, geoJson = null, insetRect = null;
 async function initMap() {
   map = L.map('map', { zoomControl: true, attributionControl: false, zoomSnap: .25, minZoom: 4, maxZoom: 9 });
+  map.setView([39.5, -4], 5);
   try {
     geoJson = await fetch('geo/provinces.json').then(r => r.json());
   } catch (e) { console.error('geo load failed', e); return; }
