@@ -1,8 +1,9 @@
 /* Spain 2026 general election - live projection dashboard. No build step, no CDNs. Needs common.js. */
 /* Left-to-right ideological order; unknown ids go where "*" is. */
-const ORDER = ['PODEMOS','FA','COMPROMIS','BILDU','ERC','BNG','PSOE','PNV','JUNTS','CC','*','UPN','PP','SALF','VOX'];
+const ORDER = ['PODEMOS','SUMAR','FA','COMPROMIS','BILDU','ERC','BNG','PSOE','PNV','JUNTS','CC','*','UPN','PP','SALF','VOX'];
 const SMALL_WORDS = ['de','del','la','las','los','el','y','i'];
-const FALLBACK_COLORS = { ADELANTE: '#2e9e4f', SORIAYA: '#b5651d', PACMA: '#8dc63f', A66: '#c06fb0', TERUEL: '#d4a017', UPN: '#05437a', CC: '#E8C900', NC: '#e0b000', SUMAR: '#e8508c' };
+const FALLBACK_COLORS = { ADELANTE: '#2e9e4f', SORIAYA: '#b5651d', PACMA: '#8dc63f', A66: '#c06fb0', TERUEL: '#d4a017', UPN: '#05437a', CC: '#E8C900', NC: '#e0b000', SUMAR: '#FF0B57', PP: '#0556a1', PSOE: '#e11318', VOX: '#1EC118', FA: '#B8D856', PODEMOS: '#8A64E9', COMPROMIS: '#F15722', ERC: '#FF4D5A', BILDU: '#8CB500', PNV: '#288a59', JUNTS: '#00C5B3', BNG: '#76b2e1', SALF: '#9D4F2A' }
+const CALC_DEFAULT = ['PP', 'PSOE', 'VOX', 'FA', 'PODEMOS', 'COMPROMIS', 'ERC', 'BILDU', 'PNV', 'JUNTS', 'BNG', 'CC', 'UPN', 'SALF'];;
 
 /* Calculator presets (ids missing from the simulations are ignored). */
 const PRESETS = {
@@ -40,15 +41,18 @@ const PLATE = {
 
 const I18N = {
   es: {
+    pend: 'Pendiente', pend_s: 'pendiente', mb_pend: 'Esperando el inicio del escrutinio · los primeros datos llegan a las 21:00 (hora de Madrid)',
+    hemi_p_pend: 'Pendiente: el Congreso se dibuja con los primeros datos. Mientras tanto podés ver cómo quedó en 2023.', pend_calc: 'Se activa con los primeros datos', nat_pend: 'Pendiente: la tabla se llena con los primeros datos.',
+    play_pend: 'Pendiente: se calcula con los primeros datos.', ccaa_pend: 'pendiente', sum_note_pend: 'Escrutinio pendiente: por ahora sólo se muestra 2023.', panel_pend: 'Pendiente: el reparto se calcula con los primeros datos.', comp_2023: 'Composición 2023',
+    hist_empty: 'La evolución empieza con el primer dato', sen_pend: '2026: pendiente', head_pp: 'Partido Popular', head_pend: 'pendiente',
     brand: 'Generales 29N', title: 'Elecciones generales 29N · Proyección',
     nav_proj: 'Proyección', nav_polls: 'Encuestas', nav_turnout: 'Participación',
-    updated: 'Actualizado', tz: 'hora de Madrid', counted: 'Mesas escrutadas', census_counted: 'Censo escrutado:', first_results: 'Los primeros resultados llegan a las 21:00 (hora de Madrid).',
+    updated: 'Actualizado', tz: 'hora de Madrid', counted: 'Mesas escrutadas', census_counted: 'Censo escrutado:', first_results: 'Los primeros datos llegan a las 21:00 (hora de Madrid).',
     turnout: 'Participación', turnout_avance: 'Participación · avance', partial: 'parcial', projected: 'proyectada', at_hour: 'a las',
-    mb_fc: 'Pronóstico por encuestas · antes del escrutinio', mb_live: 'Proyección con {p} escrutado', mb_final: 'Resultado provisional', mb_pre: 'Esperando los primeros resultados a las 21:00 (hora de Madrid)',
-    m_proj: 'Proyección', m_fc: 'Pronóstico', m_off: 'Recuento oficial ahora', v_tiles: 'Cartograma', v_map: 'Mapa',
+    mb_live: 'Proyección con {p} escrutado', mb_final: 'Resultado provisional', mb_pre: 'Esperando los primeros resultados a las 21:00 (hora de Madrid)',
+    m_proj: 'Proyección', m_off: 'Recuento oficial ahora', v_tiles: 'Cartograma', v_map: 'Mapa',
     head_most: 'probabilidad de ganar más escaños', head_maj: 'probabilidad de sumar 176 o más', head_maj_s: 'PP + Vox', head_sims: 'simulaciones',
     hemi_h: 'Congreso', hemi_p_proj: 'Reparto central: la suma de los escaños de cada provincia según la proyección. De izquierda a derecha; la línea marca el escaño 176.',
-    hemi_p_fc: 'Reparto central del pronóstico: la suma de los escaños de cada provincia. De izquierda a derecha; la línea marca el escaño 176.',
     hemi_p_off: 'Escaños que asigna hoy el recuento provisional de Interior, con lo escrutado hasta ahora.',
     hemi_p_y23: 'Resultado de 2023. Sumar y otras candidaturas sin desglose aparecen en gris.',
     hemi_c: 'escaños', hemi_maj: 'mayoría 176', hemi_unassigned: 'Sin asignar', hemi_y23_other: 'Sumar y otros (2023)',
@@ -59,14 +63,12 @@ const I18N = {
     calc_yes: 'Escaños a favor (Sí)', calc_abs1: 'P(Sí ≥ 176)', calc_abs1_s: 'Mayoría absoluta, 1ª votación', calc_simple: 'P(Sí > No)', calc_simple_s: 'Mayoría simple, 2ª votación',
     calc_no: 'No', calc_abs: 'Abstención', calc_med: 'mediana', calc_nosims: 'Sin simulaciones conjuntas todavía.',
     nat_h: 'Resultados nacionales', nat_p_live: 'Escaños (mediana con intervalo del 90 %) y voto por partido. Tocá una fila para ver la distribución de escaños.',
-    nat_p_fc: 'Pronóstico por partido, con el promedio de encuestas. Tocá una fila para ver la distribución de escaños.',
-    th_party: 'Partido', th_seats: 'Escaños', th_range: 'Intervalo 90 %', th_vs23: 'vs 2023', th_off: 'Oficial ahora', th_pctproj: 'Voto % proy.', th_pctfc: 'Voto %', th_part: '% parcial', th_2023: '% 2023', th_poll: 'Encuestas %',
-    dist_for: 'Distribución de escaños de', dist_y: 'Probabilidad',
+    th_party: 'Partido', th_seats: 'Escaños', th_range: 'Intervalo 90 %', th_vs23: 'vs 2023', th_off: 'Oficial ahora', th_pctproj: 'Voto % proy.', th_pctfc: 'Voto %', th_part: '% parcial', th_2023: '% 2023', dist_for: 'Distribución de escaños de', dist_y: 'Probabilidad',
     prov_h: 'Escaños por provincia', prov_p: 'Cada provincia es un reparto D\'Hondt aparte. Cada punto es un escaño, coloreado por partido. Tocá una provincia para ver el detalle.',
     lg_ring: 'Escaño en juego: el borde es de quien lo tiene y el centro, de quien podría ganarlo', lg_amber: 'Borde ámbar: el reparto puede cambiar (20 % o más)', lg_empty: 'Sin asignar',
     prov_select: 'Elegir provincia…', pick_prov: 'Elegí una provincia en el cartograma o en el mapa.',
     seats_of: 'escaños', counted_in: 'escrutado',
-    strip_proj: 'Proyección', strip_fc: 'Pronóstico', strip_off: 'Oficial ahora', strip_y23: '2023', strip_off_none: 'sin escaños oficiales aún',
+    strip_proj: 'Proyección', strip_off: 'Oficial ahora', strip_y23: '2023', strip_off_none: 'sin escaños oficiales aún',
     th_projv: 'Proyectado', th_ci: 'Intervalo', th_prob: 'Probabilidad', th_chg: 'vs 2023',
     last_seat: 'Último escaño', vs: 'frente a', by: 'por', votes_word: 'votos',
     p_change: 'Probabilidad de que cambie el reparto',
@@ -79,27 +81,27 @@ const I18N = {
     th_now: 'Ahora', th_pct: '%', th_y2023: '2023', th_pct23: '% 2023', th_hora: 'Hora', th_2026: '2026', th_dpp: 'Dif. (pp)', no_sum: 'Todavía no hay avances de participación.',
     muni_h: 'Buscador de municipios', muni_p: 'Escribí el nombre de un municipio para ver su resultado parcial y el de 2023.', muni_ph: 'Buscar municipio…',
     muni_loading: 'Cargando municipios…', muni_err: 'La base de municipios todavía no está disponible.', muni_none: 'Sin coincidencias.', muni_nodata: 'sin datos aún', muni_2026: '2026 parcial %', muni_2023: '2023 %',
-    sen_h: 'Senado', sen_p: 'Recuento oficial provisional · sin proyección. 208 senadores de elección directa.', sen_2026: '2026 · recuento provisional', sen_2023: '2023', sen_none: 'Todavía no hay datos del Senado.', sen_total: 'senadores',
-    hist_h: 'Evolución de la noche', hist_p: 'Mediana y banda del 90 % a medida que avanza el escrutinio.', hist_seats: 'Escaños', hist_pct: 'Voto %', hist_pre: 'Previa',
-    map_leader: 'lidera',
-    live_ok: 'En vivo', live_err: 'Sin conexión; datos de', live_final: 'Resultado provisional', live_pre: 'Pendiente', live_fc: 'Pronóstico',
-    method_h: 'Metodología',
-    method_fc: 'Antes del escrutinio la proyección es un pronóstico por encuestas. Se calcula un promedio de encuestas (la última de cada casa en los últimos 21 días, ponderada por antigüedad y tamaño de muestra, sin las encargadas por partidos). Se aplica un cambio proporcional sobre el resultado provincial de 2023 (Sumar 2023 se reparte entre FA, Podemos y Compromís según la razón de las encuestas; SALF parte del 30 % del voto de Vox de 2023), se suman errores nacionales y provinciales y se reparten los escaños con D\'Hondt y umbral del 3 % en las 52 circunscripciones. Cuando empieza el escrutinio, el modelo pasa a usar los resultados reales.',
+    sen_h: 'Senado', sen_p: 'Recuento oficial provisional · sin proyección.', sen_2026: '2026 · recuento provisional', sen_2023: '2023', sen_none: 'Todavía no hay datos del Senado.', sen_total: 'senadores',
+    hist_h: 'Evolución de la noche', hist_p: 'Mediana y banda del 90 % a medida que avanza el escrutinio.', hist_seats: 'Escaños', hist_pct: 'Voto %', map_leader: 'lidera',
+    live_ok: 'En vivo', live_err: 'Sin conexión; datos de', live_final: 'Resultado provisional', live_pre: 'Pendiente', method_h: 'Metodología',
     method_live: 'Los datos son los resultados provisionales del Ministerio del Interior por municipio. Para estimar el voto pendiente se ajusta una regresión ecológica del voto 2026 sobre la composición del voto de 2023 en cada municipio, usando los municipios ya escrutados e incluyendo el tamaño del municipio y efectos por provincia. El voto que falta se proyecta con ese modelo y se agrega por provincia. Se realizan cientos de simulaciones que reparten los escaños con la regla D\'Hondt y un umbral del 3 % en cada provincia; los intervalos son del 90 %.',
     method_common: 'El reparto central es la regla D\'Hondt aplicada a la proyección central de cada provincia; la calculadora de pactos usa las simulaciones conjuntas, que respetan la correlación entre provincias.',
     method_note: 'Los resultados provisionales no incluyen el voto CERA (residentes en el extranjero), cuyo escrutinio es posterior y puede mover algún último escaño.',
     foot: 'Proyección estadística, no es un resultado oficial. Se actualiza cada 90 segundos.'
   },
   en: {
+    pend: 'Pending', pend_s: 'pending', mb_pend: 'Waiting for the count to start · the first data arrive at 21:00 (Madrid time)',
+    hemi_p_pend: 'Pending: Congress is drawn with the first data. Meanwhile you can see how it ended in 2023.', pend_calc: 'Activates with the first data', nat_pend: 'Pending: the table fills in with the first data.',
+    play_pend: 'Pending: computed with the first data.', ccaa_pend: 'pending', sum_note_pend: 'Count pending: only 2023 is shown for now.', panel_pend: 'Pending: the allocation is computed with the first data.', comp_2023: '2023 composition',
+    hist_empty: 'The trend starts with the first data point', sen_pend: '2026: pending', head_pp: 'Partido Popular', head_pend: 'pending',
     brand: 'Spain 29N', title: 'Spain general election · Projection',
     nav_proj: 'Projection', nav_polls: 'Polls', nav_turnout: 'Turnout',
-    updated: 'Updated', tz: 'Madrid time', counted: 'Polling stations counted', census_counted: 'Electorate counted:', first_results: 'First results arrive at 21:00 (Madrid time).',
+    updated: 'Updated', tz: 'Madrid time', counted: 'Polling stations counted', census_counted: 'Electorate counted:', first_results: 'The first data arrive at 21:00 (Madrid time).',
     turnout: 'Turnout', turnout_avance: 'Turnout · latest report', partial: 'partial', projected: 'projected', at_hour: 'at',
-    mb_fc: 'Poll-based forecast · before the count', mb_live: 'Projection with {p} counted', mb_final: 'Provisional result', mb_pre: 'Waiting for first results at 21:00 (Madrid time)',
-    m_proj: 'Projection', m_fc: 'Forecast', m_off: 'Official count now', v_tiles: 'Cartogram', v_map: 'Map',
+    mb_live: 'Projection with {p} counted', mb_final: 'Provisional result', mb_pre: 'Waiting for first results at 21:00 (Madrid time)',
+    m_proj: 'Projection', m_off: 'Official count now', v_tiles: 'Cartogram', v_map: 'Map',
     head_most: 'probability of winning the most seats', head_maj: 'probability of reaching 176 or more', head_maj_s: 'PP + Vox', head_sims: 'simulations',
     hemi_h: 'Congress', hemi_p_proj: 'Central allocation: the sum of each province\'s seats under the projection. Left to right; the line marks the 176th seat.',
-    hemi_p_fc: 'Central allocation of the forecast: the sum of each province\'s seats. Left to right; the line marks the 176th seat.',
     hemi_p_off: 'Seats the Interior Ministry\'s provisional count assigns today, with what has been counted so far.',
     hemi_p_y23: '2023 result. Sumar and other lists without a breakdown are shown in grey.',
     hemi_c: 'seats', hemi_maj: '176 majority', hemi_unassigned: 'Unassigned', hemi_y23_other: 'Sumar and others (2023)',
@@ -110,14 +112,12 @@ const I18N = {
     calc_yes: 'Seats in favour (Yes)', calc_abs1: 'P(Yes ≥ 176)', calc_abs1_s: 'Absolute majority, 1st vote', calc_simple: 'P(Yes > No)', calc_simple_s: 'Simple majority, 2nd vote',
     calc_no: 'No', calc_abs: 'Abstain', calc_med: 'median', calc_nosims: 'No joint simulations yet.',
     nat_h: 'National results', nat_p_live: 'Seats (median with 90% interval) and vote by party. Click a row to see its seat distribution.',
-    nat_p_fc: 'Forecast by party, with the poll average. Click a row to see its seat distribution.',
-    th_party: 'Party', th_seats: 'Seats', th_range: '90% interval', th_vs23: 'vs 2023', th_off: 'Official now', th_pctproj: 'Vote % proj.', th_pctfc: 'Vote %', th_part: '% partial', th_2023: '% 2023', th_poll: 'Polls %',
-    dist_for: 'Seat distribution for', dist_y: 'Probability',
+    th_party: 'Party', th_seats: 'Seats', th_range: '90% interval', th_vs23: 'vs 2023', th_off: 'Official now', th_pctproj: 'Vote % proj.', th_pctfc: 'Vote %', th_part: '% partial', th_2023: '% 2023', dist_for: 'Seat distribution for', dist_y: 'Probability',
     prov_h: 'Seats by province', prov_p: 'Each province is a separate D\'Hondt contest. Each dot is a seat, coloured by party. Click a province for the detail.',
     lg_ring: 'Seat in play: the border is who holds it, the centre who could win it', lg_amber: 'Amber border: the allocation may change (20% or more)', lg_empty: 'Unassigned',
     prov_select: 'Choose province…', pick_prov: 'Pick a province on the cartogram or the map.',
     seats_of: 'seats', counted_in: 'counted',
-    strip_proj: 'Projection', strip_fc: 'Forecast', strip_off: 'Official now', strip_y23: '2023', strip_off_none: 'no official seats yet',
+    strip_proj: 'Projection', strip_off: 'Official now', strip_y23: '2023', strip_off_none: 'no official seats yet',
     th_projv: 'Projected', th_ci: 'Interval', th_prob: 'Probability', th_chg: 'vs 2023',
     last_seat: 'Last seat', vs: 'vs', by: 'by', votes_word: 'votes',
     p_change: 'Probability the allocation changes',
@@ -130,12 +130,9 @@ const I18N = {
     th_now: 'Now', th_pct: '%', th_y2023: '2023', th_pct23: '% 2023', th_hora: 'Time', th_2026: '2026', th_dpp: 'Chg. (pp)', no_sum: 'No turnout reports yet.',
     muni_h: 'Municipality search', muni_p: 'Type a municipality name to see its partial result and its 2023 result.', muni_ph: 'Search municipality…',
     muni_loading: 'Loading municipalities…', muni_err: 'The municipality database is not available yet.', muni_none: 'No matches.', muni_nodata: 'no data yet', muni_2026: '2026 partial %', muni_2023: '2023 %',
-    sen_h: 'Senate', sen_p: 'Official provisional count · no projection. 208 directly elected senators.', sen_2026: '2026 · provisional count', sen_2023: '2023', sen_none: 'No Senate data yet.', sen_total: 'senators',
-    hist_h: 'Election night trend', hist_p: 'Median and 90% band as the count progresses.', hist_seats: 'Seats', hist_pct: 'Vote %', hist_pre: 'Pre-count',
-    map_leader: 'leads',
-    live_ok: 'Live', live_err: 'Offline; data from', live_final: 'Provisional result', live_pre: 'Waiting', live_fc: 'Forecast',
-    method_h: 'Methodology',
-    method_fc: 'Before the count, the projection is a poll-based forecast. A poll average is computed (latest poll per firm in the last 21 days, weighted by recency and sample size, excluding party-commissioned polls). A proportional swing is applied to the 2023 provincial result (Sumar 2023 is split among FA, Podemos and Compromís by the polls\' ratio; SALF starts from 30% of Vox\'s 2023 vote), national and provincial errors are added, and seats are allocated with D\'Hondt and a 3% threshold in the 52 constituencies. Once the count starts, the model switches to real results.',
+    sen_h: 'Senate', sen_p: 'Official provisional count · no projection.', sen_2026: '2026 · provisional count', sen_2023: '2023', sen_none: 'No Senate data yet.', sen_total: 'senators',
+    hist_h: 'Election night trend', hist_p: 'Median and 90% band as the count progresses.', hist_seats: 'Seats', hist_pct: 'Vote %', map_leader: 'leads',
+    live_ok: 'Live', live_err: 'Offline; data from', live_final: 'Provisional result', live_pre: 'Waiting', method_h: 'Methodology',
     method_live: 'Data are the Interior Ministry\'s provisional results by municipality. To estimate the pending vote, an ecological regression of the 2026 vote on each municipality\'s 2023 vote composition is fitted on the municipalities already counted, with municipality size and province effects. The remaining vote is projected with that model and aggregated by province. We run hundreds of simulations that allocate seats with the D\'Hondt rule and a 3% threshold in each province; intervals are 90%.',
     method_common: 'The central allocation is D\'Hondt applied to each province\'s central projection; the coalition calculator uses the joint simulations, which preserve the correlation across provinces.',
     method_note: 'Provisional results exclude the CERA vote (residents abroad), which is counted later and can move a last seat.',
@@ -161,11 +158,18 @@ function pretty(n) {
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const status = () => (S.data && S.data.status) || 'pre';
-const isPre = () => !S.data || status() === 'pre';
-const isFc = () => ['forecast', 'pre'].includes(status());
+/* Before the count (status "pre", or the legacy "forecast") everything is drawn empty / pending. */
+const isPend = () => !S.data || ['pre', 'forecast'].includes(status());
+const COLOR_EXTRA = {};
+function collectColors(d) {
+  (d.parl_2023 || []).forEach(x => { if (x.color) COLOR_EXTRA[x.id] = x.color; });
+  (d.provinces || []).forEach(p => (p.parl_2023 || []).forEach(x => { if (x.color && !COLOR_EXTRA[x.id]) COLOR_EXTRA[x.id] = x.color; }));
+  ((d.senate && d.senate.parties_2023) || []).forEach(x => { if (x.color && !COLOR_EXTRA['S:' + x.id]) COLOR_EXTRA['S:' + x.id] = x.color; });
+}
 const partyMap = () => { const m = {}; ((S.data && S.data.parties) || []).forEach(p => m[p.id] = p); return m; };
 function pcol(id) {
   const p = partyMap()[id]; if (p) return p.color;
+  if (COLOR_EXTRA[id]) return COLOR_EXTRA[id];
   if (FALLBACK_COLORS[id]) return FALLBACK_COLORS[id];
   let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return `hsl(${h},45%,45%)`;
 }
@@ -175,16 +179,13 @@ const majority = () => (S.data && S.data.majority) || 176;
 const provData = code => ((S.data && S.data.provinces) || []).find(p => p.code === code);
 const provName = p => pretty(p.name);
 const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-/* In forecast mode a few labels change; map their i18n keys here. */
-const FC_ALT = { m_proj: 'm_fc', strip_proj: 'strip_fc' };
-const tk = k => (isFc() && FC_ALT[k]) ? FC_ALT[k] : k;
 
 /* ---------- i18n ---------- */
 function applyI18n() {
   document.documentElement.lang = S.lang;
-  document.body.classList.toggle('mode-fc', isFc());
-  document.body.classList.toggle('mode-live', !isFc());
-  document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t(tk(el.dataset.i)); });
+  document.body.classList.toggle('mode-pend', isPend());
+  document.body.classList.toggle('mode-live', !isPend());
+  document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t(el.dataset.i); });
   document.querySelectorAll('[data-ph]').forEach(el => { el.placeholder = t(el.dataset.ph); });
   document.title = t('title');
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === S.lang));
@@ -204,8 +205,9 @@ async function load() {
       fetch(base + 'history.json' + q, { cache: 'no-store' }).then(r => r.ok ? r.json() : []).catch(() => S.hist)
     ]);
     S.data = d; S.hist = Array.isArray(h) ? h : []; S.failed = false; S.lastOk = d.updated;
-    if (isFc() && S.hemiMode === 'off') S.hemiMode = 'proj';
-    if (isFc() && S.pvMode === 'off') S.pvMode = 'proj';
+    if (isPend() && S.hemiMode === 'off') S.hemiMode = 'proj';
+    if (isPend() && S.pvMode === 'off') S.pvMode = 'proj';
+    collectColors(d);
   } catch (e) {
     console.warn('load failed', e); S.failed = true;
   }
@@ -215,7 +217,6 @@ async function load() {
 /* ---------- render ---------- */
 function render() {
   if (!S.data) { setLive(); return; }
-  document.body.classList.toggle('pre', isPre());
   initSelection();
   applyI18n();
   renderHeader(); renderHeads(); renderHemicycle(); renderCalc(); renderNat(); renderProvSection(); renderProvPanel(); renderPlay();
@@ -230,20 +231,19 @@ function setLive() {
   el.classList.remove('err', 'warn');
   let txt;
   if (S.failed) { el.classList.add('err'); txt = t('live_err') + ' ' + (S.lastOk || '–'); }
-  else if (d && status() === 'pre') { el.classList.add('warn'); txt = t('live_pre'); }
-  else if (d && status() === 'forecast') { el.classList.add('warn'); txt = t('live_fc'); }
+  else if (d && isPend()) { el.classList.add('warn'); txt = t('live_pre'); }
   else if (d && status() === 'final') txt = t('live_final');
   else txt = t('live_ok') + (d ? ' · ' + d.updated.slice(-5) : '');
   $('live-t').textContent = txt;
 }
 function latestAvance() { const a = (S.data.turnout_avances || []); return a.length ? a[a.length - 1] : null; }
 function renderHeader() {
-  const d = S.data, st = status(), fc = isFc();
+  const d = S.data, st = status(), pend = isPend();
   $('h-updated').textContent = d.updated || '–';
   const b = $('banner');
-  b.className = 'banner mb-' + st;
-  b.textContent = st === 'pre' ? t('mb_pre') : st === 'forecast' ? t('mb_fc') : st === 'final' ? t('mb_final') : t('mb_live').replace('{p}', fpct(d.counted_pct));
-  if (fc) {
+  b.className = 'banner mb-' + (pend ? 'pre' : st);
+  b.textContent = pend ? t('mb_pend') : st === 'final' ? t('mb_final') : t('mb_live').replace('{p}', fpct(d.counted_pct));
+  if (pend) {
     $('h-counted').textContent = '—'; $('h-bar').style.width = '0%'; $('h-sub').textContent = t('first_results');
     const a = latestAvance();
     $('l-turn').textContent = t('turnout_avance');
@@ -259,8 +259,13 @@ function renderHeader() {
 
 /* ---------- headline cards ---------- */
 function renderHeads() {
-  const el = $('heads'); if (isPre()) { el.innerHTML = ''; return; }
-  const d = S.data, pf = d.p_first || {};
+  const el = $('heads'), d = S.data;
+  if (isPend()) {
+    el.innerHTML = [['PP', 'Partido Popular', t('head_most')], ['PSOE', 'PSOE', t('head_most')], ['PP + VOX', 'PP + VOX', t('head_maj')]].map(([id, nm, sub]) =>
+      `<div class="first pendcard"><div class="lbl">${esc(nm)}</div><div class="big num dim">—</div><div class="mut">${esc(sub)} · ${esc(t('pend_s'))}</div></div>`).join('');
+    return;
+  }
+  const pf = d.p_first || {};
   let h = ['PP', 'PSOE'].filter(id => pf[id] != null).map(id => {
     const top = pf[id] === Math.max(pf.PP || 0, pf.PSOE || 0);
     return `<div class="first${top ? ' lead' : ''}"><div class="lbl">${esc(pname(id))}</div><div class="big num" style="color:${pcol(id)}">${fnum(pf[id] * 100, 1)} %</div><div class="mut">${esc(t('head_most'))}${d.n_sims ? ' · ' + fnum(d.n_sims) + ' ' + t('head_sims') : ''}</div></div>`;
@@ -283,21 +288,34 @@ function provOrder(p) {
   return p.parties.slice().sort((a, b) => (b.seats_modal || 0) - (a.seats_modal || 0) || (b.pct_proj || 0) - (a.pct_proj || 0) || a.id.localeCompare(b.id));
 }
 function provAlloc(p, mode) {
+  if (mode === 'y23') {
+    const out = (p.parl_2023 && p.parl_2023.length ? p.parl_2023 : p.parties.filter(x => x.seats_2023 > 0).map(x => ({ id: x.id, seats: x.seats_2023 })))
+      .map(o => ({ id: o.id, n: o.seats })).filter(o => o.n > 0).sort((a, b) => b.n - a.n || a.id.localeCompare(b.id));
+    return { list: out, free: Math.max(0, p.seats - out.reduce((a, o) => a + o.n, 0)) };
+  }
   const out = provOrder(p).map(x => ({ id: x.id, n: provSeats(x, mode) || 0 })).filter(o => o.n > 0);
   const used = out.reduce((a, o) => a + o.n, 0);
   return { list: out, free: Math.max(0, p.seats - used) };
 }
 function provLeader(p, mode) {
-  if (!p || !p.parties || !p.parties.length) return null;
+  if (!p) return null;
   const m = mode || S.pvMode;
+  if (m === 'y23') { const a = provAlloc(p, 'y23').list[0]; return a ? { id: a.id } : null; }
+  if (!p.parties || !p.parties.length) return null;
   const best = p.parties.slice().sort((a, b) => (provSeats(b, m) || 0) - (provSeats(a, m) || 0) || (b.pct_proj || 0) - (a.pct_proj || 0))[0];
   return m === 'off' && !(provSeats(best, m) > 0) ? null : best;
 }
 
 /* ---------- hemicycle ---------- */
 function orderIdx(id) { const i = ORDER.indexOf(id); return i < 0 ? ORDER.indexOf('*') : i; }
+function natList(mode) {
+  const d = S.data;
+  if (mode === 'y23' && d.parl_2023 && d.parl_2023.length) return d.parl_2023.map(x => ({ id: x.id, n: x.seats || 0 }));
+  if (mode === 'proj' && isPend()) return [];
+  return d.parties.map(p => ({ id: p.id, n: natSeats(p, mode) || 0 }));
+}
 function renderHemicycle() {
-  const d = S.data, tot = total(), svg = $('hemi'), mode = S.hemiMode;
+  const d = S.data, tot = total(), svg = $('hemi'), mode = S.hemiMode, pendProj = isPend() && mode === 'proj';
   const ROWS = 10, R0 = 125, R1 = 330, cx = 350, cy = 350;
   const radii = Array.from({ length: ROWS }, (_, i) => R0 + i * (R1 - R0) / (ROWS - 1));
   const sumR = radii.reduce((a, b) => a + b, 0);
@@ -306,15 +324,14 @@ function renderHemicycle() {
   const pts = [];
   radii.forEach((r, i) => { const n = counts[i]; for (let j = 0; j < n; j++) pts.push({ a: Math.PI - j * Math.PI / (n - 1), r }); });
   pts.sort((p, q) => q.a - p.a || p.r - q.r);
-  const parties = d.parties.map(p => ({ id: p.id, n: natSeats(p, mode) || 0 })).filter(o => o.n > 0)
-    .sort((a, b) => orderIdx(a.id) - orderIdx(b.id) || a.id.localeCompare(b.id));
-  const seq = []; parties.forEach(o => { for (let k = 0; k < o.n && seq.length < tot; k++) seq.push(o.id); });
+  const list = natList(mode).filter(o => o.n > 0).sort((a, b) => orderIdx(a.id) - orderIdx(b.id) || a.id.localeCompare(b.id));
+  const seq = []; list.forEach(o => { for (let k = 0; k < o.n && seq.length < tot; k++) seq.push(o.id); });
   const assigned = seq.length;
   const sr = Math.min(9, Math.PI * R0 / counts[0] * 0.44);
   let h = '';
   pts.forEach((p, i) => {
     const id = seq[i]; const x = cx + p.r * Math.cos(p.a), y = cy - p.r * Math.sin(p.a);
-    h += `<circle class="hs" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sr.toFixed(1)}" fill="${id ? pcol(id) : css('--grey')}"${id ? '' : ' fill-opacity=".55"'}><title>${id ? esc(pname(id)) : ''}</title></circle>`;
+    h += `<circle class="hs${id ? '' : ' grey'}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sr.toFixed(1)}" fill="${id ? pcol(id) : css('--grey')}"${id ? '' : ' fill-opacity=".55"'}><title>${id ? esc(pname(id)) : esc(t('pend'))}</title></circle>`;
   });
   const maj = majority();
   if (pts.length >= maj) {
@@ -322,15 +339,14 @@ function renderHemicycle() {
     h += `<line x1="${cx + (R0 - 20) * c}" y1="${cy - (R0 - 20) * s}" x2="${cx + (R1 + 18) * c}" y2="${cy - (R1 + 18) * s}" stroke="${css('--ink')}" stroke-width="1.5" stroke-dasharray="4 3"/>`;
     h += `<text x="${cx + (R1 + 24) * c}" y="${cy - (R1 + 24) * s - 2}" font-size="13" font-weight="700" text-anchor="middle" fill="${css('--ink')}">${maj}</text>`;
   }
-  h += `<text x="${cx}" y="${cy - 30}" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="700" fill="${css('--ink')}">${assigned}</text>`;
-  h += `<text x="${cx}" y="${cy - 8}" text-anchor="middle" font-size="14" fill="${css('--mut')}">${t('hemi_c')} · ${t('hemi_maj')}</text>`;
+  h += `<text id="hemi-center" x="${cx}" y="${cy - 30}" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="700" fill="${css('--ink')}">${pendProj ? '—' : assigned}</text>`;
+  h += `<text x="${cx}" y="${cy - 8}" text-anchor="middle" font-size="14" fill="${css('--mut')}">${pendProj ? t('pend') + ' · ' : ''}${t('hemi_c')} · ${t('hemi_maj')}</text>`;
   svg.innerHTML = h;
-  $('hemi-p').textContent = t(mode === 'proj' && isFc() ? 'hemi_p_fc' : 'hemi_p_' + mode) + (mode === 'off' && assigned === 0 ? ' ' + t('off_none') : '');
+  $('hemi-p').textContent = pendProj ? t('hemi_p_pend') : t('hemi_p_' + mode) + (mode === 'off' && assigned === 0 ? ' ' + t('off_none') : '');
   const lg = $('hemi-legend'); lg.innerHTML = '';
-  d.parties.filter(p => (natSeats(p, mode) || 0) > 0).forEach(p => {
-    lg.insertAdjacentHTML('beforeend', `<span><i class="sw" style="background:${p.color}"></i>${esc(p.id)} <b class="num">${natSeats(p, mode)}</b></span>`);
-  });
-  if (assigned < tot && mode !== 'proj') lg.insertAdjacentHTML('beforeend', `<span><i class="sw" style="background:${css('--grey')}"></i>${esc(mode === 'y23' ? t('hemi_y23_other') : t('hemi_unassigned'))} <b class="num">${tot - assigned}</b></span>`);
+  if (pendProj) { lg.innerHTML = `<span><i class="sw" style="background:${css('--grey')}"></i>${esc(t('pend'))} <b class="num">${tot}</b></span>`; return; }
+  list.forEach(o => lg.insertAdjacentHTML('beforeend', `<span><i class="sw" style="background:${pcol(o.id)}"></i>${esc(o.id)} <b class="num">${o.n}</b></span>`));
+  if (assigned < tot) lg.insertAdjacentHTML('beforeend', `<span><i class="sw" style="background:${css('--grey')}"></i>${esc(mode === 'y23' ? t('hemi_y23_other') : t('hemi_unassigned'))} <b class="num">${tot - assigned}</b></span>`);
 }
 
 /* ---------- coalition calculator (joint simulations) ---------- */
@@ -358,7 +374,16 @@ function calcFor(state) {
   return { n, yes: [quant(sy, .05), quant(sy, .5), quant(sy, .95)], no: quant(sn, .5), abs: quant(sa, .5), pAbs: pAbs / n, pSimple: pSimple / n };
 }
 function renderCalc() {
-  if (isPre()) return;
+  const pre = $('calc-presets');
+  if (isPend() || !S.data.sims) {
+    pre.querySelectorAll('button').forEach(b => { b.disabled = true; });
+    $('calc-chips').innerHTML = CALC_DEFAULT.map(id => `<button class="cchip no" disabled style="opacity:.55" title="${esc(id)}"><b>${esc(id)}</b><small>${esc(t('st_no'))}</small></button>`).join('');
+    $('calc-out').innerHTML = `<div class="kp"><div class="lbl">${t('calc_yes')}</div><div class="big num dim">—</div><div class="mut">${esc(t('pend_calc'))}</div></div>` +
+      `<div class="kp2"><div class="kp"><div class="lbl">${t('calc_abs1')}</div><div class="big num dim" id="calc-pabs">—</div><div class="mut">${t('calc_abs1_s')}</div></div>` +
+      `<div class="kp"><div class="lbl">${t('calc_simple')}</div><div class="big num dim" id="calc-psimple">—</div><div class="mut">${t('calc_simple_s')}</div></div></div>`;
+    return;
+  }
+  pre.querySelectorAll('button').forEach(b => { b.disabled = false; });
   ensureCalc();
   const ids = calcIds();
   const label = { yes: t('st_yes'), abs: t('st_abs'), no: t('st_no') };
@@ -392,20 +417,20 @@ function ibar(lo, med, hi, max, color, maj) {
 const deltaCell = (v, d = 0) => v == null || isNaN(v) ? '–' : `<span class="${v > 0 ? 'pos' : v < 0 ? 'neg' : ''}">${fsigned(v, d)}</span>`;
 function renderNat() {
   killChart('exp');
-  if (isPre()) { $('nat-table').innerHTML = ''; return; }
-  const d = S.data, fc = isFc(), ps = d.parties, max = Math.max(...ps.map(p => p.seats_hi), 1);
-  $('nat-p').textContent = t(fc ? 'nat_p_fc' : 'nat_p_live');
-  const cols = fc ? 7 : 9;
-  let h = `<table class="t nat"><thead><tr><th>${t('th_party')}</th><th>${t('th_seats')}</th><th>${t('th_range')}</th><th>${t('th_vs23')}</th>` +
-    (fc ? '' : `<th>${t('th_off')}</th>`) + `<th>${t(fc ? 'th_pctfc' : 'th_pctproj')}</th>` + (fc ? '' : `<th>${t('th_part')}</th>`) + `<th>${t('th_2023')}</th>` + (fc ? `<th>${t('th_poll')}</th>` : '') + '</tr></thead><tbody>';
+  const d = S.data, pend = isPend();
+  $('nat-p').textContent = t(pend ? 'nat_pend' : 'nat_p_live');
+  const hd = `<table class="t nat"><thead><tr><th>${t('th_party')}</th><th>${t('th_seats')}</th><th>${t('th_range')}</th><th>${t('th_vs23')}</th><th>${t('th_off')}</th><th>${t('th_pctproj')}</th><th>${t('th_part')}</th><th>${t('th_2023')}</th></tr></thead><tbody>`;
+  if (pend || !d.parties.length) { $('nat-table').innerHTML = hd + `<tr class="pendrow"><td colspan="8">${esc(t('pend'))}</td></tr></tbody></table>`; return; }
+  const ps = d.parties, max = Math.max(...ps.map(p => p.seats_hi), 1);
+  let h = hd;
   ps.forEach(p => {
     const open = S.expParty === p.id;
     h += `<tr class="xr${open ? ' open' : ''}" data-pid="${esc(p.id)}" tabindex="0"><td class="pn"><i class="sw" style="background:${p.color}"></i> ${esc(p.id)}</td><td class="num"><b>${p.seats_proj}</b> <span class="iv">(${p.seats_lo}–${p.seats_hi})</span></td>` +
       `<td class="ibc">${ibar(p.seats_lo, p.seats_proj, p.seats_hi, max, p.color)}</td><td class="num">${p.seats_2023 == null ? '–' : deltaCell(p.seats_proj - p.seats_2023)}</td>` +
-      (fc ? '' : `<td class="num">${p.seats_official == null ? '–' : p.seats_official}</td>`) +
+      `<td class="num">${p.seats_official == null ? '–' : p.seats_official}</td>` +
       `<td class="num"><b>${fnum(p.pct_proj, 1)}</b> <span class="iv">(${fnum(p.pct_lo, 1)}–${fnum(p.pct_hi, 1)})</span></td>` +
-      (fc ? '' : `<td class="num">${fnum(p.pct_partial, 1)}</td>`) + `<td class="num dim">${fnum(p.pct_2023, 1)}</td>` + (fc ? `<td class="num">${p.poll_avg == null ? '–' : fnum(p.poll_avg, 1)}</td>` : '') + '</tr>';
-    if (open) h += `<tr class="xd"><td colspan="${cols}"><div class="xd-t">${esc(t('dist_for'))} <b>${esc(p.name || p.id)}</b></div><div class="chart-box short"><canvas id="exp-chart"></canvas></div></td></tr>`;
+      `<td class="num">${fnum(p.pct_partial, 1)}</td><td class="num dim">${fnum(p.pct_2023, 1)}</td></tr>`;
+    if (open) h += `<tr class="xd"><td colspan="8"><div class="xd-t">${esc(t('dist_for'))} <b>${esc(p.name || p.id)}</b></div><div class="chart-box short"><canvas id="exp-chart"></canvas></div></td></tr>`;
   });
   $('nat-table').innerHTML = h + '</tbody></table>';
   if (S.expParty) drawExp();
@@ -442,7 +467,7 @@ function inPlayMarks(p) {
 }
 function dotsOf(p, mode) {
   const a = provAlloc(p, mode), dots = [];
-  const marks = mode === 'proj' ? inPlayMarks(p) : {};
+  const marks = mode === 'proj' && !isPend() ? inPlayMarks(p) : {};
   a.list.forEach(o => {
     for (let k = 0; k < o.n; k++) dots.push({ id: o.id });
     if (marks[o.id]) { const r = dots.length - 1; dots[r].ring = true; dots[r].core = marks[o.id][0]; }
@@ -470,7 +495,8 @@ function renderTiles() {
     dots.forEach((d, i) => {
       const r = Math.floor(i / cols), c = i % cols, inRow = r === rows - 1 ? n - r * cols : cols;
       const cx = x0 + 50 + (c - (inRow - 1) / 2) * pitch, cy = top + r * pitch;
-      if (!d.id) h += `<circle class="dot empty" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="none" stroke="${css('--grey')}" stroke-width="1.6"/>`;
+      if (!d.id && isPend() && mode === 'proj') h += `<circle class="dot pend" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="${css('--grey')}" fill-opacity=".6"/>`;
+      else if (!d.id) h += `<circle class="dot empty" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="none" stroke="${css('--grey')}" stroke-width="1.6"/>`;
       else if (d.ring) {
         h += `<circle class="dot ring" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(rad * 1.05).toFixed(1)}" fill="${css('--card')}" stroke="${pcol(d.id)}" stroke-width="${Math.max(1.8, rad * .42).toFixed(1)}"><title>${esc(d.id)}</title></circle>`;
         if (d.core) h += `<circle class="core" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(rad * .42).toFixed(1)}" fill="${pcol(d.core)}"/>`;
@@ -486,22 +512,23 @@ function renderPvLegend() {
   if (S.pvView === 'tiles') {
     const tot = {};
     ps.forEach(p => provAlloc(p, S.pvMode).list.forEach(o => { tot[o.id] = (tot[o.id] || 0) + o.n; }));
-    Object.keys(tot).sort((a, b) => tot[b] - tot[a]).slice(0, 8).forEach(id => { h += `<span><i class="sw" style="background:${pcol(id)}"></i>${esc(id)} <b class="num">${tot[id]}</b></span>`; });
-    if (S.pvMode === 'proj') {
+    if (isPend() && S.pvMode === 'proj') h += `<span><i class="sw" style="background:${css('--grey')}"></i>${esc(t('pend'))} <b class="num">${ps.reduce((a, p) => a + p.seats, 0)}</b></span>`;
+    else Object.keys(tot).sort((a, b) => tot[b] - tot[a]).slice(0, 8).forEach(id => { h += `<span><i class="sw" style="background:${pcol(id)}"></i>${esc(id)} <b class="num">${tot[id]}</b></span>`; });
+    if (S.pvMode === 'proj' && !isPend()) {
       h += `<span class="lgk"><svg width="22" height="16" viewBox="0 0 22 16"><circle cx="11" cy="8" r="6" fill="${css('--card')}" stroke="${css('--ink2')}" stroke-width="2.4"/><circle cx="11" cy="8" r="2.4" fill="${css('--mut')}"/></svg>${esc(t('lg_ring'))}</span>`;
       h += `<span class="lgk"><svg width="18" height="16" viewBox="0 0 18 16"><rect x="2" y="2" width="14" height="12" rx="3" fill="none" stroke="${css('--warn')}" stroke-width="2.4"/></svg>${esc(t('lg_amber'))}</span>`;
-    } else h += `<span class="lgk"><svg width="18" height="16" viewBox="0 0 18 16"><circle cx="9" cy="8" r="5.5" fill="none" stroke="${css('--grey')}" stroke-width="1.8"/></svg>${esc(t('lg_empty'))}</span>`;
+    } else if (S.pvMode === 'off') h += `<span class="lgk"><svg width="18" height="16" viewBox="0 0 18 16"><circle cx="9" cy="8" r="5.5" fill="none" stroke="${css('--grey')}" stroke-width="1.8"/></svg>${esc(t('lg_empty'))}</span>`;
   } else {
     const seen = {};
     ps.forEach(p => { const l = provLeader(p); if (l) seen[l.id] = (seen[l.id] || 0) + 1; });
     Object.keys(seen).sort((a, b) => seen[b] - seen[a]).forEach(id => { h += `<span><i class="sw" style="background:${pcol(id)}"></i>${esc(id)} <b class="num">${seen[id]}</b></span>`; });
+    if (!h) h = `<span><i class="sw" style="background:${css('--grey')}"></i>${esc(t('pend'))}</span>`;
   }
   lg.innerHTML = h;
   const none = S.pvMode === 'off' && !ps.some(p => provAlloc(p, 'off').list.length);
   $('pv-note').textContent = none ? t('off_none') : '';
 }
 function renderProvSection() {
-  if (isPre()) return;
   const tiles = S.pvView === 'tiles';
   $('tiles-wrap').hidden = !tiles; $('map').hidden = tiles;
   renderTiles(); renderPvLegend();
@@ -534,18 +561,18 @@ function ensureMap() {
 function provStyle(code) {
   const p = provData(code), sel = S.selProv === code, hl = ccaaCodes();
   const base = { weight: sel ? 2.5 : .8, color: sel ? css('--ink') : css('--card'), fillOpacity: .85 };
-  if (isPre() || !p) return Object.assign(base, { fillColor: css('--grey'), fillOpacity: .5 });
+  if (!p) return Object.assign(base, { fillColor: css('--grey'), fillOpacity: .5 });
   const l = provLeader(p);
   if (!l) return Object.assign(base, { fillColor: css('--grey'), fillOpacity: .4 });
-  const op = isFc() ? .85 : .25 + .7 * Math.max(0, Math.min(100, p.counted_pct || 0)) / 100;
+  const op = (isPend() || S.pvMode === 'y23') ? .85 : .25 + .7 * Math.max(0, Math.min(100, p.counted_pct || 0)) / 100;
   return Object.assign(base, { fillColor: pcol(l.id), fillOpacity: hl && !hl.includes(code) ? op * .3 : op });
 }
 function provTip(code) {
   const p = provData(code), f = geoJson && geoJson.features.find(x => x.properties.code === code);
   const name = p ? provName(p) : (f ? f.properties.name : code);
-  if (isPre() || !p) return `<b>${esc(name)}</b>`;
+  if (isPend() || !p) return `<b>${esc(name)}</b><br>${esc(t('pend_s'))}`;
   const l = provLeader(p);
-  return `<b>${esc(name)}</b><br>${l ? esc(l.id) + ' ' + t('map_leader') : ''}${isFc() ? '' : ' · ' + fpct(p.counted_pct, 0) + ' ' + t('counted_in')}`;
+  return `<b>${esc(name)}</b><br>${l ? esc(l.id) + ' ' + t('map_leader') : ''} · ${fpct(p.counted_pct, 0)} ${t('counted_in')}`;
 }
 function renderMap() {
   if (!geoLayer) return;
@@ -564,7 +591,7 @@ function strip(p, mode, label) {
   let sq = '';
   a.list.forEach(o => { for (let k = 0; k < o.n; k++) sq += `<i class="sq" style="background:${pcol(o.id)}" title="${esc(o.id)}"></i>`; });
   for (let k = 0; k < a.free; k++) sq += `<i class="sq empty"></i>`;
-  const none = mode === 'off' && !a.list.length, note = none ? t('strip_off_none') : (mode === 'y23' && a.free > 0 ? t('hemi_y23_other') : '');
+  const note = mode === 'proj' && isPend() ? t('pend_s') : mode === 'off' && !a.list.length ? t('strip_off_none') : '';
   return `<div class="strip"><div class="sl">${esc(label)}</div><div class="sqs">${sq}</div>${note ? `<div class="mut sn">${esc(note)}</div>` : ''}</div>`;
 }
 function spark(x) {
@@ -580,22 +607,27 @@ function spark(x) {
   return `<svg class="spark" width="${W}" height="24" viewBox="0 0 ${W} 24"><title>${esc(tip.join(' · '))}</title>${b}<line x1="0" x2="${W}" y1="22.5" y2="22.5" stroke="${css('--line')}"/></svg>`;
 }
 function renderProvPanel() {
-  const el = $('prov-panel'); if (isPre()) { el.innerHTML = ''; return; }
-  const fc = isFc(), p = provData(S.selProv);
+  const el = $('prov-panel'), pend = isPend(), p = provData(S.selProv);
   const sel = `<select id="prov-select" aria-label="Province"><option value="">${esc(t('prov_select'))}</option>` +
     (S.data.provinces || []).slice().sort((a, b) => a.name.localeCompare(b.name, 'es')).map(q => `<option value="${q.code}"${q.code === S.selProv ? ' selected' : ''}>${esc(provName(q))}</option>`).join('') + '</select>';
   if (!p) { el.innerHTML = `<div class="ph">${sel}</div><p class="mut">${esc(t('pick_prov'))}</p>`; return; }
-  let h = `<div class="ph"><div><h3>${esc(provName(p))}</h3><div class="mut">${p.seats} ${t('seats_of')}${fc ? '' : ' · ' + fpct(p.counted_pct, 1) + ' ' + t('counted_in')}${p.ccaa ? ' · ' + esc(p.ccaa) : ''}</div></div>${sel}</div>`;
-  h += strip(p, 'proj', t(tk('strip_proj'))) + (fc ? '' : strip(p, 'off', t('strip_off'))) + strip(p, 'y23', t('strip_y23'));
-  h += `<div class="tbl"><table class="t"><thead><tr><th>${t('th_party')}</th>${fc ? '' : `<th>${t('th_part')}</th>`}<th>${t('th_pctfc')}</th><th>${t('th_2023')}</th><th>${t('th_seats')}</th><th>${t('th_prob')}</th><th>${t('th_chg')}</th></tr></thead><tbody>`;
+  let h = `<div class="ph"><div><h3>${esc(provName(p))}</h3><div class="mut">${p.seats} ${t('seats_of')}${pend ? ' · ' + esc(t('pend_s')) : ' · ' + fpct(p.counted_pct, 1) + ' ' + t('counted_in')}${p.ccaa ? ' · ' + esc(p.ccaa) : ''}</div></div>${sel}</div>`;
+  h += strip(p, 'proj', t('strip_proj')) + (pend ? '' : strip(p, 'off', t('strip_off'))) + strip(p, 'y23', t('strip_y23'));
+  if (pend) {
+    const c = provAlloc(p, 'y23').list;
+    h += `<div class="tbl"><table class="t"><thead><tr><th>${t('comp_2023')}</th><th>${t('th_seats')}</th></tr></thead><tbody>` + c.map(o => `<tr><td class="pn"><i class="sw" style="background:${pcol(o.id)}"></i> ${esc(o.id)}</td><td class="num"><b>${o.n}</b></td></tr>`).join('') + '</tbody></table></div>';
+    h += `<div class="cs">${esc(t('panel_pend'))}</div>`;
+    el.innerHTML = h; $('prov-select').addEventListener('change', e => { if (e.target.value) selectProv(e.target.value); }); return;
+  }
+  h += `<div class="tbl"><table class="t"><thead><tr><th>${t('th_party')}</th><th>${t('th_part')}</th><th>${t('th_pctfc')}</th><th>${t('th_2023')}</th><th>${t('th_seats')}</th><th>${t('th_prob')}</th><th>${t('th_chg')}</th></tr></thead><tbody>`;
   p.parties.slice().sort((a, b) => (b.pct_proj || 0) - (a.pct_proj || 0)).forEach(x => {
     const dz = x.seats_2023 == null ? null : (x.seats_modal || 0) - x.seats_2023;
-    h += `<tr><td class="pn"><i class="sw" style="background:${pcol(x.id)}"></i> ${esc(x.id)}</td>${fc ? '' : `<td class="num">${fnum(x.pct_partial, 1)}</td>`}<td class="num"><b>${fnum(x.pct_proj, 1)}</b></td><td class="num dim">${fnum(x.pct_2023, 1)}</td>` +
+    h += `<tr><td class="pn"><i class="sw" style="background:${pcol(x.id)}"></i> ${esc(x.id)}</td><td class="num">${fnum(x.pct_partial, 1)}</td><td class="num"><b>${fnum(x.pct_proj, 1)}</b></td><td class="num dim">${fnum(x.pct_2023, 1)}</td>` +
       `<td class="num"><b>${x.seats_modal == null ? '–' : x.seats_modal}</b> <span class="iv">(${x.seats_lo}–${x.seats_hi})</span></td><td>${spark(x)}</td><td class="num">${dz == null ? '–' : deltaCell(dz)}</td></tr>`;
   });
   h += '</tbody></table></div>';
   const c = p.closest_seat;
-  if (c) h += `<div class="cs">${t('last_seat')}: <b style="color:${pcol(c.last_party)}">${esc(c.last_party)}</b> ${t('vs')} <b style="color:${pcol(c.next_party)}">${esc(c.next_party)}</b>${!fc && c.margin_votes != null ? ` ${t('by')} <b class="num">${fnum(c.margin_votes)}</b> ${t('votes_word')}` : ''}</div>`;
+  if (c) h += `<div class="cs">${t('last_seat')}: <b style="color:${pcol(c.last_party)}">${esc(c.last_party)}</b> ${t('vs')} <b style="color:${pcol(c.next_party)}">${esc(c.next_party)}</b>${c.margin_votes != null ? ` ${t('by')} <b class="num">${fnum(c.margin_votes)}</b> ${t('votes_word')}` : ''}</div>`;
   if (p.p_modal != null) h += `<div class="cs">${t('p_change')}: <b class="num">${fpct((1 - p.p_modal) * 100, 0)}</b></div>`;
   el.innerHTML = h;
   $('prov-select').addEventListener('change', e => { if (e.target.value) selectProv(e.target.value); });
@@ -603,8 +635,8 @@ function renderProvPanel() {
 
 /* ---------- seats in play ---------- */
 function renderPlay() {
-  if (isPre()) return;
-  const fc = isFc(), ps = (S.data.provinces || []).filter(p => p.p_modal != null);
+  if (isPend()) { $('play-p').textContent = t('play_pend'); $('play-list').innerHTML = `<p class="pendline">${esc(t('pend'))}</p>`; return; }
+  const fc = false, ps = (S.data.provinces || []).filter(p => p.p_modal != null);
   $('play-p').textContent = t('play_p').replace('{n}', ps.filter(p => 1 - p.p_modal >= .2).length);
   const top = ps.slice().sort((a, b) => a.p_modal - b.p_modal).slice(0, 15);
   const pc = v => fpct(v * 100, 0);
@@ -627,7 +659,7 @@ function renderPlay() {
 /* ---------- autonomous communities ---------- */
 function renderCcaa() {
   const sec = $('sec-ccaa'), cc = S.data.ccaa || [];
-  if (isPre() || !cc.length) { $('ccaa-table').innerHTML = ''; sec.classList.toggle('nodata', !cc.length); return; }
+  if (!cc.length) { $('ccaa-table').innerHTML = ''; sec.classList.add('nodata'); return; }
   sec.classList.remove('nodata');
   let h = `<table class="t ccaa"><thead><tr><th>${t('th_ccaa')}</th><th>${t('th_n')}</th><th class="l">${t('th_party')}</th></tr></thead><tbody>`;
   cc.slice().sort((a, b) => b.seats - a.seats).forEach(c => {
@@ -636,22 +668,23 @@ function renderCcaa() {
       return `<span class="cc" style="border-color:${pcol(x.id)};background:${pcol(x.id)}1c"><i class="sw" style="background:${pcol(x.id)}"></i>${esc(x.id)} <b class="num">${x.seats_modal || 0}</b>` +
         `<small class="num">(${x.seats_lo}–${x.seats_hi})</small>${dz == null ? '' : `<small class="${dz > 0 ? 'pos' : dz < 0 ? 'neg' : ''} num">${fsigned(dz)}</small>`}</span>`;
     }).join('');
-    h += `<tr class="cr${S.selCcaa === c.name ? ' on' : ''}" data-ccaa="${esc(c.name)}" tabindex="0"><td class="pn">${esc(c.name)}</td><td class="num">${c.seats}</td><td class="l"><div class="chipcell">${chips}</div></td></tr>`;
+    h += `<tr class="cr${S.selCcaa === c.name ? ' on' : ''}" data-ccaa="${esc(c.name)}" tabindex="0"><td class="pn">${esc(c.name)}</td><td class="num">${c.seats}</td><td class="l">${chips ? `<div class="chipcell">${chips}</div>` : `<span class="mut">${esc(t('ccaa_pend'))}</span>`}</td></tr>`;
   });
   $('ccaa-table').innerHTML = h + '</tbody></table>';
 }
 
 /* ---------- count summary / turnout ---------- */
 function renderSummary() {
-  if (isPre()) return;
-  const fc = isFc(), d = S.data, sm = d.summary;
-  $('sum-h').textContent = t(fc || !sm ? 'sum_h_fc' : 'sum_h_live');
+  const pend = isPend(), d = S.data, sm = d.summary;
+  $('sum-h').textContent = t('sum_h_live');
+  $('sum-note').textContent = pend ? t('sum_note_pend') : '';
   let h = '';
-  if (!fc && sm) {
+  if (sm) {
     const rows = [['votantes', 'sum_votantes'], ['abstencion', 'sum_abst'], ['nulos', 'sum_nulos'], ['blancos', 'sum_blancos']];
-    h += `<table class="t"><thead><tr><th></th><th>${t('th_now')}</th><th>${t('th_pct')}</th><th>${t('th_y2023')}</th><th>${t('th_pct23')}</th><th>${t('th_dpp')}</th></tr></thead><tbody>`;
+    h += `<table class="t"><thead><tr><th></th>${pend ? '' : `<th>${t('th_now')}</th><th>${t('th_pct')}</th>`}<th>${t('th_y2023')}</th><th>${t('th_pct23')}</th>${pend ? '' : `<th>${t('th_dpp')}</th>`}</tr></thead><tbody>`;
     rows.forEach(([k, lab]) => { const r = sm[k]; if (!r) return;
-      h += `<tr><td class="pn">${t(lab)}</td><td class="num">${fnum(r.now)}</td><td class="num"><b>${fnum(r.pct, 2)}</b></td><td class="num dim">${fnum(r.y2023)}</td><td class="num dim">${fnum(r.pct_2023, 2)}</td><td class="num">${deltaCell(r.pct == null || r.pct_2023 == null ? null : r.pct - r.pct_2023, 2)}</td></tr>`; });
+      h += `<tr><td class="pn">${t(lab)}</td>` + (pend ? '' : `<td class="num">${fnum(r.now)}</td><td class="num"><b>${fnum(r.pct, 2)}</b></td>`) + `<td class="num dim">${fnum(r.y2023)}</td><td class="num dim">${fnum(r.pct_2023, 2)}</td>` +
+        (pend ? '' : `<td class="num">${deltaCell(r.pct == null || r.pct_2023 == null ? null : r.pct - r.pct_2023, 2)}</td>`) + '</tr>'; });
     h += '</tbody></table>';
   }
   $('sum-table').innerHTML = h;
@@ -687,7 +720,7 @@ function muniSuggest() {
 }
 const provNameByCode = c => { const p = provData(c); return p ? provName(p) : c; };
 function renderMuniOut() {
-  const out = $('muni-out'), m = S.muniSel; if (isPre() || !m) return;
+  const out = $('muni-out'), m = S.muniSel; if (!m) return;
   const r = m.r || {}, a = m.a || {}, hasR = Object.keys(r).length > 0;
   const ids = Array.from(new Set(Object.keys(r).concat(Object.keys(a)))).sort((x, y) => Math.max(r[y] || 0, a[y] || 0) - Math.max(r[x] || 0, a[x] || 0));
   let h = `<div class="mres"><h3>${esc(pretty(m.n))}</h3><div class="mut">${esc(provNameByCode(m.p))}${hasR && m.c != null ? ' · ' + fpct(m.c, 1) + ' ' + t('counted_in') : ''}</div>` +
@@ -701,33 +734,34 @@ function senBar(list, tot) {
   const sum = list.reduce((s, x) => s + x.seats, 0);
   const segs = list.filter(x => x.seats > 0).sort((a, b) => b.seats - a.seats).map(x => `<div class="sseg" style="width:${x.seats / tot * 100}%;background:${x.color || pcol(x.id)}" title="${esc(x.id)} ${x.seats}"></div>`).join('');
   const chips = list.filter(x => x.seats > 0).sort((a, b) => b.seats - a.seats).map(x => `<span><i class="sw" style="background:${x.color || pcol(x.id)}"></i>${esc(x.id)} <b class="num">${x.seats}</b></span>`).join('');
-  return `<div class="sbar">${segs}<div class="sfree" style="flex:1"></div></div><div class="legend l">${chips}<span class="mut">${sum} / ${tot} ${t('sen_total')}</span></div>`;
+  return `<div class="sbar">${segs}<div class="sfree" style="flex:1"></div></div><div class="legend l">${chips}<span class="mut">${sum} ${t('sen_total')}</span></div>`;
 }
 function renderSenate() {
-  const el = $('sen-out'); if (isPre()) { el.innerHTML = ''; return; }
-  const s = S.data.senate;
+  const el = $('sen-out'), s = S.data.senate;
   if (!s) { el.innerHTML = `<p class="mut">${esc(t('sen_none'))}</p>`; return; }
   const tot = s.total || 208, cur = (s.parties || []).filter(x => x.seats > 0), old = s.parties_2023 || [];
   let h = '';
-  if (cur.length && !isFc()) h += `<div class="sen"><div class="lbl">${esc(t('sen_2026'))}${s.counted_pct != null ? ' · ' + fpct(s.counted_pct) + ' ' + t('counted_in') : ''}</div>${senBar(cur, tot)}</div>`;
+  if (cur.length && !isPend()) h += `<div class="sen"><div class="lbl">${esc(t('sen_2026'))}${s.counted_pct != null ? ' · ' + fpct(s.counted_pct) + ' ' + t('counted_in') : ''}</div>${senBar(cur, tot)}</div>`;
+  else h += `<div class="sen"><div class="lbl">${esc(t('sen_pend'))}</div></div>`;
   if (old.length) h += `<div class="sen"><div class="lbl">${esc(t('sen_2023'))}</div>${senBar(old, tot)}</div>`;
-  el.innerHTML = h || `<p class="mut">${esc(t('sen_none'))}</p>`;
+  el.innerHTML = h;
 }
 
 /* ---------- history ---------- */
 function renderHist() {
   killChart('hist');
-  if (isPre() || !S.hist.length) return;
+  const empty = isPend() || !S.hist.length;
+  $('hist-box').hidden = empty; $('hist-empty').hidden = !empty;
+  if (empty) return;
   chartDefaults();
-  const top = S.data.parties.slice(0, 5), labels = S.hist.map(h => h.forecast || h.t === 'Previa' ? t('hist_pre') : h.t), ds = [];
-  const seatsMode = S.histMode === 'seats', fcPt = S.hist.map(h => !!(h.forecast || h.t === 'Previa'));
+  const top = S.data.parties.slice(0, 5), labels = S.hist.map(h => h.t), ds = [];
+  const seatsMode = S.histMode === 'seats';
   top.forEach(p => {
     if (seatsMode) {
       ds.push({ data: S.hist.map(h => (h.lo || {})[p.id]), borderWidth: 0, pointRadius: 0, fill: false, _band: true });
       ds.push({ data: S.hist.map(h => (h.hi || {})[p.id]), borderWidth: 0, pointRadius: 0, backgroundColor: p.color + '30', fill: '-1', _band: true });
     }
-    ds.push({ label: p.id, data: S.hist.map(h => (seatsMode ? h.seats : h.pct)[p.id]), borderColor: p.color, backgroundColor: p.color, borderWidth: 2.2,
-      pointRadius: fcPt.map(f => f ? 6 : 2), pointStyle: fcPt.map(f => f ? 'rectRot' : 'circle'), tension: .25, fill: false });
+    ds.push({ label: p.id, data: S.hist.map(h => (seatsMode ? h.seats : h.pct)[p.id]), borderColor: p.color, backgroundColor: p.color, borderWidth: 2.2, pointRadius: 2, tension: .25, fill: false });
   });
   charts.hist = new Chart($('hist-chart'), {
     type: 'line', data: { labels, datasets: ds },
@@ -741,7 +775,7 @@ function renderHist() {
     }
   });
 }
-function renderMethod() { $('method-p').textContent = t(isFc() ? 'method_fc' : 'method_live'); }
+function renderMethod() { $('method-p').textContent = t('method_live'); }
 
 /* ---------- events ---------- */
 document.addEventListener('click', e => {

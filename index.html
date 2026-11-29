@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Elecciones generales 29N · Proyección</title>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -71,7 +71,7 @@
     <div class="rowh">
       <h2 data-i="prov_h"></h2>
       <div class="ctl">
-        <div class="seg" id="pv-mode"><button data-pvmode="proj" data-i="m_proj"></button><button data-pvmode="off" class="live-only" data-i="m_off"></button></div>
+        <div class="seg" id="pv-mode"><button data-pvmode="proj" data-i="m_proj"></button><button data-pvmode="off" class="live-only" data-i="m_off"></button><button data-pvmode="y23">2023</button></div>
         <div class="seg" id="pv-view"><button data-pvview="tiles" data-i="v_tiles"></button><button data-pvview="map" data-i="v_map"></button></div>
       </div>
     </div>
@@ -101,6 +101,7 @@
 
   <section class="card proj-only" id="sec-sum">
     <h2 id="sum-h"></h2>
+    <p class="mut" id="sum-note"></p>
     <div class="tbl" id="sum-table"></div>
     <div class="tbl" id="avance-table"></div>
   </section>
@@ -127,7 +128,8 @@
       <div class="seg" id="hist-seg"><button data-hm="seats" data-i="hist_seats"></button><button data-hm="pct" data-i="hist_pct"></button></div>
     </div>
     <p class="mut" data-i="hist_p"></p>
-    <div class="chart-box tall"><canvas id="hist-chart"></canvas></div>
+    <div class="chart-box tall" id="hist-box"><canvas id="hist-chart"></canvas></div>
+    <p class="pendline" id="hist-empty" data-i="hist_empty" hidden></p>
   </section>
 
   <section class="card method" id="sec-method">
@@ -141,7 +143,7 @@
 
 <script src="lib/leaflet.js"></script>
 <script src="lib/chart.umd.js"></script>
-<script src="common.js?v=6"></script>
-<script src="app.js?v=6"></script>
+<script src="common.js?v=7"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
