@@ -31,13 +31,13 @@ PARTY_MAP_FILE = ROOT / "data" / "parties.json"   # built from getPartidosColorA
 IDS = {"7": "PP", "1": "PSOE", "6": "VOX", "13": "FA", "12": "PODEMOS", "3": "SALF",
        "43": "ERC", "42": "JUNTS", "133": "BILDU", "70": "PNV", "109": "BNG", "28": "CC",
        "77": "COMPROMIS", "67": "UPN", "48": "ALHORA", "30": "NC", "4": "ADELANTE",
-       "21": "TERUEL", "5": "PACMA", "39": "SORIAYA"}
+       "21": "TERUEL", "5": "PACMA", "39": "SORIAYA", "2": "FO", "9": "PUMJ", "10": "EB"}
 NAMES = {"PP": "Partido Popular", "PSOE": "PSOE", "VOX": "Vox", "FA": "Frente Amplio",
          "PODEMOS": "Podemos", "SALF": "Se Acabó La Fiesta", "ERC": "ERC", "JUNTS": "Junts",
          "BILDU": "EH Bildu", "PNV": "EAJ-PNV", "BNG": "BNG", "CC": "Coalición Canaria",
          "COMPROMIS": "Compromís", "UPN": "UPN-PP", "ALHORA": "Alhora", "NC": "NC-BC",
          "ADELANTE": "Adelante Andalucía", "TERUEL": "Teruel Existe", "PACMA": "PACMA",
-         "SORIAYA": "Soria ¡Ya!"}
+         "SORIAYA": "Soria ¡Ya!", "FO": "Frente Obrero", "PUMJ": "Por un Mundo + Justo", "EB": "Escaños en Blanco"}
 BLOCS = [
     {"id": "right", "label_es": "PP + Vox + UPN", "label_en": "PP + Vox + UPN",
      "parties": ["PP", "VOX", "UPN"]},
@@ -58,11 +58,15 @@ BLEND_K = 0.15    # own-municipality weight = f / (f + BLEND_K) * ... (see blend
 
 def load_party_maps(probe=ROOT / "data" / "raw" / "probe.json"):
     if PARTY_MAP_FILE.exists():
-        return json.loads(PARTY_MAP_FILE.read_text())
+        m = json.loads(PARTY_MAP_FILE.read_text())
+        if "s26" in m:
+            return m
     d = json.load(open(probe))
     c = json.loads(d["nomenclator/getPartidosColorAgrup"])
     cong = [e for e in c["elecciones"] if e["eleccion"] == 2][0]["convocatoria"]
-    out = {"p26": cong["11-26"]["partidos"], "p23": cong["07-23"]["partidos"]}
+    sen = [e for e in c["elecciones"] if e["eleccion"] == 3][0]["convocatoria"]
+    out = {"p26": cong["11-26"]["partidos"], "p23": cong["07-23"]["partidos"],
+           "s26": sen["11-26"]["partidos"], "s23": sen["07-23"]["partidos"]}
     PARTY_MAP_FILE.write_text(json.dumps(out, ensure_ascii=False))
     return out
 
@@ -98,6 +102,7 @@ def load(src, P):
                 continue
             official[pid26(p["codigo"], P26)] = official.get(pid26(p["codigo"], P26), 0) + v(p["cargos"])
         ant = sc["escrutinioAnt"][0]
+        parl23 = parl_rows(ant.get("partidos"), P23)
         pct23 = defaultdict(float)
         seats23 = defaultdict(int)
         valid23 = v23(ant["votosValidos"])
@@ -108,8 +113,9 @@ def load(src, P):
                 if x.get("convocatoria") == "07-23":
                     pct23[pid26(p["codigo"], P26)] += 100 * v23(x["votos"]) / max(valid23, 1)
                     seats23[pid26(p["codigo"], P26)] += v23(x["cargos"])
-        provs.append({"code": pm["codigo"], "name": pm["nombre"], "seats": pm["escrutinio"]["cargos"],
-                      "running": running, "official": official, "pct23": dict(pct23), "seats23": dict(seats23),
+        ccaa = next((x["nombre"] for x in pm.get("padres") or [] if x.get("nivel") == 20), "")
+        provs.append({"code": pm["codigo"], "name": pm["nombre"], "seats": pm["escrutinio"]["cargos"], "ccaa": ccaa,
+                      "running": running, "official": official, "pct23": dict(pct23), "seats23": dict(seats23), "parl23": parl23,
                       "counted_pct": v(pm["escrutinio"]["porcMesasEscrutadas"])})
         si = len(provs) - 1
         for m in j["mapa"]:
@@ -291,7 +297,7 @@ def run(src, n_sims=400, seed=1, now=None):
 
     if result_status == "pre":
         out.update({"turnout_partial": None, "turnout_proj": None, "parties": [], "blocs": [], "provinces": []})
-        return out, None
+        return out, {"munis": export_munis(munis, provs, P)}
 
     counted_votes, rate, pending, B = project_point(X, Y, w, f, censo, V, prov, nprov, run_mask)
     point = counted_votes + pending[:, None] * rate
@@ -380,6 +386,8 @@ def run(src, n_sims=400, seed=1, now=None):
         blocs.append({**b, "seats_proj": int(np.median(tot)), "seats_lo": int(np.percentile(tot, 5)),
                       "seats_hi": int(np.percentile(tot, 95)), "p_majority": round(float((tot >= 176).mean()), 3)})
     out["blocs"] = blocs
+    out["p_first"] = {p: round(float((seats_sims[:, pi[p]] > seats_sims[:, pi[q]]).mean()), 3)
+                      for p, q in (("PP", "PSOE"), ("PSOE", "PP"))}
 
     provs_out = []
     modal_nat = np.zeros(npar, int)
@@ -411,7 +419,7 @@ def run(src, n_sims=400, seed=1, now=None):
         vpp = vp.copy()
         vpp[blank_i] = 0
         ls = last_seat(vpp, pr["seats"], parties) if tp > 0 else None
-        provs_out.append({"code": pr["code"], "name": pr["name"], "seats": pr["seats"],
+        provs_out.append({"code": pr["code"], "name": pr["name"], "ccaa": pr["ccaa"], "seats": pr["seats"],
                           "counted_pct": pr["counted_pct"], "parties": rows, "closest_seat": ls,
                           "p_modal": round(p_modal, 3)})
     out["provinces"] = provs_out
@@ -419,9 +427,118 @@ def run(src, n_sims=400, seed=1, now=None):
     for r in out["parties"]:
         r["seats_modal_sum"] = int(modal_nat[pi[r["id"]]])
     # joint simulations for the coalition calculator
-    keep = [r["id"] for r in out["parties"] if r["seats_hi"] > 0 or r["seats_official"] > 0]
+    keep = [p for p in parties if p != "BLANK" and (seats_sims[:, pi[p]].max() > 0 or nat_official.get(p, 0) > 0)]
     out["sims"] = {"parties": keep, "rows": seats_sims[:, [pi[p] for p in keep]].tolist()}
-    return out, {"B": B, "cols": cols, "parties": parties}
+    out["ccaa"] = ccaa_block(provs, prov_seat_sims, parties, provs_out)
+    out["turnout_avances"] = turnout_block(home)
+    out["senate"] = senate_block(src, P)
+    out["summary"] = summary_block(home)
+    out["parl_2023"] = parl_2023(home, P)
+    for po, pr in zip(out["provinces"], provs):
+        po["parl_2023"] = pr["parl23"]
+    return out, {"B": B, "cols": cols, "parties": parties, "munis": export_munis(munis, provs, P)}
+
+
+def parl_rows(partidos, P23):
+    """2023 seats by 2023 party (as they were: Sumar, ERC, ...), for the '2023' views."""
+    d = {}
+    for p in partidos or []:
+        info = P23.get(p["codigo"], {})
+        ag = info.get("agrupacion", p["codigo"])
+        top = P23.get(ag, info)
+        r = d.setdefault(ag, {"id": top.get("siglas", ag), "color": top.get("color", "#999"), "seats": 0})
+        r["seats"] += v23(p.get("cargos"))
+    return sorted([r for r in d.values() if r["seats"]], key=lambda r: -r["seats"])
+
+
+def parl_2023(home, P):
+    return parl_rows(home["escrutinioAnt"][0].get("partidos"), P["p23"])
+
+
+def summary_block(home):
+    e, a = home["escrutinio"], home["escrutinioAnt"][0]
+    keys = {"votantes": "votosTotales", "abstencion": "abstencion", "nulos": "votosNulos", "blancos": "votosBlancos"}
+    pk = {"abstencion": "porcAbstencion", "nulos": "porcVotosNulos", "blancos": "porcVotosBlancos", "votantes": "participacion"}
+    return {k: {"now": v(e.get(f)), "pct": v(e.get(pk[k])), "y2023": v(a.get(f)),
+                "pct_2023": v(a.get(pk[k]))} for k, f in keys.items()}
+
+
+def export_munis(munis, provs, P):
+    """Compact per-municipality results for the search box."""
+    out = []
+    for m in munis:
+        cc = m["censo_counted"]
+        tot26 = sum(m["r26"].values()) + m["blank"]
+        r = {k: round(100 * x / tot26, 1) for k, x in sorted(m["r26"].items(), key=lambda kv: -kv[1])[:8] if x > 0} if tot26 > 0 else {}
+        v23s = {k: x for k, x in m["r23"].items() if k.startswith("Q")}
+        tot23 = sum(v23s.values()) + max(m["r23"].get("BLANKNULL", 0), 0) * 0.45
+        a = {}
+        for k, x in sorted(v23s.items(), key=lambda kv: -kv[1])[:6]:
+            ag = k[1:]
+            a[P["p23"].get(ag, {}).get("siglas", ag)] = round(100 * x / tot23, 1) if tot23 else 0
+        out.append({"n": m["name"], "p": provs[m["prov"]]["code"],
+                    "c": round(100 * cc / m["censo"], 1) if m["censo"] else 0, "r": r, "a": a})
+    return out
+
+
+def ccaa_block(provs, prov_seat_sims, parties, provs_out):
+    """Seats by autonomous community: central allocation summed, interval from the joint sims."""
+    groups = defaultdict(list)
+    for s, pr in enumerate(provs):
+        groups[pr["ccaa"]].append(s)
+    out = []
+    for name, idx in groups.items():
+        tot = sum(prov_seat_sims[s] for s in idx)
+        rows = []
+        for j, p in enumerate(parties):
+            if p == "BLANK" or tot[:, j].max() == 0:
+                continue
+            modal = sum(next((q.get("seats_modal", 0) for q in provs_out[s]["parties"] if q["id"] == p), 0) for s in idx)
+            s23 = sum(next((q.get("seats_2023", 0) for q in provs_out[s]["parties"] if q["id"] == p), 0) for s in idx)
+            off = sum(next((q.get("seats_official", 0) for q in provs_out[s]["parties"] if q["id"] == p), 0) for s in idx)
+            rows.append({"id": p, "seats_modal": modal, "seats_lo": int(np.percentile(tot[:, j], 5)),
+                         "seats_hi": int(np.percentile(tot[:, j], 95)), "seats_2023": s23, "seats_official": off})
+        rows.sort(key=lambda r: -r["seats_modal"])
+        out.append({"name": name, "seats": sum(provs[s]["seats"] for s in idx),
+                    "provinces": [provs[s]["code"] for s in idx], "parties": rows})
+    out.sort(key=lambda r: -r["seats"])
+    return out
+
+
+def turnout_block(home):
+    def av(a):
+        return [{"hora": x["hora"], "pct": x["participacion"]["pro"],
+                 "pct_2023": (x.get("avancesAnt") or [{}])[0].get("participacion", {}).get("pro")}
+                for x in (a or {}).get("avances") or []]
+    return av(home.get("avances"))
+
+
+def senate_block(src, P):
+    """Official provisional Senate count (no projection): seats per party now and in 2023."""
+    f = Path(src) / "senate.json"
+    if not f.exists():
+        return None
+    j = json.loads(f.read_text())
+    S26, S23 = P.get("s26", {}), P.get("s23", {})
+
+    def agg(parts, M):
+        d = {}
+        for p in parts or []:
+            if p["codigo"] == "00":
+                continue
+            info = M.get(p["codigo"], {})
+            ag = info.get("agrupacion", p["codigo"])
+            key = info.get("siglas", ag)
+            agi = M.get(ag, info)
+            r = d.setdefault(ag, {"id": agi.get("siglas", key), "color": agi.get("color", "#999"), "seats": 0})
+            r["seats"] += v(p["cargos"]) or 0
+        return sorted([r for r in d.values() if r["seats"]], key=lambda r: -r["seats"])
+    e = j["escrutinio"]
+    ant = (j.get("escrutinioAnt") or [{}])[0]
+    return {"total": e["cargos"], "counted_pct": v(e["porcMesasEscrutadas"]),
+            "parties": agg(e["partidos"], S26),
+            "parties_2023": [{**r, "seats": r["seats"]} for r in agg(
+                [{**p, "cargos": {"pro": v23(p["cargos"])}} for p in ant.get("partidos") or []], S23)]}
 
 
 def party_color(p, P26):

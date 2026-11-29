@@ -100,6 +100,10 @@ def cycle(force_all=False):
             changed.append((p, env))
     nat = home["escrutinio"]
     log(f"home ok · escrutado {nat['porcMesasEscrutadas']['pro']}% · {len(changed)} provincias a bajar")
+    try:
+        save("senate", fetch(API + "getHome/3", "sen"), stamp_dir)
+    except Exception as e:
+        log(f"  senado: falló ({e})")
     for p, env in changed:
         sid = p["id"]["scopeId"]
         try:

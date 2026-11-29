@@ -3,7 +3,7 @@ to the `data` branch (worktree at ./site-data). The dashboard reads them from ra
 
 Usage: uv run --with numpy --with scipy --with tqdm python model/live.py [--interval 120] [--no-push]
 """
-import argparse, os, shutil, subprocess, sys, time
+import argparse, json, os, shutil, subprocess, sys, time
 from pathlib import Path
 
 sys.path.insert(0, os.path.expanduser("~/.claude/tools"))
@@ -19,7 +19,7 @@ SITE = ROOT / "site-data"
 
 
 def push(msg):
-    files = [f for f in ("data.json", "history.json", "previa.json") if (OUT / f).exists()]
+    files = [f for f in ("data.json", "history.json", "previa.json", "munis.json") if (OUT / f).exists()]
     for f in files:
         shutil.copy(OUT / f, SITE / f)
     g = ["git", "-C", str(SITE)]
@@ -36,22 +36,41 @@ def main():
     ap.add_argument("--interval", type=int, default=120)
     ap.add_argument("--sims", type=int, default=400)
     ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--once", action="store_true")
     a = ap.parse_args()
     bar = tqdm(desc="29N en vivo", unit="ciclo", goal="proyección del Congreso cada ~2 min")
     bar.info(fuente="Interior vía Chrome", sims=a.sims, intervalo=f"{a.interval}s")
+    last_munis = 0
     while True:
         t0 = time.time()
         try:
             bar.status("bajando datos")
             home = collect.cycle()
             bar.status("proyectando")
-            out, _ = project.run(collect.LATEST, a.sims)
+            out, aux = project.run(collect.LATEST, a.sims)
+            if aux and aux.get("munis") is not None and (time.time() - last_munis > 300 or out["status"] == "final"):
+                (OUT / "munis.json").write_text(json.dumps(aux["munis"], ensure_ascii=False, separators=(",", ":")))
+                last_munis = time.time()
+            if out["status"] == "pre":
+                # before the count: the same page shows the poll forecast in the same schema
+                polls = previa.load_polls()
+                from datetime import date
+                avg, n_firms = previa.average(polls, max(date.fromisoformat(r["end"]) for r in polls))
+                fc = previa.forecast_data(avg)
+                fc["polls_n_firms"] = n_firms
+                (OUT / "forecast.json").write_text(json.dumps(fc, ensure_ascii=False))
+                out = fc
             OUT.mkdir(parents=True, exist_ok=True)
-            import json
             (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False))
             hf = OUT / "history.json"
             hist = json.loads(hf.read_text()) if hf.exists() else []
-            if out["status"] != "pre":
+            if out["status"] == "forecast":
+                hist = [{**project.history_point(out), "t": "Previa", "forecast": True}]
+            else:
+                if not hist or not hist[0].get("forecast"):
+                    fcf = OUT / "forecast.json"
+                    if fcf.exists():
+                        hist = [{**project.history_point(json.loads(fcf.read_text())), "t": "Previa", "forecast": True}] + hist
                 hp = project.history_point(out)
                 if not hist or hist[-1]["counted_pct"] != hp["counted_pct"]:
                     hist.append(hp)
@@ -72,6 +91,8 @@ def main():
             bar.log(f"{time.strftime('%H:%M')} falló: {e}")
             collect.log(f"live falló: {e!r}")
         bar.update(1)
+        if a.once:
+            break
         bar.status("esperando")
         time.sleep(max(10, a.interval - (time.time() - t0)))
 
