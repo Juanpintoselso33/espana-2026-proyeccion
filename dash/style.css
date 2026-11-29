@@ -57,7 +57,6 @@ h2{font-size:20px;margin-bottom:4px}
 .grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
 .grid2 .card{margin-top:16px;min-width:0}
 @media(max-width:980px){.grid2{grid-template-columns:1fr}}
-.pre .proj-only{display:none!important}
 /* hemicycle */
 .hemi-wrap{max-width:820px;margin:6px auto 0}
 #hemi{width:100%;height:auto;display:block}
@@ -162,8 +161,7 @@ select{background:var(--card);border:1px solid var(--line);border-radius:6px;pad
 @media(max-width:900px){.pv-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ===== Single-page projection (v6) ===== */
-body.mode-fc .live-only{display:none!important}
-body.mode-live .fc-only{display:none!important}
+body.mode-pend .live-only{display:none!important}
 .banner{display:block;font-weight:700;letter-spacing:.01em}
 .banner.mb-forecast,.banner.mb-pre{background:#fff4d6;color:#6b4a00;border-color:#ecd391}
 .banner.mb-live{background:#e3f4ea;color:#0d5c37;border:1px solid #b6dfc7}
@@ -205,3 +203,8 @@ table.play th:last-child{text-align:right}
 table.play td.sit{min-width:0}
 
 .chipcell{min-width:min(100%,520px)}@media(max-width:700px){table.ccaa td.l{min-width:300px}table.play td.sit{min-width:240px}}
+
+.pendline{color:var(--mut);font-weight:600;margin:10px 0;padding:14px;border:1px dashed var(--line);border-radius:10px;text-align:center}
+tr.pendrow td{text-align:center!important;color:var(--mut);font-weight:700;padding:18px}
+.pendcard .big{color:var(--mut)}
+.cchip:disabled,.presets button:disabled{cursor:not-allowed}.presets button:disabled{opacity:.5}

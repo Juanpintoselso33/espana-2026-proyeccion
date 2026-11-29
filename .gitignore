@@ -6,3 +6,4 @@ site-data/
 __pycache__/
 .DS_Store
 site-pages/
+dash/e2e/
