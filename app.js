@@ -2,7 +2,18 @@
 const DATA_BASE = location.hostname.endsWith('github.io')
   ? 'https://raw.githubusercontent.com/Juanpintoselso33/espana-2026-proyeccion/data/'
   : './';
-const POLL_MS = 60000;
+const POLL_MS = 90000;
+const GH_REPO = 'Juanpintoselso33/espana-2026-proyeccion';
+// raw.githubusercontent caches branch URLs ~5 min; commit-pinned URLs are fresh. Resolve the
+// latest commit of the `data` branch (GitHub API, 60 req/h per visitor) and fall back to the branch.
+async function dataBase() {
+  if (DATA_BASE === './') return DATA_BASE;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH_REPO}/commits/data`, { headers: { Accept: 'application/vnd.github.sha' }, cache: 'no-store' });
+    if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) return `https://raw.githubusercontent.com/${GH_REPO}/${sha}/`; }
+  } catch (e) { /* fall through */ }
+  return DATA_BASE;
+}
 
 /* Left-to-right ideological order; unknown ids go where "*" is. */
 const ORDER = ['PODEMOS','FA','COMPROMIS','BILDU','ERC','BNG','PSOE','PNV','JUNTS','CC','*','UPN','PP','SALF','VOX'];
@@ -34,7 +45,7 @@ const I18N = {
     method_h: 'Metodología',
     method_p: 'Los datos son los resultados provisionales del Ministerio del Interior por municipio. Para estimar el voto pendiente se ajusta una regresión ecológica del voto 2026 sobre la composición del voto de 2023 en cada municipio, usando los municipios ya escrutados e incluyendo el tamaño del municipio y efectos por provincia. El voto que falta se proyecta con ese modelo y se agrega por provincia. Se realizan cientos de simulaciones que reparten los escaños con la regla D\'Hondt y un umbral del 3 % en cada provincia; los intervalos son del 90 %.',
     method_note: 'Los resultados provisionales no incluyen el voto CERA (residentes en el extranjero), cuyo escrutinio es posterior y puede mover algún escaño.',
-    foot: 'Proyección estadística, no es un resultado oficial. Se actualiza cada 60 segundos.'
+    foot: 'Proyección estadística, no es un resultado oficial. Se actualiza cada 90 segundos.'
   },
   en: {
     brand: 'Spain 29N', title: 'Spain general election · Live projection',
@@ -61,7 +72,7 @@ const I18N = {
     method_h: 'Methodology',
     method_p: 'Data are the Interior Ministry\'s provisional results by municipality. To estimate the pending vote, an ecological regression of the 2026 vote on each municipality\'s 2023 vote composition is fitted on the municipalities already counted, with municipality size and province effects. The remaining vote is projected with that model and aggregated by province. We run hundreds of simulations that allocate seats with the D\'Hondt rule and a 3% threshold in each province; intervals are 90%.',
     method_note: 'Provisional results exclude the CERA vote (residents abroad), which is counted later and can move a seat or two.',
-    foot: 'Statistical projection, not an official result. Refreshes every 60 seconds.'
+    foot: 'Statistical projection, not an official result. Refreshes every 90 seconds.'
   }
 };
 
@@ -96,10 +107,11 @@ function applyI18n() {
 /* ---------- data ---------- */
 async function load() {
   const q = '?t=' + Date.now();
+  const base = await dataBase();
   try {
     const [d, h] = await Promise.all([
-      fetch(DATA_BASE + 'data.json' + q, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('data ' + r.status); return r.json(); }),
-      fetch(DATA_BASE + 'history.json' + q, { cache: 'no-store' }).then(r => r.ok ? r.json() : []).catch(() => S.hist)
+      fetch(base + 'data.json' + q, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('data ' + r.status); return r.json(); }),
+      fetch(base + 'history.json' + q, { cache: 'no-store' }).then(r => r.ok ? r.json() : []).catch(() => S.hist)
     ]);
     S.data = d; S.hist = Array.isArray(h) ? h : []; S.failed = false; S.lastOk = d.updated;
   } catch (e) {
