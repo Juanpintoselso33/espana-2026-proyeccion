@@ -145,6 +145,7 @@ const S = { lang: 'es', data: null, hist: [], selProv: null, selParty: null, his
   hemiMode: 'proj', pvMode: 'proj', pvView: 'tiles', calc: null, expParty: null, selCcaa: null,
   munis: null, munisState: 'idle', muniSel: null };
 try { const l = localStorage.getItem('es26_lang'); if (l === 'es' || l === 'en') S.lang = l; } catch (e) {}
+{ const ql = new URLSearchParams(location.search).get('lang'); if (ql === 'es' || ql === 'en') S.lang = ql; }  // ?lang=en para links y capturas
 const t = k => (I18N[S.lang][k] != null ? I18N[S.lang][k] : k);
 const $ = id => document.getElementById(id);
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
