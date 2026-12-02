@@ -1,6 +1,6 @@
 # Spain 2026 general election — live projection
 
-**Live dashboard:** https://juanpintoselso33.github.io/espana-2026-proyeccion/
+**Live dashboard:** https://juanpintoselso33.github.io/espana-2026-proyeccion/?lang=en
 
 ![Dashboard](docs/screenshot.png)
 
